@@ -1,15 +1,28 @@
 # Park Slope Local
 
-A weekly neighborhood calendar for Park Slope, Brooklyn. Browse Monday through Sunday, switch between the week grid and a list, search venues and events, or filter by category and free admission. Highlights prioritize upcoming events, free admission, and a mix of categories.
+- **Park Slope** covers Park Slope and nearby Gowanus, with community calendars, venues, arts, markets, and local events.
+- **NYC** covers selected events across the city. Search imported listings or open a targeted web search for a cultural institution.
+- **My calendar** holds saved and manually added events. Attach a group name and a note, filter by group, and export an `.ics` file for Apple Calendar, Google Calendar, or Outlook. Plans live in the current browser and do not sync between devices.
+
+Both discovery views offer a weekly grid, a list view, highlights, and filters for source, event category, and free admission. Source pages remain the authority for last-minute changes and additional dates.
 
 ## Run locally
 
-Use Python 3.10 or newer. No packages are required.
+Use Python 3.10 or newer. No third-party packages are required.
 
 ```sh
 python3 server.py
 ```
 
-Open http://localhost:3000. Pass a port number to use a different port.
+Open http://localhost:3000. Pass a port number to use another port.
 
-Listings come from [The Park Sloper](https://parksloper.com/events). The server refreshes the feed on demand at most every 30 minutes and shows cached listings if the source is unavailable. Coverage follows the source’s published listing window, and individual listings link back to the source for details and recurring dates. Use `python3 server.py snapshot` to update the bundled fallback.
+## Add event sources
+
+Add a record in `sources.json` with a unique `id`, a `name`, a public `url`, a `scope` of `local` or `nyc`, and a `format`.
+
+- Use `tribe` with an optional `feed` URL when the venue publishes a WordPress Events Calendar JSON endpoint.
+- Use `jsonld` when the public page embeds Schema.org `Event` records with start dates.
+- Use `link` when a venue only provides a browseable page. It appears in Event sources and is available for targeted web search in NYC.
+- Add a venue-specific parser in `feeds.py` for other supported public formats. Restart the app after changing the source file.
+
+The server caches successful feed refreshes for 30 minutes. It keeps the last successful in-memory copy if a source is temporarily unavailable, with a bundled fallback for The Park Sloper. Use `python3 server.py snapshot` to refresh that fallback. Imported coverage depends on the sources' listing windows and published detail.

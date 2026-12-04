@@ -1,0 +1,239 @@
+"""Adapters for public event calendars."""
+import json
+import re
+from datetime import date, datetime, timedelta
+from hashlib import sha256
+from urllib.parse import urljoin, urlsplit
+from xml.etree import ElementTree
+from zoneinfo import ZoneInfo
+
+NY = ZoneInfo("America/New_York")
+
+
+def today():
+    return datetime.now(NY).date()
+
+
+def category(text, default=""):
+    labels = (
+        ("Comedy", r"comedy|stand.up|improv"),
+        ("Kids & family", r"famil|children|youth|kids|storytime"),
+        ("Food & markets", r"food|market|pop.up kitchen|cooking"),
+        ("Music & nightlife", r"music|concert|jazz|nightlife|dj\b"),
+        ("Arts & culture", r"arts?|film|cinema|exhibit|gallery|culture|theat|performance|dance"),
+        ("Sports", r"fitness|exercise|sports|basketball|pickleball|yoga|running"),
+        ("Community", r"community|volunteer|parade|civic"),
+        ("Outdoors & nature", r"nature|outdoor|garden|bird|hiking"),
+    )
+    return next((label for label, pattern in labels if re.search(pattern, text, re.I)), default)
+
+
+def listing(source, title, day, time="", venue="", topic="", free=False, url="", start="", end=""):
+    if not title or not day:
+        return None
+    try:
+        date.fromisoformat(day)
+    except ValueError:
+        return None
+    url = urljoin(source["url"], url)
+    if urlsplit(url).scheme not in ("http", "https"):
+        url = source["url"]
+    key = sha256(f"{url}|{title}|{day}|{time}".encode()).hexdigest()[:24]
+    label = topic or source.get("category", "")
+    return {
+        "id": f'{source["id"]}-{key}', "title": title, "date": day, "time": time,
+        "venue": venue, "categories": [label] if label else [], "free": free, "url": url,
+        "source": source["id"], "start": start, "end": end,
+    }
+
+
+def clock(value):
+    return value.strftime("%I:%M %p").lstrip("0").replace(":00 ", " ")
+
+
+def parse_clock(value):
+    cleaned = re.sub(r"\s+", "", value).upper()
+    for fmt in ("%I:%M%p", "%I%p"):
+        try:
+            return datetime.strptime(cleaned, fmt).strftime("%H:%M")
+        except ValueError:
+            continue
+    return ""
+
+
+def local_timestamp(value):
+    stamp = datetime.fromisoformat(value)
+    return stamp.astimezone(NY) if stamp.tzinfo else stamp.replace(tzinfo=NY)
+
+
+def timed_listing(source, title, first, last, venue, topic, free, url, all_day=False):
+    day = first.date().isoformat()
+    if all_day:
+        return listing(source, title, day, "All day", venue, topic, free, url)
+    time = clock(first) + (f"–{clock(last)}" if last and first != last else "")
+    return listing(source, title, day, time, venue, topic, free, url,
+                   first.isoformat(), last.isoformat() if last and last > first else "")
+
+
+def tribe(source, body, plain):
+    for event in json.loads(body)["events"]:
+        if event.get("hide_from_listings") or not event.get("start_date"):
+            continue
+        first = local_timestamp(event["start_date"])
+        last = local_timestamp(event["end_date"]) if event.get("end_date") else None
+        venue = event.get("venue")
+        names = " ".join(entry["name"] for entry in event.get("categories", []))
+        title = plain(event["title"])
+        yield timed_listing(
+            source, title, first, last, plain(venue.get("venue", "")) if isinstance(venue, dict) else "",
+            category(names + " " + title, source["category"]),
+            event.get("cost", "").strip().lower() in ("free", "$0", "0", "$0.00"),
+            event.get("url", ""), event.get("all_day", False),
+        )
+
+
+def bkcm(source, body, plain):
+    for url, tile in re.findall(r'<a class="event-tile" href="([^"]+)"[^>]*>(.*?)</a>', body, re.S):
+        name = re.search(r'<h2[^>]*>(.*?)</h2>', tile, re.S)
+        lines = re.findall(r'<p class="event-tile__paragraph[^"]*">(.*?)</p>', tile, re.S)
+        if not name or not lines:
+            continue
+        try:
+            day = datetime.strptime(plain(lines[0]), "%B %d, %Y").date().isoformat()
+        except ValueError:
+            continue
+        time = plain(lines[1]) if len(lines) > 1 else ""
+        yield listing(source, plain(name[1]), day, time, source["name"], url=plain(url))
+
+
+def neighborhood(source, body, plain):
+    for row in re.findall(r"<li\b[^>]*>(.*?)(?=<li\b|</li>)", body, re.S):
+        link = re.search(r'href="(/e/\d+)"[^>]*>(.*?)</a>', row, re.S)
+        dates = re.search(r'<div>([A-Z][a-z]{2} \d{1,2})</div><div class="text-ink-faint">(.*?)</div>', row, re.S)
+        if not link or not dates:
+            continue
+        # The page shows upcoming dates without a year.
+        for year in (today().year - 1, today().year, today().year + 1):
+            try:
+                day = datetime.strptime(f"{dates[1]} {year}", "%b %d %Y").date()
+            except ValueError:
+                continue
+            if today() - timedelta(days=14) <= day <= today() + timedelta(days=185):
+                break
+        else:
+            continue
+        venue = re.search(r'<span class="font-sans text-ui text-ink-soft">(.*?)</span>', row, re.S)
+        title = plain(link[2])
+        place = plain(venue[1]) if venue else ""
+        yield listing(source, title, day.isoformat(), plain(dates[2]), place,
+                      category(title + " " + place), url=link[1])
+
+
+def month(source, body, plain):
+    days = re.split(r'<a aria-label="view [^"]+ in the agenda"[^>]*href="/\?date=(\d{4}-\d{2}-\d{2})"[^>]*>', body)
+    for day, markup in zip(days[1::2], days[2::2]):
+        markup = markup.split('more →</a>')[0]
+        for time, path, title in re.findall(r'<span class="font-mono text-\[9\.5px\][^"]*">(.*?)</span>\s*(?:<span[^>]*>.*?</span>\s*)?<a[^>]*href="(/e/\d+)"[^>]*>(.*?)</a>', markup, re.S):
+            yield listing(source, plain(title), day, plain(time), url=path)
+
+
+def parks(source, body, plain):
+    ns = {"event": "http://www.nycgovparks.org/eventsrss_ns/"}
+    for item in ElementTree.fromstring(body).findall("./channel/item"):
+        field = lambda name: item.findtext(name, "", ns)
+        title = plain(field("title"))
+        venue = plain(field("event:location") or field("event:parknames"))
+        day = field("event:startdate")
+        time = field("event:starttime")
+        start_time = parse_clock(time)
+        end_day = field("event:enddate") or day
+        end_time = parse_clock(field("event:endtime"))
+        start = local_timestamp(f"{day}T{start_time}").isoformat() if day and start_time else ""
+        end = local_timestamp(f"{end_day}T{end_time}").isoformat() if end_day and end_time else ""
+        yield listing(source, title, day, time, venue, category(field("event:categories"), "Outdoors & nature"),
+                      free="free" in field("event:categories").lower().split(" | "),
+                      url=field("link").replace("http://", "https://", 1), start=start, end=end if end > start else "")
+
+
+def jsonld(source, body, plain):
+    def walk(value):
+        if isinstance(value, list):
+            for item in value:
+                yield from walk(item)
+        if isinstance(value, dict):
+            yield value
+            for item in value.values():
+                yield from walk(item)
+
+    for markup in re.findall(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>', body, re.S | re.I):
+        try:
+            data = json.loads(markup)
+        except ValueError:
+            continue
+        for node in walk(data):
+            types = node.get("@type", [])
+            if isinstance(types, str):
+                types = [types]
+            start = node.get("startDate", "")
+            title = node.get("name", "")
+            if not isinstance(start, str) or not isinstance(title, str) or not start or not any(
+                isinstance(value, str) and value.endswith("Event") for value in types
+            ) or str(node.get("eventStatus", "")).endswith(("EventCancelled", "EventPostponed")):
+                continue
+            place = node.get("location", "")
+            venue = place.get("name", "") if isinstance(place, dict) else place if isinstance(place, str) else ""
+            try:
+                first = local_timestamp(start)
+                last = local_timestamp(node["endDate"]) if isinstance(node.get("endDate"), str) else None
+            except ValueError:
+                continue
+            url = node.get("url")
+            yield timed_listing(source, plain(title), first, last, plain(venue) if isinstance(venue, str) else "",
+                                category(title), node.get("isAccessibleForFree") is True,
+                                url if isinstance(url, str) else "", all_day=len(start) == 10)
+
+
+PARSERS = {"tribe": tribe, "bkcm": bkcm, "neighborhood": neighborhood, "month": month, "parks": parks, "jsonld": jsonld}
+
+
+def met(source, body, plain):
+    decoder = json.JSONDecoder()
+    for encoded in re.findall(r'self\.__next_f\.push\((\[.*?\])\)</script>', body, re.S):
+        frame = json.loads(encoded)
+        if len(frame) < 2 or not isinstance(frame[1], str):
+            continue
+        content = frame[1]
+        for match in re.finditer(r'\{"aceId":', content):
+            try:
+                event, _ = decoder.raw_decode(content[match.start():])
+                first = local_timestamp(event["startDate"])
+                last = local_timestamp(event["endDate"]) if event.get("endDate") else None
+            except (KeyError, ValueError):
+                continue
+            yield timed_listing(source, plain(event["title"]), first, last,
+                                event.get("buildingName", "The Met"),
+                                category(" ".join(event.get("searchCategories") or []), "Arts & culture"),
+                                event.get("paid") == "free", event.get("url") or "")
+
+
+def lincoln(source, body, plain):
+    for block in re.split(r'<div class="event-with-image-and-description\b', body)[1:]:
+        link = re.search(r'<h2 class="event-title">\s*<a href="([^"]+)">(.*?)</a>', block, re.S)
+        date_label = re.search(r'<h4 class="event-date-in-details">\s*([A-Za-z]+ \d+) at ([^<]+)</h4>', block)
+        if not link or not date_label:
+            continue
+        for year in (today().year - 1, today().year, today().year + 1):
+            try:
+                day = datetime.strptime(f"{date_label[1]} {year}", "%B %d %Y").date()
+            except ValueError:
+                continue
+            if today() - timedelta(days=7) <= day <= today() + timedelta(days=185):
+                break
+        else:
+            continue
+        venue = re.search(r'more-venue-info">.*?<a[^>]*>(.*?)</a>', block, re.S)
+        yield listing(source, plain(link[2]), day.isoformat(), plain(date_label[2]),
+                      plain(venue[1]) if venue else "Lincoln Center", url=link[1])
+
+
+PARSERS.update({"met": met, "lincoln": lincoln})

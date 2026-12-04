@@ -1,0 +1,21 @@
+[
+  {"id":"sloper","scope":"local","name":"The Park Sloper","url":"https://parksloper.com/events","format":"sloper"},
+  {"id":"prospect","scope":"local","name":"Prospect Park Alliance","url":"https://www.prospectpark.org/events/","feed":"https://www.prospectpark.org/wp-json/tribe/events/v1/events?per_page=50","format":"tribe","category":"Outdoors & nature"},
+  {"id":"cb6","scope":"local","name":"Brooklyn Community Board 6","url":"https://brooklyncb6.cityofnewyork.us/calendar/","feed":"https://brooklyncb6.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50","format":"tribe","category":"Community"},
+  {"id":"bkcm","scope":"local","name":"Brooklyn Conservatory of Music","url":"https://bkcm.org/events/","format":"bkcm","category":"Music & nightlife"},
+  {"id":"gowanus","scope":"local","name":"Gowanus on allcalendars.nyc","url":"https://allcalendars.nyc/neighborhoods/gowanus","format":"neighborhood"},
+  {"id":"gallery","scope":"local","name":"The Gallery Players","url":"https://www.galleryplayers.com/","format":"link"},
+  {"id":"arts-gowanus","scope":"local","name":"Arts Gowanus","url":"https://www.artsgowanus.org/","format":"link"},
+  {"id":"nyc-picks","scope":"nyc","name":"allcalendars.nyc picks","url":"https://allcalendars.nyc/month","format":"month","category":"Arts & culture"},
+  {"id":"nyc-parks","scope":"nyc","name":"NYC Parks","url":"https://www.nycgovparks.org/events","feed":"https://www.nycgovparks.org/xml/events_300_rss.xml","format":"parks"},
+  {"id":"east-village","scope":"nyc","name":"East Village on allcalendars.nyc","url":"https://allcalendars.nyc/neighborhoods/east-village","format":"neighborhood"},
+  {"id":"lic","scope":"nyc","name":"Long Island City on allcalendars.nyc","url":"https://allcalendars.nyc/neighborhoods/long-island-city","format":"neighborhood"},
+  {"id":"lincoln","scope":"nyc","name":"Lincoln Center Atrium","url":"https://www.lincolncenter.org/series/lincoln-center-presents/v/calendar","format":"lincoln","searchable":true,"feed":"https://www.lincolncenter.org/venue/atrium/v/calendar","category":"Arts & culture"},
+  {"id":"bam","scope":"nyc","name":"BAM","url":"https://www.bam.org/","format":"link"},
+  {"id":"met","scope":"nyc","name":"The Met","url":"https://www.metmuseum.org/events","format":"met","searchable":true},
+  {"id":"nypl","scope":"nyc","name":"New York Public Library","url":"https://www.nypl.org/events/calendar","format":"link"},
+  {"id":"brooklyn-museum","scope":"nyc","name":"Brooklyn Museum","url":"https://www.brooklynmuseum.org/programs","format":"link"},
+  {"id":"queens-museum","scope":"nyc","name":"Queens Museum","url":"https://queensmuseum.org/events/","format":"link"},
+  {"id":"poster-house","scope":"nyc","name":"Poster House","url":"https://posterhouse.org/events/","feed":"https://posterhouse.org/wp-json/tribe/events/v1/events?per_page=30","format":"tribe","category":"Arts & culture","searchable":true},
+  {"id":"moca","scope":"nyc","name":"Museum of Chinese in America","url":"https://www.mocanyc.org/events/","feed":"https://www.mocanyc.org/wp-json/tribe/events/v1/events?per_page=30","format":"tribe","category":"Arts & culture","searchable":true}
+]
