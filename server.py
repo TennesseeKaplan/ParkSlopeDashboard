@@ -8,17 +8,18 @@ from html import unescape
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Lock
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import Request, urlopen
 
-from feeds import PARSERS, parse_clock
+from added_sources import read_added_sources
+from feeds import PARSERS, dated_paragraphs, ical, jsonld, parse_clock, squarespace, tribe
 
 ROOT = Path(__file__).parent
 SOURCE = "https://parksloper.com"
 CACHE_SECONDS = 1800
 cache = {}
 locks = {"local": Lock(), "nyc": Lock()}
-SOURCES = json.loads((ROOT / "sources.json").read_text())
+SOURCES = [*json.loads((ROOT / "sources.json").read_text()), *read_added_sources(ROOT)]
 
 
 def plain(markup):
@@ -51,14 +52,45 @@ def parse_events(page):
     return list(events.values())
 
 
-def load_source(source):
-    request = Request(source.get("feed", source["url"]), headers={"User-Agent": "ParkSlopeDashboard/1.0"})
+def fetch_source(url):
+    request = Request(url, headers={"User-Agent": "ParkSlopeDashboard/1.0"})
     with urlopen(request, timeout=8) as response:
         body = response.read(12_000_001)
         encoding = response.headers.get_content_charset("utf-8")
     if len(body) > 12_000_000:
         raise ValueError("Source exceeds listing size limit")
-    page = body.decode(encoding, errors="replace")
+    return body.decode(encoding, errors="replace")
+
+
+def auto_events(source, page):
+    if page.lstrip().startswith("BEGIN:VCALENDAR"):
+        return list(filter(None, ical(source, page, plain)))
+    try:
+        data = json.loads(page)
+    except ValueError:
+        data = None
+    if isinstance(data, dict) and isinstance(data.get("events"), list):
+        return list(filter(None, tribe(source, page, plain)))
+    if isinstance(data, dict) and ("upcoming" in data or "past" in data):
+        return list(filter(None, squarespace(source, page, plain)))
+    if isinstance(data, dict) and isinstance(data.get("mainContent"), str):
+        page = data["mainContent"]
+    return list(filter(None, jsonld(source, page, plain))) or list(filter(None, dated_paragraphs(source, page, plain)))
+
+
+def load_source(source):
+    url = source.get("feed", source["url"])
+    page = fetch_source(url)
+    if source["format"] == "auto":
+        events = auto_events(source, page)
+        if not events and ("squarespace.com" in page or "squarespace-cdn.com" in page):
+            parts = urlsplit(url)
+            query = parse_qs(parts.query)
+            query["format"] = ["json"]
+            events = auto_events(source, fetch_source(parts._replace(query=urlencode(query, doseq=True)).geturl()))
+        if not events:
+            raise ValueError("No supported dated listings found")
+        return events
     if source["format"] == "sloper":
         return parse_events(page)
     return [event for event in PARSERS[source["format"]](source, page, plain) if event]
@@ -112,7 +144,7 @@ def get_events(scope):
                         by_source[key] = json.loads((ROOT / "events.json").read_text())
                         for event in by_source[key]:
                             event["source"] = "sloper"
-                    statuses[key] = "cached" if key in by_source else "offline"
+                    statuses[key] = "cached" if key in by_source else "link" if source["format"] == "auto" else "offline"
         # Copy rows because merging enriches the display record and must preserve each source's originals.
         listings = [event.copy() for rows in by_source.values() for event in rows]
         result = {

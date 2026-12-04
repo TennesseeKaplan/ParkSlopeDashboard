@@ -36,3 +36,5 @@ The **Publish event calendar** workflow builds and deploys the site on pushes to
 Squarespace venues such as Forever Brewing can use `squarespace` with the public calendar's `?format=json` URL as the feed.
 
 If Pages is still deploying from the root of `main`, `python3 build_pages.py --legacy` refreshes the checked-in entry page and snapshots. Commit the generated `index.html` and `public/data/` to publish that refresh. Scheduled refreshes use the GitHub Actions source.
+
+A repository contributor can also open **Event sources → Add a business or calendar** in either dashboard. The form prefills a new source file in GitHub. Confirm the commit to run the Pages workflow. Sources under `venue_sources/` are picked up automatically, without changing the Python adapters. The importer recognizes structured event pages, Squarespace event feeds, WordPress Events Calendar JSON feeds, explicitly dated iCalendar entries, and some pages with dated paragraphs. Other pages appear as website links. iCalendar recurrence rules are not expanded.

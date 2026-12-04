@@ -157,3 +157,11 @@ select, .site-controls input, .manual-event input, .plan-fields input {
   .plan { grid-template-columns: 1fr; }
   .source-link { padding: 5px 6px; }
 }
+
+.add-source { border-top: 1px solid var(--line); }
+.add-source form { padding: 0 14px 14px; }
+.add-source form p { margin: 0 0 8px; color: var(--muted); font-size: 13px; }
+.add-source .site-controls { align-items: end; }
+.add-source label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; }
+.add-source label input { width: min(250px, 70vw); }
+#add-source-status:not(:empty) { margin-top: 10px; }

@@ -258,3 +258,90 @@ def squarespace(source, body, plain):
 
 
 PARSERS["squarespace"] = squarespace
+
+
+def dated_paragraphs(source, body, plain):
+    """Read calendar pages that use bold weekday/month/day labels."""
+    date_pattern = re.compile(
+        r"([A-Za-z]+),\s+([A-Za-z]+)\.?\s+(\d{1,2})(?:st|nd|rd|th)?(?:,\s*(\d{4}))?:?",
+        re.I,
+    )
+    time_pattern = re.compile(
+        r"(?<!\d)(\d{1,2}(?::\d{2})?)\s*(am|pm)?\s*[-–—]\s*(\d{1,2}(?::\d{2})?)\s*(am|pm)\b",
+        re.I,
+    )
+    current = today()
+    for label, content in re.findall(r"<p\b[^>]*>\s*<strong\b[^>]*>(.*?)</strong>(.*?)</p>", body, re.S | re.I):
+        match = date_pattern.fullmatch(plain(label))
+        if not match:
+            continue
+        weekday, month, number, explicit_year = match.groups()
+        for year in ([int(explicit_year)] if explicit_year else range(current.year - 1, current.year + 2)):
+            try:
+                day = datetime.strptime(f"{month[:3]} {number} {year}", "%b %d %Y").date()
+            except ValueError:
+                continue
+            if day.strftime("%a").lower() == weekday[:3].lower() and (
+                current - timedelta(days=35) <= day <= current + timedelta(days=366 if explicit_year else 120)
+            ):
+                break
+        else:
+            continue
+        text = plain(content)
+        times = time_pattern.search(text)
+        title = re.split(r"\.\s+(?:Free|Tickets|RSVP)\b", text, maxsplit=1, flags=re.I)[0]
+        free = bool(re.search(r"(?:^|[.!]\s*)Free(?:\s+(?:entry|admission))?(?:[.\s-]|$)", text, re.I))
+        if times:
+            title = re.sub(r"(?:\bfrom|[-–—])?\s*$", "", text[:times.start()]).strip()
+            first_hour, first_meridiem, last_hour, last_meridiem = times.groups()
+            last_clock = parse_clock(last_hour + last_meridiem)
+            first_clock = parse_clock(first_hour + (first_meridiem or last_meridiem))
+            if first_clock and last_clock:
+                first = local_timestamp(f"{day}T{first_clock}")
+                last = local_timestamp(f"{day}T{last_clock}")
+                if not first_meridiem and last < first and first - last > timedelta(hours=6):
+                    first -= timedelta(hours=12)
+                if last < first:
+                    last += timedelta(days=1)
+                yield timed_listing(source, title, first, last, source["name"],
+                                    category(title, "Community"), free, "")
+                continue
+        yield listing(source, title, day.isoformat(), venue=source["name"], topic=category(title, "Community"), free=free)
+
+
+def ical(source, body, plain):
+    """Read dated occurrences from an iCalendar feed."""
+    unfolded = re.sub(r"\r?\n[ \t]", "", body)
+    events = re.findall(r"^BEGIN:VEVENT\r?\n(.*?)^END:VEVENT\b", unfolded, re.M | re.S)
+
+    def get_text(value):
+        return re.sub(r"\\([,;\\nN])", lambda match: " " if match[1].lower() == "n" else match[1], value)
+
+    def parse_stamp(value, options):
+        if re.fullmatch(r"\d{8}", value):
+            return datetime.strptime(value, "%Y%m%d").replace(tzinfo=NY), True
+        utc = value.endswith("Z")
+        value = value.removesuffix("Z")
+        stamp = datetime.strptime(value, "%Y%m%dT%H%M%S")
+        zone = "UTC" if utc else next((option[5:].strip('"') for option in options if option.startswith("TZID=")), NY.key)
+        return stamp.replace(tzinfo=ZoneInfo(zone)).astimezone(NY), False
+
+    for body in events:
+        fields = {}
+        for line in body.splitlines():
+            key, separator, value = line.partition(":")
+            if separator:
+                name, *options = key.split(";")
+                fields[name] = (value, options)
+        if "DTSTART" not in fields or fields.get("STATUS", ("",))[0] == "CANCELLED":
+            continue
+        try:
+            first, all_day = parse_stamp(*fields["DTSTART"])
+            last = parse_stamp(*fields["DTEND"])[0] if "DTEND" in fields else None
+        except (ValueError, KeyError):
+            continue
+        title = get_text(fields.get("SUMMARY", ("",))[0])
+        place = get_text(fields.get("LOCATION", (source["name"],))[0])
+        url = fields.get("URL", ("",))[0]
+        if today() - timedelta(days=35) <= first.date() <= today() + timedelta(days=366):
+            yield timed_listing(source, title, first, last, place, category(title, "Community"), False, url, all_day)
