@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#273b2b">
+  <title>Park Slope Local | Neighborhood Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="wrap mast-inner">
+    <a class="brand" href="/"><span class="brand-icon" aria-hidden="true">✳</span> Park Slope Local</a>
+    <nav aria-label="Main navigation"><a href="#calendar">Calendar</a><a href="#highlights">Highlights</a></nav>
+    <span class="location">Brooklyn, NY</span>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <span class="eyebrow">THE NEIGHBORHOOD CALENDAR</span>
+        <h1 id="page-title">This week in<br>Park Slope.</h1>
+        <p>From Prospect Park to Fifth Avenue, see what’s happening around the neighborhood.</p>
+        <a class="hero-link" href="#calendar">Explore the calendar <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Illustrative photograph of Brooklyn brownstones"></div>
+    </section>
+    <section id="highlights" aria-labelledby="highlights-title">
+      <div class="section-title"><div><span class="eyebrow">AROUND THE SLOPE</span><h2 id="highlights-title">Weekly highlights</h2></div><a href="#calendar">See the full week <span aria-hidden="true">↘</span></a></div>
+      <div id="picks" class="picks"></div>
+    </section>
+    <section id="calendar" aria-labelledby="calendar-title">
+      <div class="section-title"><div><span class="eyebrow">MONDAY TO SUNDAY</span><h2 id="calendar-title">The weekly calendar</h2></div><div class="views" aria-label="Calendar layout"><button id="grid" type="button" aria-pressed="true">Week</button><button id="list" type="button" aria-pressed="false">List</button></div></div>
+      <div class="toolbar">
+        <div class="week-controls"><button id="previous" aria-label="Previous week">←</button><h3 id="range"></h3><button id="next" aria-label="Next week">→</button><button id="today">This week</button></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search events or venues" aria-label="Search events or venues"></label>
+      </div>
+      <div class="filters" id="filters" aria-label="Event filters"></div>
+      <p id="status" role="status">Loading neighborhood events…</p>
+      <div id="calendar-days" class="days"></div>
+    </section>
+  </main>
+  <footer class="wrap"><span>Park Slope Local</span><span>Listings from <a href="https://parksloper.com/events">The Park Sloper</a>. Times are shown in New York time.</span></footer>
+</body>
+</html>

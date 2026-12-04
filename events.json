@@ -1,0 +1,3893 @@
+[
+  {
+    "id": "tgif-afterschool-story-and-craft-hour-2026-12-04-75f09a18",
+    "title": "TGIF! Afterschool Story and Craft Hour",
+    "date": "2026-12-04",
+    "time": "2pm-4pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/tgif-afterschool-story-and-craft-hour-2026-12-04-75f09a18"
+  },
+  {
+    "id": "grand-army-plaza-menorah-lighting-2026-12-04-0bebfb9d",
+    "title": "Grand Army Plaza Menorah Lighting",
+    "date": "2026-12-04",
+    "time": "3:30pm-5pm",
+    "venue": "Prospect Park",
+    "categories": [
+      "Community",
+      "Music & nightlife"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/grand-army-plaza-menorah-lighting-2026-12-04-0bebfb9d"
+  },
+  {
+    "id": "teen-time-dungeons-and-dragons-2026-12-04-30efb499",
+    "title": "Teen Time: Dungeons and Dragons",
+    "date": "2026-12-04",
+    "time": "4pm-5pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/teen-time-dungeons-and-dragons-2026-12-04-30efb499"
+  },
+  {
+    "id": "diy-fridays-2026-12-04-6e2d6020",
+    "title": "DIY Fridays",
+    "date": "2026-12-04",
+    "time": "4pm-5pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/diy-fridays-2026-12-04-6e2d6020"
+  },
+  {
+    "id": "sold-out-demetri-martin-standup-comedy-for-christmas-2026-12-04-8d046474",
+    "title": "Demetri Martin: Standup Comedy for Christmas",
+    "date": "2026-12-04",
+    "time": "7pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/sold-out-demetri-martin-standup-comedy-for-christmas-2026-12-04-8d046474"
+  },
+  {
+    "id": "whiplash-2026-12-04-b1808e04",
+    "title": "Whiplash",
+    "date": "2026-12-04",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/whiplash-2026-12-04-b1808e04"
+  },
+  {
+    "id": "the-bureau-band-plays-freddy-s-bar-2026-12-04-2170ece1",
+    "title": "The Bureau Band Plays Freddy's Bar",
+    "date": "2026-12-04",
+    "time": "8pm-8:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-bureau-band-plays-freddy-s-bar-2026-12-04-2170ece1"
+  },
+  {
+    "id": "albi-single-release-party-full-band-2026-12-04-1aa9fb01",
+    "title": "Albi: Single Release Party - Full Band",
+    "date": "2026-12-04",
+    "time": "9pm-9:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/albi-single-release-party-full-band-2026-12-04-1aa9fb01"
+  },
+  {
+    "id": "isa-medina-and-friends-2026-12-04-d28b289f",
+    "title": "Isa Medina and Friends",
+    "date": "2026-12-04",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/isa-medina-and-friends-2026-12-04-d28b289f"
+  },
+  {
+    "id": "apocalypse-mas-2026-12-04-573b9ce5",
+    "title": "Apocalypse-mas!",
+    "date": "2026-12-04",
+    "time": "10pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/apocalypse-mas-2026-12-04-573b9ce5"
+  },
+  {
+    "id": "dead-reef-2026-12-04-8d49fe8a",
+    "title": "Dead Reef",
+    "date": "2026-12-04",
+    "time": "10pm-10:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/dead-reef-2026-12-04-8d49fe8a"
+  },
+  {
+    "id": "afrobeats-friends-brooklyn-s-biggest-afrobeats-party-2026-12-04-1fc8acf1",
+    "title": "AFROBEATS & FRIENDS - Brooklyn's Biggest Afrobeats Party",
+    "date": "2026-12-04",
+    "time": "11pm",
+    "venue": "littlefield",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/afrobeats-friends-brooklyn-s-biggest-afrobeats-party-2026-12-04-1fc8acf1"
+  },
+  {
+    "id": "the-scrabs-2026-12-04-3a20611b",
+    "title": "The Scrabs",
+    "date": "2026-12-04",
+    "time": "11pm-11:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-scrabs-2026-12-04-3a20611b"
+  },
+  {
+    "id": "karaoke-tremendous-2026-12-04-3685590d",
+    "title": "KARAOKE TREMENDOUS",
+    "date": "2026-12-04",
+    "time": "11:59pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/karaoke-tremendous-2026-12-04-3685590d"
+  },
+  {
+    "id": "nycruns-ugly-sweater-5k-2026-12-05-3b02506b",
+    "title": "NYCRUNS Ugly Sweater 5K",
+    "date": "2026-12-05",
+    "time": "7am-11am",
+    "venue": "Prospect Park",
+    "categories": [
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/nycruns-ugly-sweater-5k-2026-12-05-3b02506b"
+  },
+  {
+    "id": "fido-coffee-bark-2026-12-05-67c862bc",
+    "title": "FIDO Coffee Bark",
+    "date": "2026-12-05",
+    "time": "7:30am-8:30am",
+    "venue": "Prospect Park",
+    "categories": [
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/fido-coffee-bark-2026-12-05-67c862bc"
+  },
+  {
+    "id": "greenmarket-at-grand-army-plaza-2026-12-05-3796a894",
+    "title": "Greenmarket at Grand Army Plaza",
+    "date": "2026-12-05",
+    "time": "8am-4pm",
+    "venue": "Grand Army Plaza",
+    "categories": [
+      "Food & markets"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/greenmarket-at-grand-army-plaza-2026-12-05-3796a894"
+  },
+  {
+    "id": "photos-with-santa-at-old-stone-house-2026-2026-12-05-836be571",
+    "title": "Photos with Santa at Old Stone House 2026!",
+    "date": "2026-12-05",
+    "time": "10am-10:15am",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/photos-with-santa-at-old-stone-house-2026-2026-12-05-836be571"
+  },
+  {
+    "id": "introduction-to-birdwatching-outings-2026-12-05-2cb964a2",
+    "title": "Introduction to Birdwatching Outings",
+    "date": "2026-12-05",
+    "time": "10am-12pm",
+    "venue": "Audubon Center at the Boathouse",
+    "categories": [
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/introduction-to-birdwatching-outings-2026-12-05-2cb964a2"
+  },
+  {
+    "id": "holiday-artisans-bazaar-brooklyn-pop-up-x-old-stone-house-2026-12-05-1bdd178c",
+    "title": "Holiday Artisans Bazaar: Brooklyn Pop Up x Old Stone House",
+    "date": "2026-12-05",
+    "time": "10am-4pm",
+    "venue": "4th Street Plaza at 5th Avenue",
+    "categories": [
+      "Food & markets",
+      "Arts & culture",
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/holiday-artisans-bazaar-brooklyn-pop-up-x-old-stone-house-2026-12-05-1bdd178c"
+  },
+  {
+    "id": "letter-writing-club-2026-12-05-422afb00",
+    "title": "Letter Writing Club",
+    "date": "2026-12-05",
+    "time": "10:30am-12pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/letter-writing-club-2026-12-05-422afb00"
+  },
+  {
+    "id": "saturday-storytime-2026-12-05-eeaf3db4",
+    "title": "Saturday Storytime",
+    "date": "2026-12-05",
+    "time": "11am-11:30am",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/saturday-storytime-2026-12-05-eeaf3db4"
+  },
+  {
+    "id": "fiddler-on-the-roof-2026-12-05-24c3b520",
+    "title": "Fiddler on the Roof",
+    "date": "2026-12-05",
+    "time": "11am-2:11pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/fiddler-on-the-roof-2026-12-05-24c3b520"
+  },
+  {
+    "id": "gowanus-artists-holiday-market-and-open-studios-2026-12-05-0d135bce",
+    "title": "Gowanus Artists' Holiday Market and Open Studios",
+    "date": "2026-12-05",
+    "time": "12pm-5pm",
+    "venue": "498 Sackett Street",
+    "categories": [
+      "Food & markets",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gowanus-artists-holiday-market-and-open-studios-2026-12-05-0d135bce"
+  },
+  {
+    "id": "eyes-wide-shut-2026-12-05-87e65e3f",
+    "title": "Eyes Wide Shut",
+    "date": "2026-12-05",
+    "time": "12pm-2:49pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/eyes-wide-shut-2026-12-05-87e65e3f"
+  },
+  {
+    "id": "sigma-storytime-2026-12-05-e1ee94cc",
+    "title": "Sigma Storytime",
+    "date": "2026-12-05",
+    "time": "12pm-1pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/sigma-storytime-2026-12-05-e1ee94cc"
+  },
+  {
+    "id": "skate-with-santa-at-lakeside-2026-12-05-de8eb614",
+    "title": "Skate with Santa at Lakeside",
+    "date": "2026-12-05",
+    "time": "12:30pm-12:45pm",
+    "venue": "LeFrak Center at Lakeside",
+    "categories": [
+      "Kids & family",
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/skate-with-santa-at-lakeside-2026-12-05-de8eb614"
+  },
+  {
+    "id": "discover-green-wood-trolley-tour-2026-12-05-00843c53",
+    "title": "Discover Green-Wood Trolley Tour",
+    "date": "2026-12-05",
+    "time": "1pm-3pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture",
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/discover-green-wood-trolley-tour-2026-12-05-00843c53"
+  },
+  {
+    "id": "brooklyn-public-library-crocheting-workshop-with-maggie-koluch-2026-12-05-e82d7941",
+    "title": "Brooklyn Public Library: Crocheting Workshop with Maggie Koluch",
+    "date": "2026-12-05",
+    "time": "1pm-3pm",
+    "venue": "Brooklyn Public Library",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/brooklyn-public-library-crocheting-workshop-with-maggie-koluch-2026-12-05-e82d7941"
+  },
+  {
+    "id": "events-for-youth-families-night-ride-by-stories-with-alexander-2026-12-05-84e3262c",
+    "title": "Events for Youth & Families: Night Ride by Stories with ALEXANDER",
+    "date": "2026-12-05",
+    "time": "1pm-2pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/events-for-youth-families-night-ride-by-stories-with-alexander-2026-12-05-84e3262c"
+  },
+  {
+    "id": "junior-volunteer-corps-2026-12-05-c025bc0b",
+    "title": "Junior Volunteer Corps",
+    "date": "2026-12-05",
+    "time": "1pm-3pm",
+    "venue": "Prospect Park",
+    "categories": [
+      "Kids & family",
+      "Community",
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/junior-volunteer-corps-2026-12-05-c025bc0b"
+  },
+  {
+    "id": "ma-s-house-reunion-2026-12-05-ee811930",
+    "title": "Ma's House Reunion",
+    "date": "2026-12-05",
+    "time": "2pm-6pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ma-s-house-reunion-2026-12-05-ee811930"
+  },
+  {
+    "id": "chess-workshop-2026-12-05-11ec2700",
+    "title": "Chess Workshop",
+    "date": "2026-12-05",
+    "time": "2:30pm-4:30pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/chess-workshop-2026-12-05-11ec2700"
+  },
+  {
+    "id": "moss-holiday-scavenger-hunt-on-smith-street-2026-12-05-f681360d",
+    "title": "MOSS Holiday Scavenger Hunt on Smith Street",
+    "date": "2026-12-05",
+    "time": "3pm-6pm",
+    "venue": "Smith Street",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/moss-holiday-scavenger-hunt-on-smith-street-2026-12-05-f681360d"
+  },
+  {
+    "id": "liam-dalton-live-2026-12-05-efac0e5f",
+    "title": "Liam Dalton Live",
+    "date": "2026-12-05",
+    "time": "5pm-6:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/liam-dalton-live-2026-12-05-efac0e5f"
+  },
+  {
+    "id": "the-writers-studio-reading-series-2026-12-05-766efe62",
+    "title": "The Writers Studio- reading series",
+    "date": "2026-12-05",
+    "time": "5pm-7pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-writers-studio-reading-series-2026-12-05-766efe62"
+  },
+  {
+    "id": "sacred-hearts-st-stephen-annual-star-lighting-2026-12-05-5e1dca12",
+    "title": "Sacred Hearts & St. Stephen: Annual Star Lighting",
+    "date": "2026-12-05",
+    "time": "5:45pm-7pm",
+    "venue": "Sacred Hearts &#038; St. Stephen Parish",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/sacred-hearts-st-stephen-annual-star-lighting-2026-12-05-5e1dca12"
+  },
+  {
+    "id": "ash-diggs-dan-yang-alex-murdoch-do-some-shit-at-union-hall-2026-12-05-197cb0d2",
+    "title": "Ash Diggs, Dan Yang, & Alex Murdoch Do Some Shit At Union Hall",
+    "date": "2026-12-05",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ash-diggs-dan-yang-alex-murdoch-do-some-shit-at-union-hall-2026-12-05-197cb0d2"
+  },
+  {
+    "id": "channeling-owen-nyc-indie-rock-2026-12-05-fc3ec6ee",
+    "title": "Channeling Owen, NYC Indie Rock",
+    "date": "2026-12-05",
+    "time": "8pm-8:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/channeling-owen-nyc-indie-rock-2026-12-05-fc3ec6ee"
+  },
+  {
+    "id": "long-gone-west-2026-12-05-d10a97a0",
+    "title": "Long Gone West",
+    "date": "2026-12-05",
+    "time": "9pm-9:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/long-gone-west-2026-12-05-d10a97a0"
+  },
+  {
+    "id": "yoohoo-boys-2026-12-05-b3e78834",
+    "title": "Yoohoo, Boys!",
+    "date": "2026-12-05",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/yoohoo-boys-2026-12-05-b3e78834"
+  },
+  {
+    "id": "denied-w-concrete-sickbay-f-a-c-a-dead-violated-2026-12-05-bde10cc3",
+    "title": "Denied w/ Concrete, Sickbay, F.A.C.A & Dead & Violated",
+    "date": "2026-12-05",
+    "time": "10pm-10:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/denied-w-concrete-sickbay-f-a-c-a-dead-violated-2026-12-05-bde10cc3"
+  },
+  {
+    "id": "eli-allen-2026-12-05-64a279aa",
+    "title": "Eli Allen",
+    "date": "2026-12-05",
+    "time": "10pm-10:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/eli-allen-2026-12-05-64a279aa"
+  },
+  {
+    "id": "dancehall-vs-soca-late-nights-in-brooklyn-2026-12-05-4bca4b3d",
+    "title": "DANCEHALL VS SOCA - Late Nights in Brooklyn",
+    "date": "2026-12-05",
+    "time": "11pm",
+    "venue": "littlefield",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/dancehall-vs-soca-late-nights-in-brooklyn-2026-12-05-4bca4b3d"
+  },
+  {
+    "id": "rod-cardamone-live-acoustic-2026-12-05-4b514c63",
+    "title": "Rod Cardamone \u2014 Live Acoustic",
+    "date": "2026-12-05",
+    "time": "11pm-11:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/rod-cardamone-live-acoustic-2026-12-05-4b514c63"
+  },
+  {
+    "id": "young-adult-friction-an-indie-alt-dance-party-2026-12-05-29e60328",
+    "title": "Young Adult Friction: an indie + alt dance party",
+    "date": "2026-12-05",
+    "time": "11:59pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/young-adult-friction-an-indie-alt-dance-party-2026-12-05-29e60328"
+  },
+  {
+    "id": "sunday-greenmarket-at-bartel-pritchard-square-2026-12-06-df95804d",
+    "title": "Sunday Greenmarket at Bartel-Pritchard Square",
+    "date": "2026-12-06",
+    "time": "9am-2pm",
+    "venue": "Bartel-Pritchard Square",
+    "categories": [
+      "Food & markets",
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/sunday-greenmarket-at-bartel-pritchard-square-2026-12-06-df95804d"
+  },
+  {
+    "id": "park-slope-farmers-market-2026-12-06-a2d7b708",
+    "title": "Park Slope Farmers Market",
+    "date": "2026-12-06",
+    "time": "9am",
+    "venue": "Park Slope",
+    "categories": [
+      "Food & markets"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/park-slope-farmers-market-2026-12-06-a2d7b708"
+  },
+  {
+    "id": "birdwatching-first-sunday-outings-2026-12-06-70fca968",
+    "title": "Birdwatching: First Sunday Outings",
+    "date": "2026-12-06",
+    "time": "10am-1:30pm",
+    "venue": "Audubon Center at the Boathouse",
+    "categories": [
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/birdwatching-first-sunday-outings-2026-12-06-70fca968"
+  },
+  {
+    "id": "urban-park-rangers-doggie-day-hike-2026-12-06-c70ea114",
+    "title": "Urban Park Rangers | Doggie Day Hike",
+    "date": "2026-12-06",
+    "time": "10am-11:30am",
+    "venue": "Prospect Park",
+    "categories": [
+      "Outdoors & nature",
+      "Music & nightlife"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/urban-park-rangers-doggie-day-hike-2026-12-06-c70ea114"
+  },
+  {
+    "id": "grave-beginnings-green-wood-by-trolley-2026-12-06-6e3b32cf",
+    "title": "Grave Beginnings: Green-Wood By Trolley",
+    "date": "2026-12-06",
+    "time": "11am-1pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/grave-beginnings-green-wood-by-trolley-2026-12-06-6e3b32cf"
+  },
+  {
+    "id": "threes-flea-market-holiday-edition-2026-12-06-75dd02f5",
+    "title": "Threes Flea Market - Holiday Edition",
+    "date": "2026-12-06",
+    "time": "12pm-6pm",
+    "venue": "Threes Brewing Gowanus",
+    "categories": [
+      "Food & markets"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/threes-flea-market-holiday-edition-2026-12-06-75dd02f5"
+  },
+  {
+    "id": "bad-santa-2026-12-06-2b9dedb6",
+    "title": "Bad Santa",
+    "date": "2026-12-06",
+    "time": "12pm-1:42pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture",
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/bad-santa-2026-12-06-2b9dedb6"
+  },
+  {
+    "id": "queer-knit-club-2026-12-06-b53f47bb",
+    "title": "Queer Knit Club",
+    "date": "2026-12-06",
+    "time": "1pm-3pm",
+    "venue": "Principles GI Coffee House",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/queer-knit-club-2026-12-06-b53f47bb"
+  },
+  {
+    "id": "conifers-2026-12-06-daccd868",
+    "title": "Conifers",
+    "date": "2026-12-06",
+    "time": "2pm-3pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/conifers-2026-12-06-daccd868"
+  },
+  {
+    "id": "gallery-opening-history-to-secure-these-rights-2026-12-06-365d1e9e",
+    "title": "Gallery Opening: \u201cHistory: To Secure These Rights\u201d",
+    "date": "2026-12-06",
+    "time": "2:15pm-4:15pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gallery-opening-history-to-secure-these-rights-2026-12-06-365d1e9e"
+  },
+  {
+    "id": "richard-on-piano-in-the-frontroom-every-1st-3rd-sunday-2026-12-06-b9d90feb",
+    "title": "Richard on Piano in the Frontroom (Every 1st & 3rd Sunday!)",
+    "date": "2026-12-06",
+    "time": "4pm-6pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/richard-on-piano-in-the-frontroom-every-1st-3rd-sunday-2026-12-06-b9d90feb"
+  },
+  {
+    "id": "becca-bastos-is-syncing-2026-12-06-a94372c9",
+    "title": "Becca Bastos is SYNCING",
+    "date": "2026-12-06",
+    "time": "4:30pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/becca-bastos-is-syncing-2026-12-06-a94372c9"
+  },
+  {
+    "id": "steve-martin-presents-with-andrew-dismukes-and-michael-good-2026-12-06-a8c752b9",
+    "title": "Steve Martin Presents with Andrew Dismukes and Michael Good",
+    "date": "2026-12-06",
+    "time": "5pm-6:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/steve-martin-presents-with-andrew-dismukes-and-michael-good-2026-12-06-a8c752b9"
+  },
+  {
+    "id": "jenny-alex-try-new-jokes-2026-12-06-102efd3d",
+    "title": "Jenny & Alex Try New Jokes",
+    "date": "2026-12-06",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/jenny-alex-try-new-jokes-2026-12-06-102efd3d"
+  },
+  {
+    "id": "about-last-night-dating-disaster-stories-nyc-2026-12-06-3aac6077",
+    "title": "About Last Night: Dating Disaster Stories NYC!",
+    "date": "2026-12-06",
+    "time": "8pm-10pm",
+    "venue": "littlefield",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/about-last-night-dating-disaster-stories-nyc-2026-12-06-3aac6077"
+  },
+  {
+    "id": "sexual-health-mobile-medical-unit-2026-12-07-d577ee43",
+    "title": "Sexual Health Mobile Medical Unit",
+    "date": "2026-12-07",
+    "time": "10am-3pm",
+    "venue": "Prospect Park",
+    "categories": [
+      "Community"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/sexual-health-mobile-medical-unit-2026-12-07-d577ee43"
+  },
+  {
+    "id": "storytime-2026-12-07-b37c6a24",
+    "title": "Storytime",
+    "date": "2026-12-07",
+    "time": "10:30am-11am",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/storytime-2026-12-07-b37c6a24"
+  },
+  {
+    "id": "all-ages-storytime-2026-12-07-8bb0d903",
+    "title": "All Ages Storytime",
+    "date": "2026-12-07",
+    "time": "10:30am-11am",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/all-ages-storytime-2026-12-07-8bb0d903"
+  },
+  {
+    "id": "afternoon-figure-drawing-2026-12-07-5f1fc579",
+    "title": "Afternoon Figure Drawing",
+    "date": "2026-12-07",
+    "time": "3pm-5pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/afternoon-figure-drawing-2026-12-07-5f1fc579"
+  },
+  {
+    "id": "spanish-storytime-2026-12-07-71e275ef",
+    "title": "Spanish Storytime",
+    "date": "2026-12-07",
+    "time": "3:30pm-4pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/spanish-storytime-2026-12-07-71e275ef"
+  },
+  {
+    "id": "maker-monday-2026-12-07-fd1bff2f",
+    "title": "Maker Monday",
+    "date": "2026-12-07",
+    "time": "4pm-5pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/maker-monday-2026-12-07-fd1bff2f"
+  },
+  {
+    "id": "yoga-2026-12-07-5c4cb9ac",
+    "title": "Yoga",
+    "date": "2026-12-07",
+    "time": "4pm-5pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/yoga-2026-12-07-5c4cb9ac"
+  },
+  {
+    "id": "brooklyn-cruise-terminal-community-fund-community-meeting-2-2026-12-07-a5289f3b",
+    "title": "Brooklyn Cruise Terminal Community Fund: Community Meeting #2",
+    "date": "2026-12-07",
+    "time": "5:30pm-8pm",
+    "venue": "Pioneer Works",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/brooklyn-cruise-terminal-community-fund-community-meeting-2-2026-12-07-a5289f3b"
+  },
+  {
+    "id": "the-shop-around-the-corner-2026-12-07-e1f421c7",
+    "title": "The Shop Around the Corner",
+    "date": "2026-12-07",
+    "time": "7pm-8:49pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-shop-around-the-corner-2026-12-07-e1f421c7"
+  },
+  {
+    "id": "dead-city-punx-2026-12-07-fc0c2150",
+    "title": "Dead City Punx",
+    "date": "2026-12-07",
+    "time": "7pm-8:21pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture",
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/dead-city-punx-2026-12-07-fc0c2150"
+  },
+  {
+    "id": "frankenstein-s-baby-2026-12-07-5c6d7f0b",
+    "title": "Frankenstein's Baby",
+    "date": "2026-12-07",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/frankenstein-s-baby-2026-12-07-5c6d7f0b"
+  },
+  {
+    "id": "the-moth-storyslam-2026-12-07-52a2f61d",
+    "title": "The Moth StorySLAM",
+    "date": "2026-12-07",
+    "time": "8pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-moth-storyslam-2026-12-07-52a2f61d"
+  },
+  {
+    "id": "while-you-were-screening-a-night-of-short-films-and-standup-2026-12-07-46c6ec11",
+    "title": "While You Were Screening: A Night of Short Films and Standup",
+    "date": "2026-12-07",
+    "time": "8pm-11pm",
+    "venue": "littlefield",
+    "categories": [
+      "Comedy",
+      "Arts & culture",
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/while-you-were-screening-a-night-of-short-films-and-standup-2026-12-07-46c6ec11"
+  },
+  {
+    "id": "toddler-takeover-at-the-green-house-2026-12-08-d753c975",
+    "title": "Toddler Takeover at the Green-House",
+    "date": "2026-12-08",
+    "time": "10am-11:30am",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/toddler-takeover-at-the-green-house-2026-12-08-d753c975"
+  },
+  {
+    "id": "kids-create-2026-12-08-b7fc03f7",
+    "title": "Kids Create",
+    "date": "2026-12-08",
+    "time": "3pm-3:45pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/kids-create-2026-12-08-b7fc03f7"
+  },
+  {
+    "id": "build-with-lego-2026-12-08-a7f6d941",
+    "title": "Build with LEGO",
+    "date": "2026-12-08",
+    "time": "3:30pm-4:15pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/build-with-lego-2026-12-08-a7f6d941"
+  },
+  {
+    "id": "anime-club-central-2026-12-08-6c49a3fb",
+    "title": "Anime Club @ Central",
+    "date": "2026-12-08",
+    "time": "4pm-5pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/anime-club-central-2026-12-08-6c49a3fb"
+  },
+  {
+    "id": "brooklyn-robotics-league-2026-12-08-66d7f078",
+    "title": "Brooklyn Robotics League",
+    "date": "2026-12-08",
+    "time": "4pm-5pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/brooklyn-robotics-league-2026-12-08-66d7f078"
+  },
+  {
+    "id": "menorah-lighting-on-park-slope-s-5th-avenue-2026-12-08-3f008244",
+    "title": "Menorah Lighting on Park Slope's 5th Avenue",
+    "date": "2026-12-08",
+    "time": "4:30pm-5:30pm",
+    "venue": "4th Street and 5th Avenue",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/menorah-lighting-on-park-slope-s-5th-avenue-2026-12-08-3f008244"
+  },
+  {
+    "id": "read-sing-make-2026-12-08-f5aacdb4",
+    "title": "Read, Sing, Make",
+    "date": "2026-12-08",
+    "time": "4:30pm-5:15pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/read-sing-make-2026-12-08-f5aacdb4"
+  },
+  {
+    "id": "ken-siegelman-s-brooklyn-poetry-outreach-featuring-brenda-j-gannam-2026-12-08-932b6b83",
+    "title": "Ken Siegelman\u2019s Brooklyn Poetry Outreach featuring Brenda J. Gannam",
+    "date": "2026-12-08",
+    "time": "5:30pm-7:30pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ken-siegelman-s-brooklyn-poetry-outreach-featuring-brenda-j-gannam-2026-12-08-932b6b83"
+  },
+  {
+    "id": "fac-introduction-to-homebuying-workshop-2026-12-08-90cd54df",
+    "title": "FAC: Introduction to Homebuying Workshop",
+    "date": "2026-12-08",
+    "time": "6pm",
+    "venue": "Park Slope",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/fac-introduction-to-homebuying-workshop-2026-12-08-90cd54df"
+  },
+  {
+    "id": "history-happy-hour-remembering-the-brooklyn-theater-fire-2026-12-08-488f8201",
+    "title": "History Happy Hour: Remembering the Brooklyn Theater Fire",
+    "date": "2026-12-08",
+    "time": "6:30pm-8pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/history-happy-hour-remembering-the-brooklyn-theater-fire-2026-12-08-488f8201"
+  },
+  {
+    "id": "air-mail-2026-12-08-5bbd700b",
+    "title": "Air Mail",
+    "date": "2026-12-08",
+    "time": "7pm-8:40pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/air-mail-2026-12-08-5bbd700b"
+  },
+  {
+    "id": "life-drawing-december-2026-2026-12-08-7b2e9666",
+    "title": "Life Drawing December 2026",
+    "date": "2026-12-08",
+    "time": "7pm-9:30pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/life-drawing-december-2026-2026-12-08-7b2e9666"
+  },
+  {
+    "id": "the-silver-lining-with-gianmarco-soresi-2026-12-08-82fb848f",
+    "title": "The Silver Lining with Gianmarco Soresi",
+    "date": "2026-12-08",
+    "time": "7:30pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-silver-lining-with-gianmarco-soresi-2026-12-08-82fb848f"
+  },
+  {
+    "id": "pretty-major-hosted-by-jay-jurden-2026-12-08-d9895d94",
+    "title": "PRETTY MAJOR Hosted by Jay Jurden",
+    "date": "2026-12-08",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/pretty-major-hosted-by-jay-jurden-2026-12-08-d9895d94"
+  },
+  {
+    "id": "punderdome-nyc-s-comedy-pun-slam-compuntition-is-december-8-2026-12-08-67e2eb99",
+    "title": "PUNDERDOME\u00ae: NYC\u2019s Comedy PUN-SLAM Compuntition is December 8!",
+    "date": "2026-12-08",
+    "time": "8pm-10:30pm",
+    "venue": "littlefield",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/punderdome-nyc-s-comedy-pun-slam-compuntition-is-december-8-2026-12-08-67e2eb99"
+  },
+  {
+    "id": "little-women-2019-2026-12-08-ad1fc360",
+    "title": "Little Women (2019)",
+    "date": "2026-12-08",
+    "time": "8:30pm-10:55pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture",
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/little-women-2019-2026-12-08-ad1fc360"
+  },
+  {
+    "id": "big-joe-s-happiness-exchange-second-tuesdays-monthly-2026-12-08-b1a88b43",
+    "title": "Big Joe's Happiness Exchange-Second Tuesdays monthly",
+    "date": "2026-12-08",
+    "time": "9pm-11pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/big-joe-s-happiness-exchange-second-tuesdays-monthly-2026-12-08-b1a88b43"
+  },
+  {
+    "id": "wednesday-greenmarket-at-bartel-pritchard-square-2026-12-09-103eb8b2",
+    "title": "Wednesday Greenmarket at Bartel-Pritchard Square",
+    "date": "2026-12-09",
+    "time": "8am-2pm",
+    "venue": "Bartel-Pritchard Square",
+    "categories": [
+      "Food & markets",
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/wednesday-greenmarket-at-bartel-pritchard-square-2026-12-09-103eb8b2"
+  },
+  {
+    "id": "nyc-service-mayoral-service-recognition-program-info-session-webinar-2026-12-09-742bfecb",
+    "title": "NYC Service: Mayoral Service Recognition Program Info Session (Webinar)",
+    "date": "2026-12-09",
+    "time": "10am-11am",
+    "venue": "Park Slope",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/nyc-service-mayoral-service-recognition-program-info-session-webinar-2026-12-09-742bfecb"
+  },
+  {
+    "id": "babies-books-2026-12-09-ce6818c2",
+    "title": "Babies & Books",
+    "date": "2026-12-09",
+    "time": "10:30am-11am",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/babies-books-2026-12-09-ce6818c2"
+  },
+  {
+    "id": "toddler-storytime-2026-12-09-b6d0b588",
+    "title": "Toddler Storytime",
+    "date": "2026-12-09",
+    "time": "11:15am-11:45am",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/toddler-storytime-2026-12-09-b6d0b588"
+  },
+  {
+    "id": "jack-and-friends-presents-learn-mandarin-with-bilingual-birdies-2026-12-09-c524ab21",
+    "title": "Jack and Friends Presents: Learn Mandarin with Bilingual Birdies!",
+    "date": "2026-12-09",
+    "time": "4pm-4:45pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family",
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/jack-and-friends-presents-learn-mandarin-with-bilingual-birdies-2026-12-09-c524ab21"
+  },
+  {
+    "id": "teen-time-arts-and-crafts-2026-12-09-f74308f7",
+    "title": "Teen Time: Arts and Crafts",
+    "date": "2026-12-09",
+    "time": "4pm-5pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/teen-time-arts-and-crafts-2026-12-09-f74308f7"
+  },
+  {
+    "id": "math-tutoring-and-homework-help-for-grades-1-8-2026-12-09-e88991c0",
+    "title": "Math Tutoring and Homework Help for Grades 1-8",
+    "date": "2026-12-09",
+    "time": "4pm-5:30pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/math-tutoring-and-homework-help-for-grades-1-8-2026-12-09-e88991c0"
+  },
+  {
+    "id": "teen-tech-time-2026-12-09-e6f9fbf3",
+    "title": "Teen Tech Time",
+    "date": "2026-12-09",
+    "time": "4pm-5pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/teen-tech-time-2026-12-09-e6f9fbf3"
+  },
+  {
+    "id": "gowanus-holiday-market-1-of-5-2026-12-09-2305c5cd",
+    "title": "Gowanus Holiday Market (1 of 5)",
+    "date": "2026-12-09",
+    "time": "5pm-8pm",
+    "venue": "240 3rd Avenue",
+    "categories": [
+      "Food & markets",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gowanus-holiday-market-1-of-5-2026-12-09-2305c5cd"
+  },
+  {
+    "id": "cb6-full-board-meeting-2026-12-09-80d886ea",
+    "title": "CB6 Full Board Meeting",
+    "date": "2026-12-09",
+    "time": "6:30pm-8:30pm",
+    "venue": "Park Slope",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/cb6-full-board-meeting-2026-12-09-80d886ea"
+  },
+  {
+    "id": "once-upon-a-time-in-harlem-2026-12-09-e1206d5e",
+    "title": "Once Upon a Time in Harlem",
+    "date": "2026-12-09",
+    "time": "7pm-8:50pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/once-upon-a-time-in-harlem-2026-12-09-e1206d5e"
+  },
+  {
+    "id": "ruby-setnik-friends-2026-12-09-c65bfa30",
+    "title": "Ruby Setnik & Friends",
+    "date": "2026-12-09",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ruby-setnik-friends-2026-12-09-c65bfa30"
+  },
+  {
+    "id": "larry-christmas-a-comedy-music-holiday-show-2026-12-09-b56d1394",
+    "title": "LARRY CHRISTMAS! A COMEDY & MUSIC HOLIDAY SHOW",
+    "date": "2026-12-09",
+    "time": "7:30pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/larry-christmas-a-comedy-music-holiday-show-2026-12-09-b56d1394"
+  },
+  {
+    "id": "mortified-nyc-live-show-2026-12-09-bba61640",
+    "title": "Mortified NYC Live Show",
+    "date": "2026-12-09",
+    "time": "8pm-11pm",
+    "venue": "littlefield",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/mortified-nyc-live-show-2026-12-09-bba61640"
+  },
+  {
+    "id": "gavin-matts-failure-2026-12-09-5becf6a9",
+    "title": "Gavin Matts: (failure)",
+    "date": "2026-12-09",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gavin-matts-failure-2026-12-09-5becf6a9"
+  },
+  {
+    "id": "grown-up-bike-bus-2026-12-10-5b25306d",
+    "title": "Grown-Up Bike Bus",
+    "date": "2026-12-10",
+    "time": "8am",
+    "venue": "Park Slope",
+    "categories": [
+      "Community",
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/grown-up-bike-bus-2026-12-10-5b25306d"
+  },
+  {
+    "id": "winter-corps-2026-12-10-930cfa80",
+    "title": "Winter Corps",
+    "date": "2026-12-10",
+    "time": "10am-1pm",
+    "venue": "Prospect Park",
+    "categories": [
+      "Community",
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/winter-corps-2026-12-10-930cfa80"
+  },
+  {
+    "id": "prospect-park-stroller-walk-2026-12-10-725f5985",
+    "title": "Prospect Park Stroller Walk",
+    "date": "2026-12-10",
+    "time": "10am-11am",
+    "venue": "Audubon Center at the Boathouse",
+    "categories": [
+      "Kids & family",
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/prospect-park-stroller-walk-2026-12-10-725f5985"
+  },
+  {
+    "id": "total-body-fitness-2026-12-10-cc572afd",
+    "title": "Total Body Fitness",
+    "date": "2026-12-10",
+    "time": "10:30am-11:30am",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/total-body-fitness-2026-12-10-cc572afd"
+  },
+  {
+    "id": "gowanus-holiday-market-2-of-5-2026-12-10-6a8fab00",
+    "title": "Gowanus Holiday Market (2 of 5)",
+    "date": "2026-12-10",
+    "time": "11am-6pm",
+    "venue": "240 3rd Avenue",
+    "categories": [
+      "Food & markets",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gowanus-holiday-market-2-of-5-2026-12-10-6a8fab00"
+  },
+  {
+    "id": "teen-tech-time-2026-12-10-748ddf8e",
+    "title": "Teen Tech Time",
+    "date": "2026-12-10",
+    "time": "4pm-5pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/teen-tech-time-2026-12-10-748ddf8e"
+  },
+  {
+    "id": "teen-resume-and-college-application-help-2026-12-10-a5c02568",
+    "title": "Teen Resume and College Application Help",
+    "date": "2026-12-10",
+    "time": "4pm-5pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/teen-resume-and-college-application-help-2026-12-10-a5c02568"
+  },
+  {
+    "id": "central-lego-robotics-2026-12-10-de68425b",
+    "title": "Central LEGO Robotics",
+    "date": "2026-12-10",
+    "time": "4pm-6pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/central-lego-robotics-2026-12-10-de68425b"
+  },
+  {
+    "id": "tutoring-and-homework-help-for-grades-7-12-2026-12-10-5dc81886",
+    "title": "Tutoring and Homework Help for Grades 7-12",
+    "date": "2026-12-10",
+    "time": "4pm-5:30pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/tutoring-and-homework-help-for-grades-7-12-2026-12-10-5dc81886"
+  },
+  {
+    "id": "zumba-2026-12-10-5f87bb42",
+    "title": "Zumba",
+    "date": "2026-12-10",
+    "time": "5:30pm-6:30pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/zumba-2026-12-10-5f87bb42"
+  },
+  {
+    "id": "member-mingle-members-only-2026-12-10-cdf01a00",
+    "title": "Member Mingle (Members Only)",
+    "date": "2026-12-10",
+    "time": "6pm-8pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/member-mingle-members-only-2026-12-10-cdf01a00"
+  },
+  {
+    "id": "brooklyn-baroque-at-the-old-stone-house-2026-12-10-320d88e1",
+    "title": "Brooklyn Baroque at the Old Stone House",
+    "date": "2026-12-10",
+    "time": "7pm-8:30pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/brooklyn-baroque-at-the-old-stone-house-2026-12-10-320d88e1"
+  },
+  {
+    "id": "community-meeting-and-holiday-party-2026-12-10-d2a9fe1d",
+    "title": "Community Meeting and Holiday Party",
+    "date": "2026-12-10",
+    "time": "7pm-9pm",
+    "venue": "Brooklyn Conservatory of Music",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/community-meeting-and-holiday-party-2026-12-10-d2a9fe1d"
+  },
+  {
+    "id": "jack-shep-presents-wanting-to-be-cool-having-to-be-funny-2026-12-10-08e31683",
+    "title": "Jack Shep presents: Wanting to be Cool, Having to be Funny",
+    "date": "2026-12-10",
+    "time": "7:30pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/jack-shep-presents-wanting-to-be-cool-having-to-be-funny-2026-12-10-08e31683"
+  },
+  {
+    "id": "bodega-chat-live-2026-12-10-f73bda69",
+    "title": "Bodega Chat Live",
+    "date": "2026-12-10",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/bodega-chat-live-2026-12-10-f73bda69"
+  },
+  {
+    "id": "burlesque-in-the-back-2026-12-10-214494a9",
+    "title": "Burlesque in the Back",
+    "date": "2026-12-10",
+    "time": "8pm-10:30pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/burlesque-in-the-back-2026-12-10-214494a9"
+  },
+  {
+    "id": "shouting-at-the-screen-2026-12-10-af214ec1",
+    "title": "Shouting at the Screen",
+    "date": "2026-12-10",
+    "time": "9:15pm-10:50pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture",
+      "Music & nightlife",
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/shouting-at-the-screen-2026-12-10-af214ec1"
+  },
+  {
+    "id": "buttons-with-jer-block-and-adrienne-hunter-2026-12-10-76dbe01f",
+    "title": "Buttons with Jer Block and Adrienne Hunter",
+    "date": "2026-12-10",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/buttons-with-jer-block-and-adrienne-hunter-2026-12-10-76dbe01f"
+  },
+  {
+    "id": "late-night-laughs-a-midnight-comedy-show-after-burlesque-2026-12-10-d49a8c78",
+    "title": "LATE NIGHT LAUGHS! A Midnight Comedy Show After Burlesque",
+    "date": "2026-12-10",
+    "time": "11:30pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/late-night-laughs-a-midnight-comedy-show-after-burlesque-2026-12-10-d49a8c78"
+  },
+  {
+    "id": "gowanus-holiday-market-3-of-5-2026-12-11-21faf837",
+    "title": "Gowanus Holiday Market (3 of 5)",
+    "date": "2026-12-11",
+    "time": "11am-6pm",
+    "venue": "240 3rd Avenue",
+    "categories": [
+      "Food & markets",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gowanus-holiday-market-3-of-5-2026-12-11-21faf837"
+  },
+  {
+    "id": "jack-and-friends-presents-rolie-polie-guacamole-2026-12-11-bc3df4bf",
+    "title": "Jack and Friends Presents: Rolie Polie Guacamole!",
+    "date": "2026-12-11",
+    "time": "2:30pm-3:15pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family",
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/jack-and-friends-presents-rolie-polie-guacamole-2026-12-11-bc3df4bf"
+  },
+  {
+    "id": "ps10-family-movie-night-2026-12-11-b166ea24",
+    "title": "PS10 Family Movie Night",
+    "date": "2026-12-11",
+    "time": "6pm-8pm",
+    "venue": "P.S. 10 Magnet School of Math",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ps10-family-movie-night-2026-12-11-b166ea24"
+  },
+  {
+    "id": "grieving-weaving-2026-12-11-93c4f45c",
+    "title": "Grieving & Weaving",
+    "date": "2026-12-11",
+    "time": "6:30pm-8:30pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/grieving-weaving-2026-12-11-93c4f45c"
+  },
+  {
+    "id": "hack-city-comedy-with-mic-nguyen-and-jenny-arimoto-2026-12-11-63e8bf77",
+    "title": "Hack City Comedy with Mic Nguyen and Jenny Arimoto",
+    "date": "2026-12-11",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/hack-city-comedy-with-mic-nguyen-and-jenny-arimoto-2026-12-11-63e8bf77"
+  },
+  {
+    "id": "a-drinking-game-nyc-the-muppet-christmas-carol-2026-12-11-2472b033",
+    "title": "A Drinking Game NYC: The Muppet Christmas Carol",
+    "date": "2026-12-11",
+    "time": "8pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/a-drinking-game-nyc-the-muppet-christmas-carol-2026-12-11-2472b033"
+  },
+  {
+    "id": "photo-exhibition-and-wrestling-pop-up-2026-12-11-3e86db2c",
+    "title": "Photo Exhibition and Wrestling Pop-Up",
+    "date": "2026-12-11",
+    "time": "8pm-9:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Sports",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/photo-exhibition-and-wrestling-pop-up-2026-12-11-3e86db2c"
+  },
+  {
+    "id": "nico-carney-live-2026-12-11-e4168c13",
+    "title": "Nico Carney Live!",
+    "date": "2026-12-11",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/nico-carney-live-2026-12-11-e4168c13"
+  },
+  {
+    "id": "lightning-will-grateful-dead-tribute-2026-12-11-d2fc8ef0",
+    "title": "Lightning Will -Grateful Dead tribute",
+    "date": "2026-12-11",
+    "time": "10pm-11:45pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/lightning-will-grateful-dead-tribute-2026-12-11-d2fc8ef0"
+  },
+  {
+    "id": "detty-december-bk-brooklyn-s-biggest-afrobeats-amapiano-party-2026-12-11-08ed37ac",
+    "title": "DETTY DECEMBER BK - Brooklyn's Biggest Afrobeats & Amapiano Party",
+    "date": "2026-12-11",
+    "time": "11pm",
+    "venue": "littlefield",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/detty-december-bk-brooklyn-s-biggest-afrobeats-amapiano-party-2026-12-11-08ed37ac"
+  },
+  {
+    "id": "urban-park-rangers-puppet-making-and-puppet-show-2026-12-12-80977ddd",
+    "title": "Urban Park Rangers | Puppet Making and Puppet Show",
+    "date": "2026-12-12",
+    "time": "11am-12pm",
+    "venue": "Prospect Park",
+    "categories": [
+      "Kids & family",
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/urban-park-rangers-puppet-making-and-puppet-show-2026-12-12-80977ddd"
+  },
+  {
+    "id": "elf-2026-12-12-30073c56",
+    "title": "Elf",
+    "date": "2026-12-12",
+    "time": "11am-12:57pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/elf-2026-12-12-30073c56"
+  },
+  {
+    "id": "gowanus-holiday-market-4-of-5-2026-12-12-7203c81e",
+    "title": "Gowanus Holiday Market (4 of 5)",
+    "date": "2026-12-12",
+    "time": "11am-6pm",
+    "venue": "240 3rd Avenue",
+    "categories": [
+      "Food & markets",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gowanus-holiday-market-4-of-5-2026-12-12-7203c81e"
+  },
+  {
+    "id": "jack-and-friends-presents-esther-crow-2026-12-12-476775e7",
+    "title": "Jack and Friends Presents: Esther Crow!",
+    "date": "2026-12-12",
+    "time": "11:30am-12:15pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family",
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/jack-and-friends-presents-esther-crow-2026-12-12-476775e7"
+  },
+  {
+    "id": "spoons-toons-all-ages-christmas-2026-12-12-18170a2f",
+    "title": "Spoons Toons All Ages Christmas",
+    "date": "2026-12-12",
+    "time": "12pm-2:20pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/spoons-toons-all-ages-christmas-2026-12-12-18170a2f"
+  },
+  {
+    "id": "herbal-potions-for-winter-wellness-with-julianne-zaleta-2026-12-12-ca63a5fd",
+    "title": "Herbal Potions for Winter Wellness with Julianne Zaleta",
+    "date": "2026-12-12",
+    "time": "12pm-1:30pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/herbal-potions-for-winter-wellness-with-julianne-zaleta-2026-12-12-ca63a5fd"
+  },
+  {
+    "id": "events-for-youth-families-once-upon-a-snowflake-2026-12-12-ea6ea2d3",
+    "title": "Events for Youth & Families: Once Upon A Snowflake",
+    "date": "2026-12-12",
+    "time": "1pm-2pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/events-for-youth-families-once-upon-a-snowflake-2026-12-12-ea6ea2d3"
+  },
+  {
+    "id": "interactive-photography-workshop-for-teens-2026-12-12-b5109aa5",
+    "title": "Interactive Photography Workshop for Teens",
+    "date": "2026-12-12",
+    "time": "2pm-3pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/interactive-photography-workshop-for-teens-2026-12-12-b5109aa5"
+  },
+  {
+    "id": "paint-eat-sip-with-jo-anna-2026-12-12-f33f68b8",
+    "title": "Paint, Eat & Sip with Jo Anna",
+    "date": "2026-12-12",
+    "time": "3pm-6pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/paint-eat-sip-with-jo-anna-2026-12-12-f33f68b8"
+  },
+  {
+    "id": "ali-macofsky-super-special-guests-2026-12-12-8e413609",
+    "title": "Ali Macofsky & Super Special Guests",
+    "date": "2026-12-12",
+    "time": "5pm-6:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ali-macofsky-super-special-guests-2026-12-12-8e413609"
+  },
+  {
+    "id": "hoodo-hersi-extraordinary-alien-a-pretty-funny-comedy-show-2026-12-12-84b35b3a",
+    "title": "Hoodo Hersi: Extraordinary Alien (a pretty funny comedy show)",
+    "date": "2026-12-12",
+    "time": "5pm-6:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/hoodo-hersi-extraordinary-alien-a-pretty-funny-comedy-show-2026-12-12-84b35b3a"
+  },
+  {
+    "id": "opera-essentia-year-end-fundraiser-2026-12-12-4bc6bcde",
+    "title": "Opera Essentia Year-End Fundraiser",
+    "date": "2026-12-12",
+    "time": "7pm-8pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/opera-essentia-year-end-fundraiser-2026-12-12-4bc6bcde"
+  },
+  {
+    "id": "conor-janda-2026-12-12-8435010e",
+    "title": "Conor Janda",
+    "date": "2026-12-12",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/conor-janda-2026-12-12-8435010e"
+  },
+  {
+    "id": "emily-wilson-friends-2026-12-12-46e5acb2",
+    "title": "Emily Wilson & Friends",
+    "date": "2026-12-12",
+    "time": "7:30pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/emily-wilson-friends-2026-12-12-46e5acb2"
+  },
+  {
+    "id": "the-bell-house-stand-up-showcase-2026-12-12-46ea875f",
+    "title": "The Bell House Stand Up Showcase",
+    "date": "2026-12-12",
+    "time": "9:45pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-bell-house-stand-up-showcase-2026-12-12-46ea875f"
+  },
+  {
+    "id": "liza-treyger-2026-12-12-cd5bca25",
+    "title": "Liza Treyger",
+    "date": "2026-12-12",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/liza-treyger-2026-12-12-cd5bca25"
+  },
+  {
+    "id": "beyonce-doechii-and-everything-in-btwn-with-dj-mariko-2026-12-12-6a2a9005",
+    "title": "Beyonc\u00e9, Doechii, and everything in btwn with DJ Mariko",
+    "date": "2026-12-12",
+    "time": "11:59pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/beyonce-doechii-and-everything-in-btwn-with-dj-mariko-2026-12-12-6a2a9005"
+  },
+  {
+    "id": "community-birding-with-indigo-goodson-fields-2026-12-13-6ba30634",
+    "title": "Community Birding with Indigo Goodson-Fields",
+    "date": "2026-12-13",
+    "time": "10am-12pm",
+    "venue": "Prospect Park",
+    "categories": [
+      "Outdoors & nature"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/community-birding-with-indigo-goodson-fields-2026-12-13-6ba30634"
+  },
+  {
+    "id": "gowanus-holiday-market-5-of-5-2026-12-13-58f594db",
+    "title": "Gowanus Holiday Market (5 of 5)",
+    "date": "2026-12-13",
+    "time": "11am-6pm",
+    "venue": "240 3rd Avenue",
+    "categories": [
+      "Food & markets",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/gowanus-holiday-market-5-of-5-2026-12-13-58f594db"
+  },
+  {
+    "id": "sundays-on-fire-secret-hong-kong-35mm-feature-2026-12-13-f1228d71",
+    "title": "Sundays on Fire: Secret Hong Kong 35mm Feature",
+    "date": "2026-12-13",
+    "time": "12pm-1:43pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/sundays-on-fire-secret-hong-kong-35mm-feature-2026-12-13-f1228d71"
+  },
+  {
+    "id": "pj-library-author-storytime-with-pamela-mayer-2026-12-13-5d2e6f87",
+    "title": "PJ Library Author Storytime with Pamela Mayer",
+    "date": "2026-12-13",
+    "time": "2pm-3pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/pj-library-author-storytime-with-pamela-mayer-2026-12-13-5d2e6f87"
+  },
+  {
+    "id": "a-very-martin-monster-christmas-2026-12-13-beaf1fff",
+    "title": "A Very Martin Monster Christmas",
+    "date": "2026-12-13",
+    "time": "4pm-10pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/a-very-martin-monster-christmas-2026-12-13-beaf1fff"
+  },
+  {
+    "id": "clint-coley-2026-12-13-94033c41",
+    "title": "Clint Coley",
+    "date": "2026-12-13",
+    "time": "6pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/clint-coley-2026-12-13-94033c41"
+  },
+  {
+    "id": "smith-street-stage-twelfth-night-2026-12-13-0c89fdc1",
+    "title": "Smith Street Stage: Twelfth Night",
+    "date": "2026-12-13",
+    "time": "6:30pm-8:30pm",
+    "venue": "BKCM Prospect Park West",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/smith-street-stage-twelfth-night-2026-12-13-0c89fdc1"
+  },
+  {
+    "id": "dinner-for-one-presents-presents-2026-12-13-d059d663",
+    "title": "Dinner for One Presents: PRESENTS!",
+    "date": "2026-12-13",
+    "time": "8pm-11pm",
+    "venue": "littlefield",
+    "categories": [
+      "Food & markets",
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/dinner-for-one-presents-presents-2026-12-13-d059d663"
+  },
+  {
+    "id": "ralph-barbosa-2026-12-13-89248b51",
+    "title": "Ralph Barbosa",
+    "date": "2026-12-13",
+    "time": "9pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ralph-barbosa-2026-12-13-89248b51"
+  },
+  {
+    "id": "book-discussion-the-coin-by-yasmin-zaher-2026-12-14-5a552d1a",
+    "title": "Book Discussion: The Coin by Yasmin Zaher",
+    "date": "2026-12-14",
+    "time": "12pm-1pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/book-discussion-the-coin-by-yasmin-zaher-2026-12-14-5a552d1a"
+  },
+  {
+    "id": "nime-new-interfaces-for-musical-expression-2026-12-14-b877ef58",
+    "title": "NIME: New Interfaces for Musical Expression",
+    "date": "2026-12-14",
+    "time": "7pm-10pm",
+    "venue": "littlefield",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/nime-new-interfaces-for-musical-expression-2026-12-14-b877ef58"
+  },
+  {
+    "id": "untitled-new-miss-claus-musical-2026-12-14-b0245244",
+    "title": "Untitled New Miss Claus Musical",
+    "date": "2026-12-14",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/untitled-new-miss-claus-musical-2026-12-14-b0245244"
+  },
+  {
+    "id": "heat-1986-2026-12-14-2ff53f4a",
+    "title": "Heat (1986)",
+    "date": "2026-12-14",
+    "time": "9:15pm-11:06pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/heat-1986-2026-12-14-2ff53f4a"
+  },
+  {
+    "id": "untitled-new-miss-claus-musical-second-show-added-2026-12-14-69b0bf15",
+    "title": "Untitled New Miss Claus Musical (second show added)",
+    "date": "2026-12-14",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/untitled-new-miss-claus-musical-second-show-added-2026-12-14-69b0bf15"
+  },
+  {
+    "id": "stomp-clap-and-sing-with-suzi-shelton-2026-12-15-fadb9f99",
+    "title": "Stomp, Clap, and Sing with Suzi Shelton",
+    "date": "2026-12-15",
+    "time": "10:30am-11:30am",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family",
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/stomp-clap-and-sing-with-suzi-shelton-2026-12-15-fadb9f99"
+  },
+  {
+    "id": "xmas-horror-movie-night-marathon-no-cover-2026-12-15-cc7a3cb1",
+    "title": "XMAS HORROR MOVIE NIGHT MARATHON (no cover)",
+    "date": "2026-12-15",
+    "time": "1pm-11:59pm",
+    "venue": "Freddy's Bar",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/xmas-horror-movie-night-marathon-no-cover-2026-12-15-cc7a3cb1"
+  },
+  {
+    "id": "game-on-2026-12-15-c9e40466",
+    "title": "Game On!",
+    "date": "2026-12-15",
+    "time": "3pm-3:45pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/game-on-2026-12-15-c9e40466"
+  },
+  {
+    "id": "kids-create-decorate-your-own-picture-frame-2026-12-15-5d9ab15c",
+    "title": "Kids Create: Decorate Your Own Picture Frame",
+    "date": "2026-12-15",
+    "time": "3pm-3:45pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/kids-create-decorate-your-own-picture-frame-2026-12-15-5d9ab15c"
+  },
+  {
+    "id": "talking-br-ook-lyn-brooklyn-slavery-poems-2026-12-15-03dd3407",
+    "title": "Talking Br(ook)lyn: Brooklyn Slavery Poems",
+    "date": "2026-12-15",
+    "time": "6:30pm-8:30pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/talking-br-ook-lyn-brooklyn-slavery-poems-2026-12-15-03dd3407"
+  },
+  {
+    "id": "signatures-for-safekeeping-preparing-end-of-life-documents-2026-12-15-41e4a57f",
+    "title": "Signatures for Safekeeping: Preparing End-of-Life Documents",
+    "date": "2026-12-15",
+    "time": "6:30pm-8pm",
+    "venue": "Green-Wood Cemetery",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/signatures-for-safekeeping-preparing-end-of-life-documents-2026-12-15-41e4a57f"
+  },
+  {
+    "id": "cb6-committee-meeting-human-services-and-environmental-sustainability-2026-12-15-604f0d09",
+    "title": "CB6 Committee Meeting- Human Services and Environmental Sustainability",
+    "date": "2026-12-15",
+    "time": "6:30pm-8pm",
+    "venue": "Park Slope",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/cb6-committee-meeting-human-services-and-environmental-sustainability-2026-12-15-604f0d09"
+  },
+  {
+    "id": "fourth-annual-night-flight-music-video-festival-2026-12-15-77d90376",
+    "title": "Fourth Annual Night Flight Music Video Festival",
+    "date": "2026-12-15",
+    "time": "7pm-9:17pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/fourth-annual-night-flight-music-video-festival-2026-12-15-77d90376"
+  },
+  {
+    "id": "how-nick-stole-christmas-a-christmas-comedy-cabaret-2026-12-15-e54bc021",
+    "title": "How Nick Stole Christmas: A Christmas Comedy Cabaret",
+    "date": "2026-12-15",
+    "time": "7:30pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/how-nick-stole-christmas-a-christmas-comedy-cabaret-2026-12-15-e54bc021"
+  },
+  {
+    "id": "charlie-bardey-presents-the-promise-of-the-hearth-part-iii-2026-12-15-a77fc521",
+    "title": "Charlie Bardey Presents THE PROMISE OF THE HEARTH Part III",
+    "date": "2026-12-15",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/charlie-bardey-presents-the-promise-of-the-hearth-part-iii-2026-12-15-a77fc521"
+  },
+  {
+    "id": "once-more-with-feeling-live-25th-anniversary-show-2026-12-15-b3efe2ed",
+    "title": "Once More, With Feeling: Live! 25th Anniversary Show",
+    "date": "2026-12-15",
+    "time": "8pm-11pm",
+    "venue": "littlefield",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/once-more-with-feeling-live-25th-anniversary-show-2026-12-15-b3efe2ed"
+  },
+  {
+    "id": "honey-drops-the-act-at-union-hall-2026-12-15-6a8f64cd",
+    "title": "Honey Drops the Act at Union Hall",
+    "date": "2026-12-15",
+    "time": "10pm-11:30pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/honey-drops-the-act-at-union-hall-2026-12-15-6a8f64cd"
+  },
+  {
+    "id": "lawn-and-field-care-volunteering-2026-12-16-374a6369",
+    "title": "Lawn and Field Care Volunteering",
+    "date": "2026-12-16",
+    "time": "10am-12:30pm",
+    "venue": "Prospect Park",
+    "categories": [
+      "Community",
+      "Outdoors & nature"
+    ],
+    "free": true,
+    "url": "https://parksloper.com/events/lawn-and-field-care-volunteering-2026-12-16-374a6369"
+  },
+  {
+    "id": "theater-workshop-2026-12-16-0a618438",
+    "title": "Theater Workshop",
+    "date": "2026-12-16",
+    "time": "3pm-5pm",
+    "venue": "Park Slope Library",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/theater-workshop-2026-12-16-0a618438"
+  },
+  {
+    "id": "central-teen-night-out-2026-12-16-9449607d",
+    "title": "Central Teen Night Out",
+    "date": "2026-12-16",
+    "time": "6pm-8pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/central-teen-night-out-2026-12-16-9449607d"
+  },
+  {
+    "id": "cb6-committee-meeting-transportation-parks-and-public-infrastructure-2026-12-16-93af66de",
+    "title": "CB6 Committee Meeting \u2013 Transportation, Parks and Public Infrastructure Committee Meeting",
+    "date": "2026-12-16",
+    "time": "6:30pm-8pm",
+    "venue": "Park Slope",
+    "categories": [
+      "Community"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/cb6-committee-meeting-transportation-parks-and-public-infrastructure-2026-12-16-93af66de"
+  },
+  {
+    "id": "invisible-architecture-an-evening-of-comedy-with-charlie-flynn-2026-12-16-b117ccd3",
+    "title": "Invisible Architecture: An Evening of Comedy with Charlie Flynn",
+    "date": "2026-12-16",
+    "time": "7:30pm-9pm",
+    "venue": "Union Hall",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/invisible-architecture-an-evening-of-comedy-with-charlie-flynn-2026-12-16-b117ccd3"
+  },
+  {
+    "id": "the-christmas-song-parody-competition-2026-12-16-547f1009",
+    "title": "The Christmas Song Parody Competition",
+    "date": "2026-12-16",
+    "time": "8pm-10pm",
+    "venue": "littlefield",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/the-christmas-song-parody-competition-2026-12-16-547f1009"
+  },
+  {
+    "id": "carol-sold-out-2026-12-16-68ebd642",
+    "title": "Carol",
+    "date": "2026-12-16",
+    "time": "9pm-11:08pm",
+    "venue": "Nitehawk Cinema Prospect Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/carol-sold-out-2026-12-16-68ebd642"
+  },
+  {
+    "id": "ezra-jack-keats-story-and-craft-2026-12-17-0bd11428",
+    "title": "Ezra Jack Keats Story and Craft",
+    "date": "2026-12-17",
+    "time": "3:30pm-4:15pm",
+    "venue": "Central Library",
+    "categories": [
+      "Kids & family",
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/ezra-jack-keats-story-and-craft-2026-12-17-0bd11428"
+  },
+  {
+    "id": "playwrights-in-process-pip-2026-12-17-5e8b25bf",
+    "title": "Playwrights in Process (PIP)",
+    "date": "2026-12-17",
+    "time": "7pm",
+    "venue": "Old Stone House & Washington Park",
+    "categories": [
+      "Arts & culture"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/playwrights-in-process-pip-2026-12-17-5e8b25bf"
+  },
+  {
+    "id": "don-t-stop-i-m-about-to-jazz-2026-12-17-f90976f2",
+    "title": "Don't Stop I'm About to Jazz",
+    "date": "2026-12-17",
+    "time": "7:30pm",
+    "venue": "The Bell House",
+    "categories": [
+      "Music & nightlife"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/don-t-stop-i-m-about-to-jazz-2026-12-17-f90976f2"
+  },
+  {
+    "id": "a-christmas-carol-the-nightmare-before-christmas-entirely-from-memory-2026-12-17-fbd33817",
+    "title": "A Christmas Carol & The Nightmare Before Christmas Entirely From Memory",
+    "date": "2026-12-17",
+    "time": "8pm-10pm",
+    "venue": "littlefield",
+    "categories": [
+      "Comedy"
+    ],
+    "free": false,
+    "url": "https://parksloper.com/events/a-christmas-carol-the-nightmare-before-christmas-entirely-from-memory-2026-12-17-fbd33817"
+  },
+  {
+    "id": "jacqueline-novak-the-spirit-of-christmas-2026-12-18-2df798f8",
+    "title": "Jacqueline Novak: \"The Spirit of Christmas\"",
+    "date": "2026-12-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/jacqueline-novak-the-spirit-of-christmas-2026-12-18-2df798f8"
+  },
+  {
+    "id": "holmes-street-2026-12-18-fe98b0bb",
+    "title": "Holmes Street",
+    "date": "2026-12-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/holmes-street-2026-12-18-fe98b0bb"
+  },
+  {
+    "id": "morir-sonando-holiday-live-podcast-comedy-show-2026-12-18-0a9d4bad",
+    "title": "Morir So\u00f1ando: Holiday Live Podcast & Comedy Show",
+    "date": "2026-12-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/morir-sonando-holiday-live-podcast-comedy-show-2026-12-18-0a9d4bad"
+  },
+  {
+    "id": "an-endless-bummer-surf-christmas-2026-12-18-a0d4185e",
+    "title": "An Endless Bummer Surf Christmas",
+    "date": "2026-12-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/an-endless-bummer-surf-christmas-2026-12-18-a0d4185e"
+  },
+  {
+    "id": "james-mckain-evan-palmer-and-kevin-shea-improvised-music-2026-12-18-c15e3700",
+    "title": "James McKain, Evan Palmer and Kevin Shea - Improvised Music",
+    "date": "2026-12-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/james-mckain-evan-palmer-and-kevin-shea-improvised-music-2026-12-18-c15e3700"
+  },
+  {
+    "id": "triplet-auditions-with-annabel-and-sabina-meschke-2026-12-18-13764d12",
+    "title": "TRIPLET AUDITIONS with Annabel and Sabina Meschke",
+    "date": "2026-12-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/triplet-auditions-with-annabel-and-sabina-meschke-2026-12-18-13764d12"
+  },
+  {
+    "id": "meet-me-in-st-louis-2026-12-19-01b98c93",
+    "title": "Meet Me in St. Louis",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/meet-me-in-st-louis-2026-12-19-01b98c93"
+  },
+  {
+    "id": "gremlins-2026-12-19-34f6047e",
+    "title": "Gremlins",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/gremlins-2026-12-19-34f6047e"
+  },
+  {
+    "id": "events-for-youth-families-ancestral-echoes-a-journey-into-the-soul-of-2026-12-19-4ff32e0a",
+    "title": "Events for Youth & Families: Ancestral Echoes: A Journey into the Soul of Cumbia",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/events-for-youth-families-ancestral-echoes-a-journey-into-the-soul-of-2026-12-19-4ff32e0a"
+  },
+  {
+    "id": "brooklyn-brandenburgers-2026-family-holiday-concert-2026-12-19-7d0bcc1c",
+    "title": "Brooklyn Brandenburgers 2026 Family Holiday Concert",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/brooklyn-brandenburgers-2026-family-holiday-concert-2026-12-19-7d0bcc1c"
+  },
+  {
+    "id": "pole-before-dark-every-3rd-saturday-2026-12-19-125140f9",
+    "title": "Pole Before Dark - every 3rd Saturday",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/pole-before-dark-every-3rd-saturday-2026-12-19-125140f9"
+  },
+  {
+    "id": "the-george-lucas-talk-show-2026-12-19-680d4686",
+    "title": "The George Lucas Talk Show",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-george-lucas-talk-show-2026-12-19-680d4686"
+  },
+  {
+    "id": "martin-urbano-union-hall-2026-12-19-144815a5",
+    "title": "Martin Urbano @ Union Hall",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/martin-urbano-union-hall-2026-12-19-144815a5"
+  },
+  {
+    "id": "golden-hour-fest-hosted-by-charlene-kaye-a-festival-of-all-asian-artists-2026-12-19-e44ddafb",
+    "title": "Golden Hour Fest hosted by Charlene Kaye - a festival of all Asian artists!",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/golden-hour-fest-hosted-by-charlene-kaye-a-festival-of-all-asian-artists-2026-12-19-e44ddafb"
+  },
+  {
+    "id": "a-very-freddy-s-christmas-show-with-matt-brady-friends-4th-annual-3-2026-12-19-2a7f6841",
+    "title": "A Very Freddy\u2019s Christmas Show: with Matt Brady & Friends (4th Annual)3 slots!",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/a-very-freddy-s-christmas-show-with-matt-brady-friends-4th-annual-3-2026-12-19-2a7f6841"
+  },
+  {
+    "id": "crank-that-comedy-show-2026-12-19-f15e36a3",
+    "title": "CRANK THAT Comedy Show",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/crank-that-comedy-show-2026-12-19-f15e36a3"
+  },
+  {
+    "id": "reggae-rewind-2026-12-19-3cf5c16f",
+    "title": "Reggae Rewind",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/reggae-rewind-2026-12-19-3cf5c16f"
+  },
+  {
+    "id": "henry-mena-residency-3rd-saturdays-2026-12-19-14b667de",
+    "title": "Henry Mena Residency- 3rd Saturdays",
+    "date": "2026-12-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/henry-mena-residency-3rd-saturdays-2026-12-19-14b667de"
+  },
+  {
+    "id": "an-evening-of-remembrance-pet-memorial-service-2026-12-20-ef58b8de",
+    "title": "An Evening of Remembrance: Pet Memorial Service",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/an-evening-of-remembrance-pet-memorial-service-2026-12-20-ef58b8de"
+  },
+  {
+    "id": "an-evening-of-remembrance-community-memorial-service-2026-12-20-a01a732d",
+    "title": "An Evening of Remembrance: Community Memorial Service",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/an-evening-of-remembrance-community-memorial-service-2026-12-20-a01a732d"
+  },
+  {
+    "id": "rest-in-pace-winter-solstice-2026-12-20-dccc2041",
+    "title": "Rest in Pace: Winter Solstice",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/rest-in-pace-winter-solstice-2026-12-20-dccc2041"
+  },
+  {
+    "id": "rest-in-pace-2026-12-20-3a922bd3",
+    "title": "Rest in Pace",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/rest-in-pace-2026-12-20-3a922bd3"
+  },
+  {
+    "id": "night-of-the-invincible-sun-2026-12-20-dd2e672f",
+    "title": "Night of the Invincible Sun",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/night-of-the-invincible-sun-2026-12-20-dd2e672f"
+  },
+  {
+    "id": "carmen-fiends-2026-12-20-1543c54c",
+    "title": "Carmen & Fiends",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/carmen-fiends-2026-12-20-1543c54c"
+  },
+  {
+    "id": "lpr-presents-the-slackers-2026-12-20-03c71124",
+    "title": "LPR Presents: The Slackers",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/lpr-presents-the-slackers-2026-12-20-03c71124"
+  },
+  {
+    "id": "good-god-2026-12-20-fe71a26c",
+    "title": "Good God",
+    "date": "2026-12-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/good-god-2026-12-20-fe71a26c"
+  },
+  {
+    "id": "holiday-week-adult-youth-tennis-programs-2026-12-21-464e123c",
+    "title": "Holiday Week Adult & Youth Tennis Programs",
+    "date": "2026-12-21",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/holiday-week-adult-youth-tennis-programs-2026-12-21-464e123c"
+  },
+  {
+    "id": "women-trans-femme-bike-repair-workshop-2026-12-21-70dacff3",
+    "title": "Women Trans Femme Bike Repair Workshop",
+    "date": "2026-12-21",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/women-trans-femme-bike-repair-workshop-2026-12-21-70dacff3"
+  },
+  {
+    "id": "dark-room-film-screening-salon-4th-tuesdays-2026-12-22-70937f0c",
+    "title": "Dark Room- Film Screening & Salon 4th Tuesdays",
+    "date": "2026-12-22",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/dark-room-film-screening-salon-4th-tuesdays-2026-12-22-70937f0c"
+  },
+  {
+    "id": "pizzazz-with-gary-gulman-2026-12-23-75567a5c",
+    "title": "Pizzazz with Gary Gulman",
+    "date": "2026-12-23",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/pizzazz-with-gary-gulman-2026-12-23-75567a5c"
+  },
+  {
+    "id": "merry-happy-solstice-holiday-2026-12-25-3ad82ac6",
+    "title": "Merry Happy Solstice Holiday",
+    "date": "2026-12-25",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/merry-happy-solstice-holiday-2026-12-25-3ad82ac6"
+  },
+  {
+    "id": "holiday-tree-drop-off-in-prospect-park-2026-12-26-a954ecc1",
+    "title": "Holiday Tree Drop-Off in Prospect Park",
+    "date": "2026-12-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/holiday-tree-drop-off-in-prospect-park-2026-12-26-a954ecc1"
+  },
+  {
+    "id": "winter-holiday-clinic-2026-12-26-60547d3b",
+    "title": "Winter Holiday Clinic",
+    "date": "2026-12-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/winter-holiday-clinic-2026-12-26-60547d3b"
+  },
+  {
+    "id": "birds-of-a-feather-count-together-a-family-winter-bird-count-2026-12-26-2e5892ef",
+    "title": "Birds of a Feather, Count Together! A Family Winter Bird Count",
+    "date": "2026-12-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/birds-of-a-feather-count-together-a-family-winter-bird-count-2026-12-26-2e5892ef"
+  },
+  {
+    "id": "urban-park-rangers-animal-tracking-2026-12-26-c77e2c98",
+    "title": "Urban Park Rangers | Animal Tracking",
+    "date": "2026-12-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/urban-park-rangers-animal-tracking-2026-12-26-c77e2c98"
+  },
+  {
+    "id": "read-with-a-therapy-dog-2026-12-26-a2037cb7",
+    "title": "Read With a Therapy Dog",
+    "date": "2026-12-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/read-with-a-therapy-dog-2026-12-26-a2037cb7"
+  },
+  {
+    "id": "penny-inoculated-city-friends-2026-12-26-63a1b38f",
+    "title": "Penny, inoculated City & Friends",
+    "date": "2026-12-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/penny-inoculated-city-friends-2026-12-26-63a1b38f"
+  },
+  {
+    "id": "dancehall-forever-2026-12-26-4c55df77",
+    "title": "Dancehall Forever",
+    "date": "2026-12-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/dancehall-forever-2026-12-26-4c55df77"
+  },
+  {
+    "id": "fourth-sunday-traditional-irish-music-jam-2026-12-27-9ea992cb",
+    "title": "Fourth Sunday Traditional Irish Music Jam",
+    "date": "2026-12-27",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/fourth-sunday-traditional-irish-music-jam-2026-12-27-9ea992cb"
+  },
+  {
+    "id": "eagle-colt-combo-every-4th-sunday-2026-12-27-54d1f024",
+    "title": "Eagle Colt Combo-Every 4th Sunday",
+    "date": "2026-12-27",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/eagle-colt-combo-every-4th-sunday-2026-12-27-54d1f024"
+  },
+  {
+    "id": "lowbrow-cinema-on-videocassette-every-4th-sunday-2026-12-27-82e19dea",
+    "title": "Lowbrow Cinema on Videocassette- Every 4th Sunday",
+    "date": "2026-12-27",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/lowbrow-cinema-on-videocassette-every-4th-sunday-2026-12-27-82e19dea"
+  },
+  {
+    "id": "famous-last-words-2026-12-28-2817fde4",
+    "title": "Famous Last Words",
+    "date": "2026-12-28",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/famous-last-words-2026-12-28-2817fde4"
+  },
+  {
+    "id": "78th-precinct-community-council-meeting-2026-12-29-87ccc887",
+    "title": "78th Precinct Community Council Meeting",
+    "date": "2026-12-29",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/78th-precinct-community-council-meeting-2026-12-29-87ccc887"
+  },
+  {
+    "id": "park-slope-food-coop-general-meeting-2026-12-29-3074a73d",
+    "title": "Park Slope Food Coop: General Meeting",
+    "date": "2026-12-29",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/park-slope-food-coop-general-meeting-2026-12-29-3074a73d"
+  },
+  {
+    "id": "peru-flores-handle-with-care-2026-12-29-cbdbc938",
+    "title": "PERU FLORES: HANDLE WITH CARE",
+    "date": "2026-12-29",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/peru-flores-handle-with-care-2026-12-29-cbdbc938"
+  },
+  {
+    "id": "dar-williams-2026-12-29-4eeed680",
+    "title": "Dar Williams",
+    "date": "2026-12-29",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/dar-williams-2026-12-29-4eeed680"
+  },
+  {
+    "id": "switch-n-play-s-new-year-s-eve-eve-2026-12-30-20570c0d",
+    "title": "Switch N' Play's New Year's Eve Eve",
+    "date": "2026-12-30",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/switch-n-play-s-new-year-s-eve-eve-2026-12-30-20570c0d"
+  },
+  {
+    "id": "the-sloppy-boys-2026-12-30-05339c9a",
+    "title": "THE SLOPPY BOYS",
+    "date": "2026-12-30",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-sloppy-boys-2026-12-30-05339c9a"
+  },
+  {
+    "id": "winter-recess-in-prospect-park-2026-12-31-75e2ff32",
+    "title": "Winter Recess in Prospect Park",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/winter-recess-in-prospect-park-2026-12-31-75e2ff32"
+  },
+  {
+    "id": "family-friendly-nye-balloon-drop-2026-12-31-7f8a4203",
+    "title": "FAMILY-FRIENDLY NYE BALLOON DROP",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/family-friendly-nye-balloon-drop-2026-12-31-7f8a4203"
+  },
+  {
+    "id": "pregame-a-nye-comedy-show-before-your-other-plans-2026-12-31-4315d565",
+    "title": "Pregame: A NYE Comedy Show Before Your Other Plans",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/pregame-a-nye-comedy-show-before-your-other-plans-2026-12-31-4315d565"
+  },
+  {
+    "id": "best-year-ever-2026-12-31-bf58d059",
+    "title": "Best Year Ever",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/best-year-ever-2026-12-31-bf58d059"
+  },
+  {
+    "id": "new-year-s-eve-at-threes-brewing-gowanus-2026-12-31-336bbda1",
+    "title": "New Year's Eve at Threes Brewing Gowanus",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/new-year-s-eve-at-threes-brewing-gowanus-2026-12-31-336bbda1"
+  },
+  {
+    "id": "free-nye-dance-party-in-the-backroom-with-free-champagne-toast-2026-12-31-c3ea07a4",
+    "title": "FREE NYE Dance Party in the Backroom with free champagne toast!",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/free-nye-dance-party-in-the-backroom-with-free-champagne-toast-2026-12-31-c3ea07a4"
+  },
+  {
+    "id": "new-year-s-eve-time-machine-tickets-available-at-the-door-only-2026-12-31-868cd421",
+    "title": "New Year's Eve Time Machine! *Tickets available at the door only.",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/new-year-s-eve-time-machine-tickets-available-at-the-door-only-2026-12-31-868cd421"
+  },
+  {
+    "id": "new-year-s-eve-celebration-in-prospect-park-2026-12-31-055f4d60",
+    "title": "New Year's Eve Celebration in Prospect Park",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/new-year-s-eve-celebration-in-prospect-park-2026-12-31-055f4d60"
+  },
+  {
+    "id": "abba-lang-syne-new-year-s-celebration-at-the-bell-house-2026-12-31-7a137511",
+    "title": "Abba Lang Syne - New Year's Celebration at The Bell House",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/abba-lang-syne-new-year-s-celebration-at-the-bell-house-2026-12-31-7a137511"
+  },
+  {
+    "id": "slow-jams-nyc-nyc-s-biggest-nye-experience-2026-12-31-e7ad3fde",
+    "title": "SLOW JAMS NYC - NYC's Biggest NYE Experience",
+    "date": "2026-12-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/slow-jams-nyc-nyc-s-biggest-nye-experience-2026-12-31-e7ad3fde"
+  },
+  {
+    "id": "josh-carus-acoustic-solo-set-2027-01-02-1c1f7d5b",
+    "title": "Josh Carus acoustic solo set",
+    "date": "2027-01-02",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/josh-carus-acoustic-solo-set-2027-01-02-1c1f7d5b"
+  },
+  {
+    "id": "the-ultimate-improv-show-2027-01-02-c736ee8b",
+    "title": "The Ultimate Improv Show",
+    "date": "2027-01-02",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-ultimate-improv-show-2027-01-02-c736ee8b"
+  },
+  {
+    "id": "zach-schiffman-flight-risk-2027-01-02-2058fbe0",
+    "title": "Zach Schiffman: FLIGHT RISK",
+    "date": "2027-01-02",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/zach-schiffman-flight-risk-2027-01-02-2058fbe0"
+  },
+  {
+    "id": "tj-turns-38-2027-01-02-443b9d38",
+    "title": "TJ turns 38!",
+    "date": "2027-01-02",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/tj-turns-38-2027-01-02-443b9d38"
+  },
+  {
+    "id": "plum-paper-craft-snowflake-window-star-2027-01-06-74d2139c",
+    "title": "Plum Paper Craft: Snowflake Window Star",
+    "date": "2027-01-06",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/plum-paper-craft-snowflake-window-star-2027-01-06-74d2139c"
+  },
+  {
+    "id": "rescheduled-jack-and-friends-presents-dance-party-and-face-painting-2027-01-06-0a4d3ff7",
+    "title": "Jack and Friends Presents: Dance Party and Face Painting With Bubbles!",
+    "date": "2027-01-06",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/rescheduled-jack-and-friends-presents-dance-party-and-face-painting-2027-01-06-0a4d3ff7"
+  },
+  {
+    "id": "brooklyn-traditional-slow-jam-first-wednesdays-at-the-old-stone-house-2027-01-06-91e2e9e3",
+    "title": "Brooklyn Traditional Slow Jam: First Wednesdays at the Old Stone House",
+    "date": "2027-01-06",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/brooklyn-traditional-slow-jam-first-wednesdays-at-the-old-stone-house-2027-01-06-91e2e9e3"
+  },
+  {
+    "id": "cold-plunge-with-kurt-braunohler-2027-01-06-c64ea041",
+    "title": "Cold Plunge with Kurt Braunohler",
+    "date": "2027-01-06",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/cold-plunge-with-kurt-braunohler-2027-01-06-c64ea041"
+  },
+  {
+    "id": "tbd-art-opening-reception-2027-01-07-e5690b8e",
+    "title": "TBD Art opening reception",
+    "date": "2027-01-07",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/tbd-art-opening-reception-2027-01-07-e5690b8e"
+  },
+  {
+    "id": "updating-2027-01-07-ca982358",
+    "title": "UpDating",
+    "date": "2027-01-07",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/updating-2027-01-07-ca982358"
+  },
+  {
+    "id": "third-life-ikebana-exhibit-2027-01-08-020ecc4e",
+    "title": "Third Life: Ikebana Exhibit",
+    "date": "2027-01-08",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/third-life-ikebana-exhibit-2027-01-08-020ecc4e"
+  },
+  {
+    "id": "50fj-fest-3-night-4-show-pass-2027-01-08-64a14f75",
+    "title": "50FJ FEST - 3 NIGHT, 4 SHOW PASS",
+    "date": "2027-01-08",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/50fj-fest-3-night-4-show-pass-2027-01-08-64a14f75"
+  },
+  {
+    "id": "the-occasionalists-present-bowie-oke-live-band-karaoke-2027-01-08-3323a1b2",
+    "title": "The Occasionalists Present: BOWIE-OKE Live Band Karaoke",
+    "date": "2027-01-08",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-occasionalists-present-bowie-oke-live-band-karaoke-2027-01-08-3323a1b2"
+  },
+  {
+    "id": "night-1-50fj-fest-20th-annual-50-first-jokes-1-2027-01-08-be07d6d8",
+    "title": "NIGHT 1 50FJ FEST - 20th Annual \"50 First Jokes\" #1",
+    "date": "2027-01-08",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/night-1-50fj-fest-20th-annual-50-first-jokes-1-2027-01-08-be07d6d8"
+  },
+  {
+    "id": "metal-night-4-slots-2027-01-08-2bfcae71",
+    "title": "Metal Night- 4 slots",
+    "date": "2027-01-08",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/metal-night-4-slots-2027-01-08-2bfcae71"
+  },
+  {
+    "id": "mulchfest-2027-2027-01-09-68debc97",
+    "title": "Mulchfest 2027",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/mulchfest-2027-2027-01-09-68debc97"
+  },
+  {
+    "id": "japanese-storytime-2027-01-09-5f18bbc5",
+    "title": "Japanese Storytime",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/japanese-storytime-2027-01-09-5f18bbc5"
+  },
+  {
+    "id": "mulchfest-in-prospect-park-2027-01-09-fe3b1393",
+    "title": "Mulchfest in Prospect Park",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/mulchfest-in-prospect-park-2027-01-09-fe3b1393"
+  },
+  {
+    "id": "seth-wj-hunt-solo-acoustic-2027-01-09-17295c98",
+    "title": "Seth WJ Hunt- Solo Acoustic",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/seth-wj-hunt-solo-acoustic-2027-01-09-17295c98"
+  },
+  {
+    "id": "bottomless-soda-popcorn-night-2-50fj-john-o-donnell-not-concert-ticket-2027-01-09-da4987d7",
+    "title": "Bottomless Soda&Popcorn-NIGHT 2 50FJ JOHN O'DONNELL-Not Concert Ticket",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/bottomless-soda-popcorn-night-2-50fj-john-o-donnell-not-concert-ticket-2027-01-09-da4987d7"
+  },
+  {
+    "id": "nerd-nite-nyc-2027-01-09-6e823837",
+    "title": "Nerd Nite NYC",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/nerd-nite-nyc-2027-01-09-6e823837"
+  },
+  {
+    "id": "night-2-show-1-50fj-fest-presents-john-f-o-donnell-special-taping-2027-01-09-d9165ebf",
+    "title": "NIGHT 2, SHOW 1 - 50FJ FEST Presents: John F. O'Donnell Special Taping",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/night-2-show-1-50fj-fest-presents-john-f-o-donnell-special-taping-2027-01-09-d9165ebf"
+  },
+  {
+    "id": "friends-and-family-burlesque-private-2027-01-09-0ef68d50",
+    "title": "Friends and Family Burlesque-private",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/friends-and-family-burlesque-private-2027-01-09-0ef68d50"
+  },
+  {
+    "id": "soul-jam-2027-01-09-52b346fb",
+    "title": "Soul Jam",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/soul-jam-2027-01-09-52b346fb"
+  },
+  {
+    "id": "shaunak-does-improvised-standup-2027-01-09-1bcaa313",
+    "title": "Shaunak Does Improvised Standup",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/shaunak-does-improvised-standup-2027-01-09-1bcaa313"
+  },
+  {
+    "id": "night-2-show-2-50fj-fest-presents-the-dirty-30-2027-01-09-5b0f2ca5",
+    "title": "NIGHT 2, SHOW 2 - 50FJ FEST Presents: THE DIRTY 30!",
+    "date": "2027-01-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/night-2-show-2-50fj-fest-presents-the-dirty-30-2027-01-09-5b0f2ca5"
+  },
+  {
+    "id": "class-intro-to-storytelling-with-moth-storyslam-champ-adam-wade-2027-01-10-2f1d8d49",
+    "title": "(CLASS) Intro to Storytelling with Moth StorySLAM Champ Adam Wade",
+    "date": "2027-01-10",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/class-intro-to-storytelling-with-moth-storyslam-champ-adam-wade-2027-01-10-2f1d8d49"
+  },
+  {
+    "id": "night-3-50fj-fest-20th-annual-50-first-jokes-2-2027-01-10-de3be5e5",
+    "title": "NIGHT 3 - 50FJ FEST - 20th Annual \"50 First Jokes\" #2",
+    "date": "2027-01-10",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/night-3-50fj-fest-20th-annual-50-first-jokes-2-2027-01-10-de3be5e5"
+  },
+  {
+    "id": "phoebe-robinson-new-stuff-2027-01-11-fbfd30a8",
+    "title": "Phoebe Robinson: New Stuff.",
+    "date": "2027-01-11",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/phoebe-robinson-new-stuff-2027-01-11-fbfd30a8"
+  },
+  {
+    "id": "back-to-work-in-progress-chelsea-peretti-live-2027-01-11-d4ecf1ce",
+    "title": "BACK TO WORK (IN PROGRESS) Chelsea Peretti Live",
+    "date": "2027-01-11",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/back-to-work-in-progress-chelsea-peretti-live-2027-01-11-d4ecf1ce"
+  },
+  {
+    "id": "the-ripped-bodice-presents-acotar-7-midnight-release-2027-01-11-b6f4bcd0",
+    "title": "The Ripped Bodice Presents: ACOTAR 7 Midnight Release",
+    "date": "2027-01-11",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-ripped-bodice-presents-acotar-7-midnight-release-2027-01-11-b6f4bcd0"
+  },
+  {
+    "id": "life-drawing-january-2027-2027-01-12-e2a35a08",
+    "title": "Life Drawing January 2027",
+    "date": "2027-01-12",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/life-drawing-january-2027-2027-01-12-e2a35a08"
+  },
+  {
+    "id": "lpr-presents-messer-chups-w-nicky-diamonds-2027-01-12-8605a342",
+    "title": "LPR Presents: Messer Chups w/ Nicky Diamonds",
+    "date": "2027-01-12",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/lpr-presents-messer-chups-w-nicky-diamonds-2027-01-12-8605a342"
+  },
+  {
+    "id": "sophie-buddle-2027-01-13-4a7affc7",
+    "title": "Sophie Buddle",
+    "date": "2027-01-13",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/sophie-buddle-2027-01-13-4a7affc7"
+  },
+  {
+    "id": "abby-govindan-pushing-30-2027-01-14-33271c96",
+    "title": "Abby Govindan: Pushing 30",
+    "date": "2027-01-14",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/abby-govindan-pushing-30-2027-01-14-33271c96"
+  },
+  {
+    "id": "wait-wait-don-t-tell-me-presents-comedy-grab-bag-with-alzo-slade-2027-01-15-b22a38b7",
+    "title": "Wait Wait...Don't Tell Me Presents: Comedy Grab Bag with Alzo Slade!",
+    "date": "2027-01-15",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/wait-wait-don-t-tell-me-presents-comedy-grab-bag-with-alzo-slade-2027-01-15-b22a38b7"
+  },
+  {
+    "id": "limited-resources-number-100-2027-01-15-5ab17520",
+    "title": "LIMITED RESOURCES- Number 100!",
+    "date": "2027-01-15",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/limited-resources-number-100-2027-01-15-5ab17520"
+  },
+  {
+    "id": "nycruns-frozen-pigeon-5k-2027-01-16-b44b6e56",
+    "title": "NYCRUNS Frozen Pigeon 5K",
+    "date": "2027-01-16",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/nycruns-frozen-pigeon-5k-2027-01-16-b44b6e56"
+  },
+  {
+    "id": "jamie-wolf-psycho-2027-01-16-4167a1f1",
+    "title": "Jamie Wolf: Psycho",
+    "date": "2027-01-16",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/jamie-wolf-psycho-2027-01-16-4167a1f1"
+  },
+  {
+    "id": "oh-such-a-huge-show-oh-hosted-by-josh-nasser-ethan-beach-2027-01-16-e2bfbd1b",
+    "title": "Oh, Such A Huge Show, Oh! Hosted By Josh Nasser & Ethan Beach",
+    "date": "2027-01-16",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/oh-such-a-huge-show-oh-hosted-by-josh-nasser-ethan-beach-2027-01-16-e2bfbd1b"
+  },
+  {
+    "id": "astrlplne-2027-01-16-9429d271",
+    "title": "ASTRLPLNE",
+    "date": "2027-01-16",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/astrlplne-2027-01-16-9429d271"
+  },
+  {
+    "id": "rose-lee-2027-01-16-1e84cd04",
+    "title": "Rose Lee",
+    "date": "2027-01-16",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/rose-lee-2027-01-16-1e84cd04"
+  },
+  {
+    "id": "martin-luther-king-jr-day-school-holiday-in-prospect-park-2027-01-18-90e7c374",
+    "title": "Martin Luther King Jr. Day School Holiday in Prospect Park",
+    "date": "2027-01-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/martin-luther-king-jr-day-school-holiday-in-prospect-park-2027-01-18-90e7c374"
+  },
+  {
+    "id": "martin-luther-king-jr-day-tennis-program-2027-01-18-52336492",
+    "title": "Martin Luther King Jr. Day Tennis Program",
+    "date": "2027-01-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/martin-luther-king-jr-day-tennis-program-2027-01-18-52336492"
+  },
+  {
+    "id": "park-slope-5th-avenue-quarterly-board-meeting-2027-01-20-e3bf7786",
+    "title": "Park Slope 5th Avenue Quarterly Board Meeting",
+    "date": "2027-01-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/park-slope-5th-avenue-quarterly-board-meeting-2027-01-20-e3bf7786"
+  },
+  {
+    "id": "two-dykes-and-a-mic-soaking-wet-tour-2027-01-21-ee85d1ff",
+    "title": "Two Dykes and a Mic: Soaking Wet Tour",
+    "date": "2027-01-21",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/two-dykes-and-a-mic-soaking-wet-tour-2027-01-21-ee85d1ff"
+  },
+  {
+    "id": "the-liva-experiment-2027-01-21-42108354",
+    "title": "The Liva Experiment",
+    "date": "2027-01-21",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-liva-experiment-2027-01-21-42108354"
+  },
+  {
+    "id": "twilight-entirely-from-memory-2027-01-21-f949faef",
+    "title": "Twilight Entirely From Memory",
+    "date": "2027-01-21",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/twilight-entirely-from-memory-2027-01-21-f949faef"
+  },
+  {
+    "id": "sofia-campoamor-isaac-scobey-thal-s-double-album-release-show-w-moonmill-2027-01-22-058897c8",
+    "title": "Sof\u00eda Campoamor & Isaac Scobey-Thal's Double Album Release Show w/ Moonmill",
+    "date": "2027-01-22",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/sofia-campoamor-isaac-scobey-thal-s-double-album-release-show-w-moonmill-2027-01-22-058897c8"
+  },
+  {
+    "id": "a-drinking-game-nyc-13-going-on-30-2027-01-22-4f1864a2",
+    "title": "A Drinking Game NYC: 13 Going On 30",
+    "date": "2027-01-22",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/a-drinking-game-nyc-13-going-on-30-2027-01-22-4f1864a2"
+  },
+  {
+    "id": "bad-movie-night-with-adam-2027-01-23-efdd320f",
+    "title": "Bad Movie Night with Adam",
+    "date": "2027-01-23",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/bad-movie-night-with-adam-2027-01-23-efdd320f"
+  },
+  {
+    "id": "milan-patel-2027-01-23-e8ab7b8d",
+    "title": "Milan Patel",
+    "date": "2027-01-23",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/milan-patel-2027-01-23-e8ab7b8d"
+  },
+  {
+    "id": "leeward-2027-01-23-7b24b3df",
+    "title": "Leeward",
+    "date": "2027-01-23",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/leeward-2027-01-23-7b24b3df"
+  },
+  {
+    "id": "matthew-christian-fiddle-recital-2027-01-23-dcbf9657",
+    "title": "Matthew Christian fiddle recital",
+    "date": "2027-01-23",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/matthew-christian-fiddle-recital-2027-01-23-dcbf9657"
+  },
+  {
+    "id": "jonathan-van-halem-special-taping-early-show-2027-01-24-348de308",
+    "title": "Jonathan van Halem Special Taping (early show)",
+    "date": "2027-01-24",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/jonathan-van-halem-special-taping-early-show-2027-01-24-348de308"
+  },
+  {
+    "id": "jonathan-van-halem-special-taping-late-show-2027-01-24-62fc5fe2",
+    "title": "Jonathan van Halem Special Taping (late show)",
+    "date": "2027-01-24",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/jonathan-van-halem-special-taping-late-show-2027-01-24-62fc5fe2"
+  },
+  {
+    "id": "stamptown-2027-01-24-ff93c8f2",
+    "title": "Stamptown",
+    "date": "2027-01-24",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/stamptown-2027-01-24-ff93c8f2"
+  },
+  {
+    "id": "that-s-messed-up-live-2027-01-26-e968aed0",
+    "title": "That's Messed Up LIVE!",
+    "date": "2027-01-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/that-s-messed-up-live-2027-01-26-e968aed0"
+  },
+  {
+    "id": "geoffrey-asmus-2027-01-28-e522c508",
+    "title": "Geoffrey Asmus",
+    "date": "2027-01-28",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/geoffrey-asmus-2027-01-28-e522c508"
+  },
+  {
+    "id": "dan-carney-and-friends-2027-01-28-7c346a4b",
+    "title": "Dan Carney and Friends",
+    "date": "2027-01-28",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/dan-carney-and-friends-2027-01-28-7c346a4b"
+  },
+  {
+    "id": "syd-olivia-talk-sh-t-live-2027-01-29-d070cfc9",
+    "title": "SYD & OLIVIA TALK SH*T LIVE",
+    "date": "2027-01-29",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/syd-olivia-talk-sh-t-live-2027-01-29-d070cfc9"
+  },
+  {
+    "id": "ecompany-caberet-2027-01-29-eeeb18ae",
+    "title": "Ecompany Caberet",
+    "date": "2027-01-29",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/ecompany-caberet-2027-01-29-eeeb18ae"
+  },
+  {
+    "id": "writers-studio-reading-2027-01-30-ffd55bc9",
+    "title": "Writers Studio Reading",
+    "date": "2027-01-30",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/writers-studio-reading-2027-01-30-ffd55bc9"
+  },
+  {
+    "id": "gary-simons-friends-2027-01-30-19d6e667",
+    "title": "Gary Simons & Friends",
+    "date": "2027-01-30",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/gary-simons-friends-2027-01-30-19d6e667"
+  },
+  {
+    "id": "dommer-friends-all-night-4-slots-2027-01-30-8ec28468",
+    "title": "Dommer & Friends ALL NIGHT - 4 slots",
+    "date": "2027-01-30",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/dommer-friends-all-night-4-slots-2027-01-30-8ec28468"
+  },
+  {
+    "id": "kaiju-big-battel-inducktion-minus-hero-2027-01-31-4ecc56e8",
+    "title": "Kaiju Big Battel: inDUCKtion minus Hero",
+    "date": "2027-01-31",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/kaiju-big-battel-inducktion-minus-hero-2027-01-31-4ecc56e8"
+  },
+  {
+    "id": "the-neighborhood-acoustic-music-gathering-2027-02-02-47e0f19d",
+    "title": "The Neighborhood - acoustic music gathering",
+    "date": "2027-02-02",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-neighborhood-acoustic-music-gathering-2027-02-02-47e0f19d"
+  },
+  {
+    "id": "mardi-gras-featuring-brass-queens-2027-02-06-505e4f1f",
+    "title": "Mardi Gras Featuring Brass Queens",
+    "date": "2027-02-06",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/mardi-gras-featuring-brass-queens-2027-02-06-505e4f1f"
+  },
+  {
+    "id": "class-become-a-cemetery-explorer-symbol-decoder-2027-02-07-aa4ec0b5",
+    "title": "(CLASS) Become a Cemetery Explorer & Symbol Decoder",
+    "date": "2027-02-07",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/class-become-a-cemetery-explorer-symbol-decoder-2027-02-07-aa4ec0b5"
+  },
+  {
+    "id": "drunk-black-history-2027-02-12-e3ea7cfa",
+    "title": "Drunk Black History",
+    "date": "2027-02-12",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/drunk-black-history-2027-02-12-e3ea7cfa"
+  },
+  {
+    "id": "lady-king-and-the-aces-friends-live-in-concert-two-sets-2027-02-12-6d69a676",
+    "title": "Lady King And The Aces & Friends: Live in Concert two sets",
+    "date": "2027-02-12",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/lady-king-and-the-aces-friends-live-in-concert-two-sets-2027-02-12-6d69a676"
+  },
+  {
+    "id": "the-jane-fonda-experience-lady-king-and-the-aces-2027-02-12-72648818",
+    "title": "The Jane Fonda Experience & Lady King And The Aces",
+    "date": "2027-02-12",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-jane-fonda-experience-lady-king-and-the-aces-2027-02-12-72648818"
+  },
+  {
+    "id": "ask-a-f-ckboy-2027-02-13-623f35cd",
+    "title": "Ask A F*ckboy",
+    "date": "2027-02-13",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/ask-a-f-ckboy-2027-02-13-623f35cd"
+  },
+  {
+    "id": "jenny-yang-rehearses-her-good-egg-one-hour-special-2027-02-19-48410631",
+    "title": "Jenny Yang Rehearses Her GOOD EGG One-Hour Special",
+    "date": "2027-02-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/jenny-yang-rehearses-her-good-egg-one-hour-special-2027-02-19-48410631"
+  },
+  {
+    "id": "failed-pop-star-learns-to-love-herself-2027-02-20-e7978fae",
+    "title": "FAILED POP STAR LEARNS TO LOVE HERSELF",
+    "date": "2027-02-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/failed-pop-star-learns-to-love-herself-2027-02-20-e7978fae"
+  },
+  {
+    "id": "class-developing-an-off-broadway-show-with-alison-leiby-2027-02-21-adade257",
+    "title": "(CLASS) Developing an Off-Broadway Show with Alison Leiby",
+    "date": "2027-02-21",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/class-developing-an-off-broadway-show-with-alison-leiby-2027-02-21-adade257"
+  },
+  {
+    "id": "rory-scovel-loses-his-mind-tonight-2027-02-23-2c8b13e0",
+    "title": "RORY SCOVEL LOSES HIS MIND TONIGHT!",
+    "date": "2027-02-23",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/rory-scovel-loses-his-mind-tonight-2027-02-23-2c8b13e0"
+  },
+  {
+    "id": "nish-kumar-angry-humour-from-a-really-nice-guy-2027-02-26-6162802e",
+    "title": "Nish Kumar: Angry Humour From A Really Nice Guy",
+    "date": "2027-02-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/nish-kumar-angry-humour-from-a-really-nice-guy-2027-02-26-6162802e"
+  },
+  {
+    "id": "fin-taylor-the-pre-emptive-comeback-special-2027-02-27-386e3ae2",
+    "title": "Fin Taylor: The Pre-Emptive Comeback Special",
+    "date": "2027-02-27",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/fin-taylor-the-pre-emptive-comeback-special-2027-02-27-386e3ae2"
+  },
+  {
+    "id": "reality-gays-with-mattie-and-poodle-same-gays-new-wigs-2027-02-28-051014c5",
+    "title": "Reality Gays with Mattie and Poodle: Same Gays, New Wigs",
+    "date": "2027-02-28",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/reality-gays-with-mattie-and-poodle-same-gays-new-wigs-2027-02-28-051014c5"
+  },
+  {
+    "id": "jordan-jesse-go-20-years-20-laughs-2027-03-04-98a0ba8f",
+    "title": "Jordan, Jesse, Go!: 20 Years, 20 Laughs!",
+    "date": "2027-03-04",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/jordan-jesse-go-20-years-20-laughs-2027-03-04-98a0ba8f"
+  },
+  {
+    "id": "love-isn-t-blind-a-comedy-dating-show-where-the-men-can-t-speak-2027-03-05-0970be3d",
+    "title": "Love Isn't Blind | A Comedy/Dating Show Where the Men Can't Speak",
+    "date": "2027-03-05",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/love-isn-t-blind-a-comedy-dating-show-where-the-men-can-t-speak-2027-03-05-0970be3d"
+  },
+  {
+    "id": "the-brooklyn-rock-and-roll-syndicate-2027-03-06-835199b0",
+    "title": "THE BROOKLYN ROCK AND ROLL SYNDICATE",
+    "date": "2027-03-06",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/the-brooklyn-rock-and-roll-syndicate-2027-03-06-835199b0"
+  },
+  {
+    "id": "life-drawing-march-2027-2027-03-09-43337e39",
+    "title": "Life Drawing March 2027",
+    "date": "2027-03-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/life-drawing-march-2027-2027-03-09-43337e39"
+  },
+  {
+    "id": "failboat-jaymoji-the-stupid-simple-gameshow-2027-03-09-af647d5b",
+    "title": "Failboat & Jaymoji: The Stupid Simple Gameshow",
+    "date": "2027-03-09",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/failboat-jaymoji-the-stupid-simple-gameshow-2027-03-09-af647d5b"
+  },
+  {
+    "id": "previously-on-generational-curse-with-nore-davis-2027-03-13-de77d6b3",
+    "title": "Previously on Generational Curse... with Nore Davis",
+    "date": "2027-03-13",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/previously-on-generational-curse-with-nore-davis-2027-03-13-de77d6b3"
+  },
+  {
+    "id": "dovi-neuburger-2027-03-18-65d620e1",
+    "title": "Dovi Neuburger",
+    "date": "2027-03-18",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/dovi-neuburger-2027-03-18-65d620e1"
+  },
+  {
+    "id": "welcome-to-night-vale-attack-of-the-space-people-2027-03-19-8e050e3c",
+    "title": "Welcome to Night Vale: Attack of the Space People",
+    "date": "2027-03-19",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/welcome-to-night-vale-attack-of-the-space-people-2027-03-19-8e050e3c"
+  },
+  {
+    "id": "double-exposure-closing-reception-christine-lozano-liz-ronk-2027-03-20-53784685",
+    "title": "Double Exposure: Closing Reception \u2014 Christine Lozano \u00d7 Liz Ronk",
+    "date": "2027-03-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/double-exposure-closing-reception-christine-lozano-liz-ronk-2027-03-20-53784685"
+  },
+  {
+    "id": "cliff-cash-2027-03-21-27876ee1",
+    "title": "Cliff Cash",
+    "date": "2027-03-21",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/cliff-cash-2027-03-21-27876ee1"
+  },
+  {
+    "id": "hayden-johnson-piss-queen-2027-03-25-f898b220",
+    "title": "Hayden Johnson: Piss Queen",
+    "date": "2027-03-25",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/hayden-johnson-piss-queen-2027-03-25-f898b220"
+  },
+  {
+    "id": "pandji-pragiwaksono-special-taping-2027-03-26-1112f62d",
+    "title": "Pandji Pragiwaksono - Special Taping",
+    "date": "2027-03-26",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/pandji-pragiwaksono-special-taping-2027-03-26-1112f62d"
+  },
+  {
+    "id": "life-drawing-april-2027-2027-04-13-61695b2f",
+    "title": "Life Drawing April 2027",
+    "date": "2027-04-13",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/life-drawing-april-2027-2027-04-13-61695b2f"
+  },
+  {
+    "id": "denny-love-2027-04-17-2e9345a0",
+    "title": "Denny Love",
+    "date": "2027-04-17",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/denny-love-2027-04-17-2e9345a0"
+  },
+  {
+    "id": "one-man-band-dave-turner-hawaiian-transplant-and-ny-native-tour-s-his-2027-04-30-f700c05b",
+    "title": "One-Man-Band, Dave Turner, Hawaiian Transplant and NY Native, Tour's His Second Studio Album",
+    "date": "2027-04-30",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/one-man-band-dave-turner-hawaiian-transplant-and-ny-native-tour-s-his-2027-04-30-f700c05b"
+  },
+  {
+    "id": "life-drawing-may-2027-2027-05-11-8811a162",
+    "title": "Life Drawing May 2027",
+    "date": "2027-05-11",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/life-drawing-may-2027-2027-05-11-8811a162"
+  },
+  {
+    "id": "ania-magliano-peach-fuzz-2027-05-13-d29f015a",
+    "title": "ANIA MAGLIANO: PEACH FUZZ",
+    "date": "2027-05-13",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/ania-magliano-peach-fuzz-2027-05-13-d29f015a"
+  },
+  {
+    "id": "fabulous-fifth-avenue-fair-2027-2027-05-16-07f279ce",
+    "title": "Fabulous Fifth Avenue Fair 2027",
+    "date": "2027-05-16",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/fabulous-fifth-avenue-fair-2027-2027-05-16-07f279ce"
+  },
+  {
+    "id": "iain-stirling-2027-05-20-341841f7",
+    "title": "Iain Stirling",
+    "date": "2027-05-20",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/iain-stirling-2027-05-20-341841f7"
+  },
+  {
+    "id": "jay-larson-2027-06-24-98901906",
+    "title": "Jay Larson",
+    "date": "2027-06-24",
+    "time": "",
+    "venue": "",
+    "categories": [],
+    "free": false,
+    "url": "https://parksloper.com/events/jay-larson-2027-06-24-98901906"
+  }
+]
