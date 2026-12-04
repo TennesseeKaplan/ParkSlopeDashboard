@@ -34,11 +34,13 @@ const payloads = new Map();
 const portal = {
   local: {
     kicker: 'PARK SLOPE & GOWANUS',
+    imageLabel: 'Illustration of brownstones in Park Slope',
     title: 'This week in|Park Slope.',
     description: 'From Prospect Park to the other side of Fourth Avenue, see what’s happening close to home.',
   },
   nyc: {
     kicker: 'ACROSS THE FIVE BOROUGHS',
+    imageLabel: 'Illustration of the Brooklyn Bridge and Lower Manhattan skyline at dusk',
     title: 'This week in|NYC.',
     description: 'Discover cultural events around the city and save the ones you want to make time for.',
   },
@@ -314,6 +316,9 @@ async function openScope(next) {
     renderSaved();
     return;
   }
+  const heroImage = document.querySelector('.hero-image');
+  heroImage.classList.toggle('hero-image-nyc', scope === 'nyc');
+  heroImage.setAttribute('aria-label', portal[scope].imageLabel);
   byId('hero-kicker').textContent = portal[scope].kicker;
   byId('page-title').replaceChildren(...portal[scope].title.split('|').flatMap((part, i) => i ? [document.createElement('br'), part] : [part]));
   byId('hero-description').textContent = portal[scope].description;
