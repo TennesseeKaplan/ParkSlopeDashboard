@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-static-feed="./public/data/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#273b2b">
+  <title>Park Slope Local | Neighborhood Calendar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./public/style.css">
+  <script type="module" src="./public/app.js"></script>
+</head>
+<body>
+  <header class="masthead"><div class="wrap mast-inner">
+    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">✳</span> Park Slope Local</a>
+    <nav aria-label="Main navigation">
+      <a href="#park-slope" data-scope="local" aria-current="page">Park Slope</a>
+      <a href="#nyc" data-scope="nyc">NYC</a>
+      <a href="#my-calendar" id="personal-link">My calendar</a>
+    </nav>
+    <span class="location">Brooklyn, NY</span>
+  </div></header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <span class="eyebrow" id="hero-kicker">PARK SLOPE &amp; GOWANUS</span>
+        <h1 id="page-title">This week in<br>Park Slope.</h1>
+        <p id="hero-description">From Prospect Park to the other side of Fourth Avenue, see what’s happening close to home.</p>
+        <a class="hero-link" href="#calendar">Explore the calendar <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Illustrative photograph of Brooklyn brownstones"></div>
+    </section>
+    <details id="sources-panel" class="sources-panel">
+      <summary>Event sources</summary>
+      <div id="source-links"></div>
+      <form id="site-search" hidden>
+        <label for="site-query">Search a cultural site</label>
+        <div class="site-controls"><input id="site-query" type="search" placeholder="e.g. dance or opening reception" required><select id="site-target" aria-label="Cultural site"></select><button type="submit">Search site ↗</button></div>
+      </form>
+    </details>
+    <section id="highlights" aria-labelledby="highlights-title">
+      <div class="section-title"><div><span class="eyebrow">AROUND THE SLOPE</span><h2 id="highlights-title">Weekly highlights</h2></div><a href="#calendar">See the full week <span aria-hidden="true">↘</span></a></div>
+      <div id="picks" class="picks"></div>
+    </section>
+    <section id="calendar" aria-labelledby="calendar-title">
+      <div class="section-title"><div><span class="eyebrow">MONDAY TO SUNDAY</span><h2 id="calendar-title">The weekly calendar</h2></div><div class="views" aria-label="Calendar layout"><button id="grid" type="button" aria-pressed="true">Week</button><button id="list" type="button" aria-pressed="false">List</button></div></div>
+      <div class="toolbar">
+        <div class="week-controls"><button id="previous" aria-label="Previous week">←</button><h3 id="range"></h3><button id="next" aria-label="Next week">→</button><button id="today">This week</button></div>
+        <div class="search-tools"><select id="source-filter" aria-label="Filter by listing source"><option value="">All sources</option></select><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search events or venues" aria-label="Search events or venues"></label></div>
+      </div>
+      <div class="filters" id="filters" aria-label="Event filters"></div>
+      <p id="status" role="status">Loading neighborhood events…</p>
+      <div id="calendar-days" class="days"></div>
+    </section>
+    <section id="my-calendar" aria-labelledby="personal-title" hidden>
+      <div class="section-title">
+        <div><span class="eyebrow">YOUR PLANS</span><h2 id="personal-title">My calendar</h2></div>
+        <button id="export" type="button">Export calendar</button>
+      </div>
+      <p class="personal-description">Saved on this browser. Add a group name or a note to keep track of who you want to go with.</p>
+      <details id="add-event" class="sources-panel">
+        <summary>Add an event</summary>
+        <form id="manual-event" class="manual-event">
+          <label>Event name<input name="title" required maxlength="160"></label>
+          <label>Date<input name="date" type="date" required></label>
+          <label>Start time<input name="time" type="time"></label>
+          <label>Venue<input name="venue" maxlength="160"></label>
+          <label>Event link<input name="url" type="url" placeholder="https://"></label>
+          <button type="submit">Add to my calendar</button>
+        </form>
+      </details>
+      <label class="group-filter">Group <select id="group-filter"><option value="">All groups</option></select></label>
+      <div id="saved-events"></div>
+      <p id="personal-status" role="status"></p>
+    </section>
+  </main>
+  <div id="save-status" class="visually-hidden" role="status"></div>
+  <footer class="wrap"><span>Park Slope Local</span><span><a href="#sources-panel">Event sources</a> · Times shown in New York time.</span></footer>
+</body>
+</html>

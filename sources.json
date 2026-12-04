@@ -4,6 +4,7 @@
   {"id":"cb6","scope":"local","name":"Brooklyn Community Board 6","url":"https://brooklyncb6.cityofnewyork.us/calendar/","feed":"https://brooklyncb6.cityofnewyork.us/wp-json/tribe/events/v1/events?per_page=50","format":"tribe","category":"Community"},
   {"id":"bkcm","scope":"local","name":"Brooklyn Conservatory of Music","url":"https://bkcm.org/events/","format":"bkcm","category":"Music & nightlife"},
   {"id":"gowanus","scope":"local","name":"Gowanus on allcalendars.nyc","url":"https://allcalendars.nyc/neighborhoods/gowanus","format":"neighborhood"},
+  {"id":"forever","scope":"local","name":"Forever Brewing","url":"https://www.foreverbrewing.com/events-calendar","feed":"https://www.foreverbrewing.com/events-calendar?format=json","format":"squarespace","category":"Community"},
   {"id":"gallery","scope":"local","name":"The Gallery Players","url":"https://www.galleryplayers.com/","format":"link"},
   {"id":"arts-gowanus","scope":"local","name":"Arts Gowanus","url":"https://www.artsgowanus.org/","format":"link"},
   {"id":"nyc-picks","scope":"nyc","name":"allcalendars.nyc picks","url":"https://allcalendars.nyc/month","format":"month","category":"Arts & culture"},

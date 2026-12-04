@@ -237,3 +237,24 @@ def lincoln(source, body, plain):
 
 
 PARSERS.update({"met": met, "lincoln": lincoln})
+
+
+def squarespace(source, body, plain):
+    data = json.loads(body)
+    if not any(isinstance(data.get(key), list) for key in ("upcoming", "past")):
+        raise ValueError("No Squarespace event collections found")
+    for event in [*data.get("upcoming", []), *data.get("past", [])]:
+        start = event.get("startDate")
+        end = event.get("endDate")
+        if not isinstance(start, (int, float)) or not event.get("fullUrl"):
+            continue
+        first = datetime.fromtimestamp(start / 1000, NY).replace(microsecond=0)
+        last = datetime.fromtimestamp(end / 1000, NY).replace(microsecond=0) if isinstance(end, (int, float)) else None
+        title = plain(event.get("title", ""))
+        venue = (event.get("location") or {}).get("addressTitle") or source["name"]
+        tags = " ".join((event.get("tags") or []) + (event.get("categories") or []))
+        yield timed_listing(source, title, first, last, plain(venue), category(tags + " " + title),
+                            False, event["fullUrl"])
+
+
+PARSERS["squarespace"] = squarespace

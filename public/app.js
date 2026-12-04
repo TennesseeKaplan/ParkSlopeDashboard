@@ -329,7 +329,11 @@ async function openScope(next) {
   render();
   if (loaded) return;
   try {
-    const response = await fetch('/api/events?scope=' + next);
+    const publishedFeed = document.documentElement.dataset.staticFeed;
+    const endpoint = publishedFeed
+      ? publishedFeed + next + '.json'
+      : '/api/events?scope=' + next;
+    const response = await fetch(endpoint);
     if (!response.ok) throw new Error('Listings unavailable');
     const payload = await response.json();
     if (payload.status !== 'error') payloads.set(next, payload);

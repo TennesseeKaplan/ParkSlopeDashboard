@@ -26,3 +26,13 @@ Add a record in `sources.json` with a unique `id`, a `name`, a public `url`, a `
 - Add a venue-specific parser in `feeds.py` for other supported public formats. Restart the app after changing the source file.
 
 The server caches successful feed refreshes for 30 minutes. It keeps the last successful in-memory copy if a source is temporarily unavailable, with a bundled fallback for The Park Sloper. Use `python3 server.py snapshot` to refresh that fallback. Imported coverage depends on the sources' listing windows and published detail.
+
+## GitHub Pages
+
+The **Publish event calendar** workflow builds and deploys the site on pushes to `main`, every six hours, and on manual runs. Set **Settings → Pages → Build and deployment → Source** to **GitHub Actions** to use this workflow.
+
+`python3 build_pages.py` builds the same static site into `_site/`. The build pulls the public event sources and writes separate JSON files for Park Slope and NYC. Each calendar loads its latest published snapshot. If either calendar has no fresh listings, the workflow keeps the previous deployment. The Python server remains available for local development.
+
+Squarespace venues such as Forever Brewing can use `squarespace` with the public calendar's `?format=json` URL as the feed.
+
+If Pages is still deploying from the root of `main`, `python3 build_pages.py --legacy` refreshes the checked-in entry page and snapshots. Commit the generated `index.html` and `public/data/` to publish that refresh. Scheduled refreshes use the GitHub Actions source.

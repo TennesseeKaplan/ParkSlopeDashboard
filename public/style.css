@@ -24,7 +24,7 @@ nav a:hover, .section-title a:hover, footer a:hover { text-decoration: underline
 .location { color: var(--muted); font-size: 13px; }
 .hero { margin: 32px 0 36px; display: grid; grid-template-columns: 51% 49%; border-radius: 18px; overflow: hidden; background: #253c2c; color: #fff8e9; }
 .hero-copy { padding: 44px clamp(32px, 5vw, 75px); }
-.hero-image { min-height: 335px; background: linear-gradient(90deg, #253c2c38, transparent 45%), #536444 url("/brownstones.webp") center 52% / cover no-repeat; }
+.hero-image { min-height: 335px; background: linear-gradient(90deg, #253c2c38, transparent 45%), #536444 url("./brownstones.webp") center 52% / cover no-repeat; }
 h1, h2, h3, h4, p { margin: 0; }
 h1, h2, h3 { font-family: var(--serif); font-weight: 500; }
 h1 { font-size: clamp(47px, 6vw, 90px); line-height: .96; letter-spacing: -.06em; margin: 13px 0 16px; }
