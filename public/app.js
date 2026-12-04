@@ -260,12 +260,16 @@ byId('add-source-form').onsubmit = (event) => {
   const hostname = url.hostname.replace(/^www\./, '').replace(/[^a-z0-9]+/g, '-').slice(0, 25);
   const add = new URL('https://github.com/TennesseeKaplan/ParkSlopeDashboard/new/main');
   add.searchParams.set('filename', 'venue_sources/' + scope + '-' + slug + '-' + hostname + '.json');
-  add.searchParams.set('value', JSON.stringify({name, url: url.href, scope}, null, 2) + '\n');
+  const contents = JSON.stringify({name, url: url.href, scope}, null, 2) + '\n';
+  add.searchParams.set('value', contents);
   const link = element('a', 'source-link', 'Open the prefilled GitHub form ↗');
   link.href = add.href;
   link.target = '_blank';
   link.rel = 'noopener noreferrer';
   status.replaceChildren('Confirm the new file on GitHub to run the event refresh. ', link);
+  const backup = byId('source-contents');
+  backup.value = contents;
+  byId('source-copy').hidden = false;
   window.open(add.href, '_blank', 'noopener,noreferrer');
 };
 

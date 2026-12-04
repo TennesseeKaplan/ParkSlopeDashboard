@@ -165,3 +165,5 @@ select, .site-controls input, .manual-event input, .plan-fields input {
 .add-source label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; }
 .add-source label input { width: min(250px, 70vw); }
 #add-source-status:not(:empty) { margin-top: 10px; }
+#source-copy summary { padding-inline: 0; font-size: 13px; }
+#source-contents { width: min(100%, 450px); font: 13px monospace; padding: 8px; border: 1px solid var(--line); border-radius: 6px; }
