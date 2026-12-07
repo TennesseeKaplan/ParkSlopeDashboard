@@ -26,6 +26,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Prepare bulletin PDF reader
+        run: command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
       - name: Fetch listings and build site
         run: python3 build_pages.py
       - uses: actions/upload-pages-artifact@v3

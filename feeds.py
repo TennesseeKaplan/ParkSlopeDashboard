@@ -393,3 +393,81 @@ def skint(source, body, plain):
 
 
 PARSERS["skint"] = skint
+
+
+def archdiocese(source, body, plain):
+    for row in re.findall(r'<article class="event-card"[^>]*>(.*?)</article>', body, re.S):
+        link = re.search(r'event-card__title">\s*<a href="([^"]+)">(.*?)</a>', row, re.S)
+        label = re.search(r'event-card__date">(.*?)</div>', row, re.S)
+        if not link or not label:
+            continue
+        raw = " ".join(plain(label[1]).split())
+        match = re.match(r"([A-Za-z]+ \d{1,2}, \d{4})(?: at (.*))?", raw)
+        if not match:
+            continue
+        title = plain(link[2])
+        try:
+            day = datetime.strptime(match[1], "%B %d, %Y").date()
+        except ValueError:
+            continue
+        times = match[2] or ""
+        first, _, last = times.partition(" - ")
+        start_clock, end_clock = parse_clock(first), parse_clock(last)
+        if start_clock:
+            start = local_timestamp(f"{day}T{start_clock}")
+            end = local_timestamp(f"{day}T{end_clock}") if end_clock else None
+            yield timed_listing(source, title, start, end, "", "Community", False, plain(link[1]))
+        else:
+            yield listing(source, title, day.isoformat(), times, url=plain(link[1]))
+
+
+def parish_bulletin(source, text, bulletin_url, *, reference=None):
+    reference = reference or today()
+    day = None
+    for page in text.split("\f"):
+        section = re.search(r"This Week at St\.? Joe[’']s(.*)", page, re.S | re.I)
+        if not section:
+            continue
+        for line in section[1].splitlines():
+            line = " ".join(line.split())
+            date_line = re.fullmatch(r"(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\s*,\s*([A-Za-z ]+?)\s*(\d{1,2})\s*(?:st|nd|rd|th)?", line, re.I)
+            if date_line:
+                weekday, month, number = date_line.groups()
+                day = None
+                for year in (reference.year - 1, reference.year, reference.year + 1):
+                    try:
+                        candidate = datetime.strptime(f"{month.replace(' ', '')} {number} {year}", "%B %d %Y").date()
+                    except ValueError:
+                        continue
+                    if candidate.strftime("%A").lower() == weekday.lower() and abs((candidate - reference).days) <= 35:
+                        day = candidate
+                        break
+                continue
+            title, separator, time = line.partition("|")
+            if not (day and separator and title.strip()):
+                continue
+            title = re.sub(r"\s+([’'])", r"\1", title.strip())
+            time = re.sub(r"\s*:\s*", ":", time.strip())
+            start_clock = parse_clock(time)
+            start = local_timestamp(f"{day}T{start_clock}").isoformat() if start_clock else ""
+            yield listing(source, title, day.isoformat(), time, source["name"], url=bulletin_url, start=start)
+
+
+def cathedral_sundays(source, listings):
+    current = today()
+    for offset in range(-7, 183):
+        day = current + timedelta(days=offset)
+        if day.weekday() != 6 or not (day.day <= 7 or 15 <= day.day <= 21):
+            continue
+        if any(event["date"] == day.isoformat() and re.search(
+            r"st\.? patrick.*young adult.*mass|young adult.*mass.*st\.? patrick",
+            event["title"] + " " + event["venue"], re.I,
+        ) for event in listings):
+            continue
+        first = local_timestamp(f"{day}T17:30")
+        last = local_timestamp(f"{day}T19:30")
+        yield timed_listing(source, "St. Patrick’s Cathedral Young Adult Mass & Social", first, last,
+                            "St. Patrick’s Cathedral", "Community", False, "")
+
+
+PARSERS["archdiocese"] = archdiocese

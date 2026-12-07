@@ -1,6 +1,7 @@
 """Serve the dashboard and cache public neighborhood listings."""
 import json
 import re
+import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -8,11 +9,11 @@ from html import unescape
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import Lock
-from urllib.parse import parse_qs, urlencode, urlsplit
+from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 from added_sources import read_added_sources
-from feeds import PARSERS, dated_paragraphs, ical, jsonld, parse_clock, squarespace, tribe
+from feeds import PARSERS, cathedral_sundays, dated_paragraphs, ical, jsonld, parish_bulletin, parse_clock, squarespace, tribe
 
 ROOT = Path(__file__).parent
 SOURCE = "https://parksloper.com"
@@ -52,14 +53,14 @@ def parse_events(page):
     return list(events.values())
 
 
-def fetch_source(url):
+def fetch_source(url, *, binary=False):
     request = Request(url, headers={"User-Agent": "ParkSlopeDashboard/1.0"})
     with urlopen(request, timeout=8) as response:
         body = response.read(12_000_001)
         encoding = response.headers.get_content_charset("utf-8")
     if len(body) > 12_000_000:
         raise ValueError("Source exceeds listing size limit")
-    return body.decode(encoding, errors="replace")
+    return body if binary else body.decode(encoding, errors="replace")
 
 
 def auto_events(source, page):
@@ -78,9 +79,25 @@ def auto_events(source, page):
     return list(filter(None, jsonld(source, page, plain))) or list(filter(None, dated_paragraphs(source, page, plain)))
 
 
+def load_parish_bulletin(source, page):
+    links = re.findall(r'href="(/s/[^"]+\.pdf)"', page, re.I)
+    if not links:
+        raise ValueError("No parish bulletin PDF found")
+    url = urljoin(source["url"], links[0])
+    pdf = fetch_source(url, binary=True)
+    text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=pdf, capture_output=True,
+                          timeout=12, check=True).stdout.decode("utf-8")
+    events = list(filter(None, parish_bulletin(source, text, url)))
+    if not events:
+        raise ValueError("No dated events found in the parish bulletin")
+    return events
+
+
 def load_source(source):
     url = source.get("feed", source["url"])
     page = fetch_source(url)
+    if source["format"] == "parish_bulletin":
+        return load_parish_bulletin(source, page)
     if source["format"] == "auto":
         events = auto_events(source, page)
         if not events and ("squarespace.com" in page or "squarespace-cdn.com" in page):
@@ -127,7 +144,7 @@ def get_events(scope):
         statuses = {}
         with ThreadPoolExecutor(max_workers=8) as pool:
             pending = {source["id"]: pool.submit(load_source, source)
-                       for source in sources if source["format"] != "link"}
+                       for source in sources if source["format"] not in ("link", "cathedral_sundays")}
             for source in sources:
                 key = source["id"]
                 if key not in pending:
@@ -145,6 +162,12 @@ def get_events(scope):
                         for event in by_source[key]:
                             event["source"] = "sloper"
                     statuses[key] = "cached" if key in by_source else "link" if source["format"] == "auto" else "offline"
+        for source in sources:
+            if source["format"] == "cathedral_sundays":
+                by_source[source["id"]] = list(cathedral_sundays(source, [
+                    event for rows in by_source.values() for event in rows
+                ]))
+                statuses[source["id"]] = "live"
         # Copy rows because merging enriches the display record and must preserve each source's originals.
         listings = [event.copy() for rows in by_source.values() for event in rows]
         result = {

@@ -8,7 +8,7 @@ Both discovery views offer a weekly grid, a list view, highlights, and filters f
 
 ## Run locally
 
-Use Python 3.10 or newer. No third-party packages are required.
+Use Python 3.10 or newer. No third-party Python packages are required. Install Poppler’s `pdftotext` command to include the St. Joseph’s parish bulletin.
 
 ```sh
 python3 server.py
