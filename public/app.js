@@ -1,4 +1,4 @@
-import {exportCalendar, getPlans, hasPlan, manualPlan, togglePlan, updatePlan} from './planner.js';
+import {exportCalendar, getLocalPlans, getPlans, hasPlan, manualPlan, publishLocalPlans, refreshPlans, sharedReady, togglePlan, updatePlan} from './planner.js';
 
 const byId = (id) => document.getElementById(id);
 const dayLength = 86_400_000;
@@ -78,19 +78,26 @@ function eventCard(event, highlight = false) {
   save.type = 'button';
   save.dataset.eventId = event.id;
   save.dataset.title = event.title;
-  save.onclick = () => {
-    const persisted = togglePlan(event);
-    if (scope === 'personal') {
-      renderSaved();
-      byId('group-filter').focus();
-    } else {
-      for (const button of document.querySelectorAll('.save-event')) {
-        if (button.dataset.eventId === event.id) updateSaveButton(button);
+  save.onclick = async () => {
+    save.disabled = true;
+    try {
+      await togglePlan(event);
+      if (scope === 'personal') {
+        renderSaved();
+        byId('archived-plans').focus();
+      } else {
+        refreshSaveButtons();
       }
+      const message = (hasPlan(event.id) ? 'Saved to the shared calendar: ' : 'Archived for everyone: ') + event.title;
+      if (scope === 'personal') byId('personal-status').textContent = message;
+      byId('save-status').textContent = message;
+    } catch {
+      const message = 'Could not update the shared calendar. Try again.';
+      if (scope === 'personal') byId('personal-status').textContent = message;
+      byId('save-status').textContent = message;
+    } finally {
+      updateSaveButton(save);
     }
-    byId('save-status').textContent = persisted
-      ? (hasPlan(event.id) ? 'Saved ' : 'Removed ') + event.title
-      : 'Browser storage is unavailable. Changes will last until you close the page.';
   };
   updateSaveButton(save);
   card.append(save);
@@ -101,9 +108,33 @@ function updateSaveButton(button) {
   const saved = hasPlan(button.dataset.eventId);
   button.textContent = saved ? '★' : '☆';
   button.setAttribute('aria-pressed', String(saved));
-  const label = (saved ? 'Remove from my calendar: ' : 'Save to my calendar: ') + button.dataset.title;
+  button.disabled = !sharedReady();
+  const restoring = scope === 'personal' && byId('archived-plans').checked;
+  const action = restoring ? 'Restore to the shared calendar' : saved ? 'Archive from the shared calendar' : 'Save to the shared calendar';
+  const label = action + ': ' + button.dataset.title;
   button.setAttribute('aria-label', label);
   button.title = label;
+}
+
+function refreshSaveButtons() {
+  document.querySelectorAll('.save-event').forEach(updateSaveButton);
+}
+
+async function loadSharedCalendar() {
+  const status = byId('personal-status');
+  const refresh = byId('refresh-shared');
+  refresh.disabled = true;
+  status.textContent = 'Loading shared plans…';
+  try {
+    await refreshPlans();
+    refreshSaveButtons();
+    if (scope === 'personal') renderSaved();
+    status.textContent = '';
+  } catch {
+    status.textContent = 'Could not load the shared calendar. Use Refresh to try again.';
+  } finally {
+    refresh.disabled = false;
+  }
 }
 
 function renderHighlights(weekly) {
@@ -247,7 +278,8 @@ byId('site-search').onsubmit = (event) => {
 };
 
 function renderSaved() {
-  const plans = getPlans();
+  const archived = byId('archived-plans').checked;
+  const plans = getPlans(archived);
   const filter = byId('group-filter');
   const group = filter.value;
   const groups = [...new Set(plans.map((plan) => plan.group).filter(Boolean))].sort();
@@ -264,12 +296,21 @@ function renderSaved() {
       input.placeholder = placeholder;
       input.maxLength = field === 'group' ? 60 : 500;
       input.value = plan[field];
-      input.onchange = () => {
-        const saved = updatePlan(plan.event.id, field, input.value.trim());
-        byId('personal-status').textContent = saved ? 'Changes saved.' : 'Browser storage is unavailable.';
+      input.onchange = async () => {
+        input.disabled = true;
+        try {
+          await updatePlan(plan.event.id, field, input.value.trim());
+          byId('personal-status').textContent = 'Changes saved for everyone.';
+        } catch {
+          input.value = plan[field];
+          byId('personal-status').textContent = 'Could not save changes. Try again.';
+          return;
+        } finally {
+          input.disabled = false;
+        }
         if (field === 'group') {
           const current = filter.value;
-          const options = [...new Set(getPlans().map((entry) => entry.group).filter(Boolean))].sort();
+          const options = [...new Set(getPlans(archived).map((entry) => entry.group).filter(Boolean))].sort();
           filter.replaceChildren(sourceOption('', 'All groups'), ...options.map((value) => sourceOption(value, value)));
           filter.value = options.includes(current) ? current : '';
         }
@@ -281,25 +322,58 @@ function renderSaved() {
     return panel;
   });
   byId('saved-events').replaceChildren(...cards);
-  byId('export').disabled = plans.length === 0;
-  if (!plans.length) byId('saved-events').append(element('p', 'no-plans', 'Save an event from either view or add one here.'));
+  byId('export').disabled = getPlans().length === 0;
+  byId('publish-local').hidden = !getLocalPlans().length;
+  if (!plans.length && sharedReady()) {
+    byId('saved-events').append(element('p', 'no-plans', archived ? 'No archived plans.' : 'Save an event from either view or add one here.'));
+  }
 }
 
 byId('group-filter').onchange = renderSaved;
-byId('export').onclick = exportCalendar;
-byId('manual-event').onsubmit = (event) => {
-  event.preventDefault();
-  const plan = manualPlan(event.currentTarget);
-  if (!plan) {
-    byId('personal-status').textContent = 'Enter a title, a valid New York time, and an HTTP or HTTPS link if you include one.';
-    return;
-  }
-  const saved = togglePlan(plan);
-  event.currentTarget.reset();
-  byId('add-event').open = false;
-  byId('personal-status').textContent = saved ? 'Event added.' : 'Event added for this session. Browser storage is unavailable.';
+byId('archived-plans').onchange = () => {
   byId('group-filter').value = '';
   renderSaved();
+};
+byId('export').onclick = exportCalendar;
+byId('refresh-shared').onclick = loadSharedCalendar;
+byId('publish-local').onclick = async () => {
+  if (!window.confirm('Publish your browser-saved events, groups, and notes for everyone to see?')) return;
+  const button = byId('publish-local');
+  button.disabled = true;
+  try {
+    await publishLocalPlans();
+    renderSaved();
+    byId('personal-status').textContent = 'Browser-saved plans published. Existing shared plans were kept.';
+  } catch {
+    byId('personal-status').textContent = 'Could not publish your local plans. Try again.';
+  } finally {
+    button.disabled = false;
+  }
+};
+byId('manual-event').onsubmit = async (event) => {
+  event.preventDefault();
+  const form = event.currentTarget;
+  const plan = manualPlan(form);
+  const status = byId('personal-status');
+  if (!plan) {
+    status.textContent = 'Enter a title, a valid New York time, and an HTTP or HTTPS link if you include one.';
+    return;
+  }
+  const submit = form.querySelector('button');
+  submit.disabled = true;
+  try {
+    await togglePlan(plan);
+    form.reset();
+    byId('add-event').open = false;
+    byId('group-filter').value = '';
+    byId('archived-plans').checked = false;
+    renderSaved();
+    status.textContent = 'Added to the shared calendar.';
+  } catch {
+    status.textContent = 'Could not add the event. Try again.';
+  } finally {
+    submit.disabled = false;
+  }
 };
 
 async function openScope(next) {
@@ -317,6 +391,7 @@ async function openScope(next) {
   }
   if (personal) {
     renderSaved();
+    loadSharedCalendar();
     return;
   }
   const heroImage = document.querySelector('.hero-image');
@@ -366,3 +441,4 @@ function route() {
 
 window.addEventListener('hashchange', route);
 route();
+if (scope !== 'personal') loadSharedCalendar();

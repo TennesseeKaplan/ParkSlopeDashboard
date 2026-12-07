@@ -17,7 +17,7 @@
     <nav aria-label="Main navigation">
       <a href="#park-slope" data-scope="local" aria-current="page">Park Slope</a>
       <a href="#nyc" data-scope="nyc">NYC</a>
-      <a href="#my-calendar" id="personal-link">My calendar</a>
+      <a href="#my-calendar" id="personal-link">Shared calendar</a>
     </nav>
     <span class="location">Brooklyn, NY</span>
   </div></header>
@@ -55,10 +55,10 @@
     </section>
     <section id="my-calendar" aria-labelledby="personal-title" hidden>
       <div class="section-title">
-        <div><span class="eyebrow">YOUR PLANS</span><h2 id="personal-title">My calendar</h2></div>
-        <button id="export" type="button">Export calendar</button>
+        <div><span class="eyebrow">SAVED EVENTS</span><h2 id="personal-title">Shared calendar</h2></div>
+        <div class="shared-actions"><button id="refresh-shared" type="button">Refresh</button><button id="export" type="button">Export calendar</button></div>
       </div>
-      <p class="personal-description">Saved on this browser. Add a group name or a note to keep track of who you want to go with.</p>
+      <p class="personal-description">Anyone can view, add, edit, or archive plans and read their groups and notes. Changes are shared across devices.</p>
       <details id="add-event" class="sources-panel">
         <summary>Add an event</summary>
         <form id="manual-event" class="manual-event">
@@ -67,10 +67,13 @@
           <label>Start time<input name="time" type="time"></label>
           <label>Venue<input name="venue" maxlength="160"></label>
           <label>Event link<input name="url" type="url" placeholder="https://"></label>
-          <button type="submit">Add to my calendar</button>
+          <button type="submit">Add to shared calendar</button>
         </form>
       </details>
-      <label class="group-filter">Group <select id="group-filter"><option value="">All groups</option></select></label>
+      <div class="shared-actions"><label class="group-filter">Group <select id="group-filter"><option value="">All groups</option></select></label>
+        <label class="archive-toggle"><input id="archived-plans" type="checkbox"> Archived plans</label>
+        <button id="publish-local" type="button" hidden>Publish local plans</button>
+      </div>
       <div id="saved-events"></div>
       <p id="personal-status" role="status"></p>
     </section>

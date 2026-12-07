@@ -1,43 +1,64 @@
-const storageKey = 'park-slope-plans';
-const plans = new Map();
-let storageAvailable = true;
+import {addSharedPlans, editSharedPlan, readSharedPlans} from './shared-calendar.js';
 
-try {
-  for (const plan of JSON.parse(localStorage.getItem(storageKey) || '[]')) {
-    plans.set(plan.event.id, plan);
+const storageKey = 'park-slope-plans';
+let plans = new Map();
+let ready = false;
+let revision = 0;
+
+export function getLocalPlans() {
+  try {
+    return JSON.parse(localStorage.getItem(storageKey) || '[]');
+  } catch {
+    return [];
   }
-} catch {
-  storageAvailable = false;
+}
+
+export function sharedReady() {
+  return ready;
+}
+
+export async function refreshPlans() {
+  const request = ++revision;
+  const entries = await readSharedPlans();
+  if (request === revision) {
+    plans = new Map(entries.map(plan => [plan.event.id, plan]));
+    ready = true;
+  }
 }
 
 export function hasPlan(id) {
-  return plans.has(id);
+  return plans.has(id) && !plans.get(id).archived;
 }
 
-export function getPlans() {
-  return [...plans.values()].sort((a, b) => a.event.date.localeCompare(b.event.date)
-    || (a.event.start || a.event.time).localeCompare(b.event.start || b.event.time));
+export function getPlans(archived = false) {
+  return [...plans.values()].filter(plan => plan.archived === archived)
+    .sort((a, b) => a.event.date.localeCompare(b.event.date)
+      || (a.event.start || a.event.time).localeCompare(b.event.start || b.event.time));
 }
 
-function persist() {
-  try {
-    localStorage.setItem(storageKey, JSON.stringify([...plans.values()]));
-    storageAvailable = true;
-  } catch {
-    storageAvailable = false;
+export async function togglePlan(event) {
+  const plan = plans.get(event.id);
+  if (plan) {
+    const archived = !plan.archived;
+    await editSharedPlan(event.id, {archived});
+    ++revision;
+    plans.set(event.id, {...plans.get(event.id), archived});
+  } else {
+    await addSharedPlans([{event}]);
+    await refreshPlans();
   }
-  return storageAvailable;
 }
 
-export function togglePlan(event) {
-  if (hasPlan(event.id)) plans.delete(event.id);
-  else plans.set(event.id, {event, group: '', note: ''});
-  return persist();
+export async function updatePlan(id, field, value) {
+  await editSharedPlan(id, {[field === 'group' ? 'plan_group' : 'note']: value});
+  ++revision;
+  plans.set(id, {...plans.get(id), [field]: value});
 }
 
-export function updatePlan(id, field, value) {
-  plans.get(id)[field] = value;
-  return persist();
+export async function publishLocalPlans() {
+  const local = getLocalPlans();
+  if (local.length) await addSharedPlans(local);
+  await refreshPlans();
 }
 
 function escapeText(value) {

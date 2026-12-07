@@ -2,7 +2,7 @@
 
 - **Park Slope** covers Park Slope and nearby Gowanus, with community calendars, venues, arts, markets, and local events.
 - **NYC** covers selected events across the city. Search imported listings or open a targeted web search for a cultural institution.
-- **My calendar** holds saved and manually added events. Attach a group name and a note, filter by group, and export an `.ics` file for Apple Calendar, Google Calendar, or Outlook. Plans live in the current browser and do not sync between devices.
+- **Shared calendar** syncs saved events, groups, and notes across devices through Supabase. Anyone can add, edit, archive, or restore a plan without signing in. Export active plans as an `.ics` file for Apple Calendar, Google Calendar, or Outlook.
 
 Both discovery views offer a weekly grid, a list view, highlights, and filters for source, event category, and free admission. Source pages remain the authority for last-minute changes and additional dates.
 
@@ -38,3 +38,9 @@ Squarespace venues such as Forever Brewing can use `squarespace` with the public
 If Pages is still deploying from the root of `main`, `python3 build_pages.py --legacy` refreshes the checked-in entry page and snapshots. Commit the generated `index.html` and `public/data/` to publish that refresh. Scheduled refreshes use the GitHub Actions source.
 
 Sources under `venue_sources/` are picked up automatically, without changing the Python adapters. The importer recognizes structured event pages, Squarespace event feeds, WordPress Events Calendar JSON feeds, explicitly dated iCalendar entries, and some pages with dated paragraphs. Other pages appear as website links. iCalendar recurrence rules are not expanded.
+
+## Shared calendar database
+
+The dashboard connects to the `park_slope_shared_events` table in PersonalProjectsandSuch using its public Supabase project reference and publishable key. Migrations in `supabase/migrations/` grant visitors access to read, add, and update the planner. Archive and restore preserve event rows. The calendar has no sign-in and all saved details are public.
+
+Previous browser-only plans remain in local storage. **Publish local plans** copies them, including their notes and groups, after confirmation. Existing shared entries with the same event ID are kept.

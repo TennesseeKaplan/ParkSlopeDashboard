@@ -157,3 +157,8 @@ select, .site-controls input, .manual-event input, .plan-fields input {
   .plan { grid-template-columns: 1fr; }
   .source-link { padding: 5px 6px; }
 }
+
+.shared-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 8px; }
+.shared-actions .group-filter { margin-bottom: 0; }
+.shared-actions button:not(#export) { border: 1px solid var(--line); background: #fffdf8; border-radius: 6px; padding: 6px 9px; font-size: 13px; }
+.archive-toggle { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; }
