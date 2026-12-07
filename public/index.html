@@ -34,22 +34,6 @@
     <details id="sources-panel" class="sources-panel">
       <summary>Event sources</summary>
       <div id="source-links"></div>
-      <details class="add-source">
-        <summary>Add a business or calendar</summary>
-        <form id="add-source-form">
-          <p>Add a public event page or calendar feed. Confirm the addition in GitHub with a repository account to start a refresh.</p>
-          <div class="site-controls">
-            <label>Business or calendar name <input name="name" required maxlength="100" placeholder="Wild East Brewing"></label>
-            <label>Calendar URL <input name="url" type="url" required maxlength="2048" placeholder="https://"></label>
-            <button type="submit">Continue to GitHub ↗</button>
-          </div>
-          <p id="add-source-status" role="status"></p>
-          <details id="source-copy" hidden>
-            <summary>Copy details if the GitHub editor is empty</summary>
-            <textarea id="source-contents" aria-label="Source details to copy" rows="6" readonly></textarea>
-          </details>
-        </form>
-      </details>
       <form id="site-search" hidden>
         <label for="site-query">Search a cultural site</label>
         <div class="site-controls"><input id="site-query" type="search" placeholder="e.g. dance or opening reception" required><select id="site-target" aria-label="Cultural site"></select><button type="submit">Search site ↗</button></div>

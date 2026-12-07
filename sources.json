@@ -7,6 +7,7 @@
   {"id":"forever","scope":"local","name":"Forever Brewing","url":"https://www.foreverbrewing.com/events-calendar","feed":"https://www.foreverbrewing.com/events-calendar?format=json","format":"squarespace","category":"Community"},
   {"id":"gallery","scope":"local","name":"The Gallery Players","url":"https://www.galleryplayers.com/","format":"link"},
   {"id":"arts-gowanus","scope":"local","name":"Arts Gowanus","url":"https://www.artsgowanus.org/","format":"link"},
+  {"id":"the-skint","scope":"nyc","name":"the skint","url":"https://www.theskint.com/","feed":"https://www.theskint.com/feed/","format":"skint","category":"Arts & culture"},
   {"id":"nyc-picks","scope":"nyc","name":"allcalendars.nyc picks","url":"https://allcalendars.nyc/month","format":"month","category":"Arts & culture"},
   {"id":"nyc-parks","scope":"nyc","name":"NYC Parks","url":"https://www.nycgovparks.org/events","feed":"https://www.nycgovparks.org/xml/events_300_rss.xml","format":"parks"},
   {"id":"east-village","scope":"nyc","name":"East Village on allcalendars.nyc","url":"https://allcalendars.nyc/neighborhoods/east-village","format":"neighborhood"},

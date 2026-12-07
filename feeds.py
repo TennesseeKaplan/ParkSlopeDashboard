@@ -345,3 +345,51 @@ def ical(source, body, plain):
         url = fields.get("URL", ("",))[0]
         if today() - timedelta(days=35) <= first.date() <= today() + timedelta(days=366):
             yield timed_listing(source, title, first, last, place, category(title, "Community"), False, url, all_day)
+
+
+def skint(source, body, plain):
+    """Import individually dated picks from the skint's RSS roundups."""
+    from email.utils import parsedate_to_datetime
+
+    weekdays = dict(zip(("mon", "tue", "wed", "thu", "fri", "sat", "sun"), range(7)))
+    day_name = r"(?:mon(?:day)?|tue(?:s|sday)?|wed(?:s|nesday)?|thu(?:rs|rsday)?|fri(?:day)?|sat(?:urday)?|sun(?:day)?)"
+    prefix = re.compile(rf"(?:►\s*)?(?:sponsored:\s*)?({day_name}(?:\s*\+\s*{day_name})*)(?:\s+(.+?))?:\s*$", re.I)
+    for item in ElementTree.fromstring(body).findall("./channel/item"):
+        header = item.findtext("title", "")
+        header_date = re.search(r"\b(\d{1,2})/(\d{1,2})\b", header)
+        if not header_date:
+            continue
+        try:
+            published = parsedate_to_datetime(item.findtext("pubDate", "")).date()
+            month, day = map(int, header_date.groups())
+            anchor = min((date(year, month, day) for year in range(published.year - 1, published.year + 2)),
+                         key=lambda value: abs(value - published))
+        except (ValueError, TypeError):
+            continue
+        article = item.findtext("link", source["url"])
+        content = item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded", "")
+        for row in re.findall(r"<p\b[^>]*>(.*?)</p>", content, re.S | re.I):
+            bold = re.search(r"<b\b[^>]*>(.*?)</b>", row, re.S | re.I)
+            if not bold:
+                continue
+            match = prefix.fullmatch(plain(row[:bold.start()]))
+            if not match:
+                continue
+            day_labels, times = match.groups()
+            times = (times or "").strip("()")
+            if re.match(r"^(?:thru|through|onward)\b", times, re.I):
+                continue
+            title = plain(bold[1])
+            details = plain(row[bold.end():])
+            free = bool(re.search(r"(?:[,;:]\s*|^\s*)(?:free(?: admission| entry)?)(?:\s*\(|[.!;>,]|$)", details, re.I))
+            clock_match = re.match(r"(\d{1,2}(?::\d{2})?\s*[ap]m)\b", times, re.I)
+            for label in re.split(r"\s*\+\s*", day_labels):
+                offset = (weekdays[label[:3].lower()] - anchor.weekday()) % 7
+                day_value = anchor + timedelta(days=offset)
+                first_clock = parse_clock(clock_match[1]) if clock_match else ""
+                start = local_timestamp(f"{day_value}T{first_clock}").isoformat() if first_clock else ""
+                yield listing(source, title, day_value.isoformat(), times, topic=category(title, "Arts & culture"),
+                              free=free, url=article, start=start)
+
+
+PARSERS["skint"] = skint
