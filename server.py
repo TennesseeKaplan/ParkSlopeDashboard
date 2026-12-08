@@ -93,7 +93,31 @@ def load_parish_bulletin(source, page):
     return events
 
 
+def load_sports_schedules(source):
+    base = "https://site.api.espn.com/apis/site/v2/sports/" + source["league"]
+    urls = [f"{base}/teams/{team}/schedule" for team in source["teams"]]
+    if source.get("postseason"):
+        urls += [url + "?seasontype=3" for url in urls]
+    events = {}
+    succeeded = False
+    with ThreadPoolExecutor(max_workers=len(urls)) as pool:
+        pending = [pool.submit(fetch_source, url) for url in urls]
+        for request in pending:
+            try:
+                rows = list(PARSERS["espn_schedule"](source, request.result(), plain))
+            except (OSError, ValueError, KeyError) as error:
+                print(f"{source['id']}: {error}", file=sys.stderr)
+                continue
+            succeeded = True
+            events.update((event["id"], event) for event in rows)
+    if not succeeded:
+        raise ValueError("No team schedules available")
+    return list(events.values())
+
+
 def load_source(source):
+    if source["format"] == "espn_schedule":
+        return load_sports_schedules(source)
     url = source.get("feed", source["url"])
     page = fetch_source(url)
     if source["format"] == "parish_bulletin":

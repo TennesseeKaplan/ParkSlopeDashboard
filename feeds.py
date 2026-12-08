@@ -512,3 +512,31 @@ def nyc_for_free(source, body, plain):
 
 
 PARSERS["nyc_for_free"] = nyc_for_free
+
+
+def espn_schedule(source, body, plain):
+    current = today()
+    for game in json.loads(body)["events"]:
+        competition = next(iter(game.get("competitions", [])), {})
+        status = competition.get("status", {}).get("type", {})
+        if status.get("name") in {"STATUS_CANCELED", "STATUS_CANCELLED", "STATUS_POSTPONED"}:
+            continue
+        try:
+            start = local_timestamp(game["date"])
+        except (KeyError, ValueError):
+            continue
+        if not current - timedelta(days=7) <= start.date() <= current + timedelta(days=366):
+            continue
+        title = plain(game.get("name") or game.get("shortName", ""))
+        venue = plain((competition.get("venue") or {}).get("fullName", ""))
+        url = next((link["href"] for link in game.get("links", []) if "href" in link), "")
+        if game.get("timeValid") is False:
+            event = listing(source, title, start.date().isoformat(), "Time TBD", venue, "Sports", url=url)
+        else:
+            event = timed_listing(source, title, start, None, venue, "Sports", False, url)
+        if event and game.get("id"):
+            event["id"] = f'{source["id"]}-{game["id"]}'
+            yield event
+
+
+PARSERS["espn_schedule"] = espn_schedule
