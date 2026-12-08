@@ -2,17 +2,16 @@
 import json
 import shutil
 import sys
-from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 
-from server import ROOT, get_events
+from server import ROOT, build_boards
 
 
 def build(destination, legacy=False):
     scopes = ("local", "nyc")
-    with ThreadPoolExecutor(max_workers=len(scopes)) as pool:
-        feeds = list(pool.map(get_events, scopes))
+    boards, inventory, comparison, _ = build_boards()
+    feeds = [boards[scope] for scope in scopes]
 
     for scope, feed in zip(scopes, feeds):
         if feed["status"] != "live" or not feed["events"]:
@@ -31,6 +30,8 @@ def build(destination, legacy=False):
     data = (public if legacy else destination) / "data"
     data.mkdir(exist_ok=True)
     timestamp = datetime.now(timezone.utc).isoformat()
+    (data / "source-index.json").write_text(json.dumps({"generatedAt": timestamp, "sources": inventory}, ensure_ascii=False, indent=2) + "\n")
+    print("All Calendars NYC comparison: " + json.dumps(comparison, ensure_ascii=False))
     for scope, feed in zip(scopes, feeds):
         payload = {key: feed[key] for key in ("status", "events", "sources")}
         payload["generatedAt"] = timestamp

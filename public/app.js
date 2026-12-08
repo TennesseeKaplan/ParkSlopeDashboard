@@ -11,21 +11,22 @@ const monday = move(dateOf(today), -((dateOf(today).getUTCDay() + 6) % 7));
 const dateLabel = (date, options) => date.toLocaleDateString('en-US', {...options, timeZone: 'UTC'});
 
 const filterOptions = [
-  ['All events', 'all'],
-  ['Free', 'free'],
-  ['Arts & culture', 'arts'],
-  ['Music & nightlife', 'music'],
-  ['Food & markets', 'food'],
-  ['Kids & family', 'family'],
-  ['Outdoors & nature', 'outdoors'],
-  ['Community', 'community'],
-  ['Comedy', 'comedy'],
-  ['Sports', 'sports'],
+  ['Arts', 'Arts & culture', 'arts'],
+  ['Theater', 'Theater', 'theater'],
+  ['Writers', 'Writers', 'writers'],
+  ['Music & nightlife', 'Music & nightlife', 'music'],
+  ['Food & markets', 'Food & markets', 'food'],
+  ['Kids & family', 'Kids & family', 'family'],
+  ['Outdoors & nature', 'Outdoors & nature', 'outdoors'],
+  ['Community', 'Community', 'community'],
+  ['Comedy', 'Comedy', 'comedy'],
+  ['Sports', 'Sports', 'sports'],
 ];
-const categoryColors = Object.fromEntries(filterOptions.slice(2));
+const categoryColors = Object.fromEntries(filterOptions.map(([, category, color]) => [category, color]));
 let week = monday;
 let view = 'grid';
-let filter = 'all';
+const selectedTypes = new Set();
+let weekendOnly = false;
 let events = [];
 let feedStatus = 'loading';
 let scope = '';
@@ -53,23 +54,70 @@ function element(tag, className, content) {
   return node;
 }
 
-function eventCard(event, highlight = false) {
+function safeLink(value) {
+  try {
+    const url = new URL(value);
+    return ['https:', 'http:'].includes(url.protocol) ? url.href : '';
+  } catch {
+    return '';
+  }
+}
+
+function eventCard(event, highlight = false, dates = []) {
   const category = event.categories[0] || 'Event';
   const card = element('article', 'event ' + (categoryColors[category] || 'general'));
-  const title = element(event.url ? 'a' : 'span', 'event-link', event.title);
-  if (event.url) {
-    title.href = event.url;
+  const href = safeLink(event.url);
+  const title = element(href ? 'a' : 'span', 'event-link', event.title);
+  if (href) {
+    title.href = href;
     title.target = '_blank';
     title.rel = 'noopener noreferrer';
   }
   const date = dateLabel(dateOf(event.date), {weekday: 'short', month: 'short', day: 'numeric'});
   const meta = highlight ? [date, event.time] : [event.time];
-  if (event.free) meta.push('Free');
+  if (event.kind === 'exhibition' && event.end_date) {
+    meta.splice(0, meta.length, 'Through ' + dateLabel(dateOf(event.end_date), {month: 'short', day: 'numeric'}));
+  }
   card.append(element('span', 'event-meta', meta.filter(Boolean).join(' · ')));
   const heading = element('strong', '');
   heading.append(title);
   card.append(heading);
   if (event.venue) card.append(element('span', 'venue', event.venue));
+  if (event.neighborhood) card.append(element('span', 'neighborhood', event.neighborhood));
+  const price = event.price_state;
+  if (price === 'free') card.append(element('span', 'free-badge', 'FREE'));
+  if (price === 'conditional' || price === 'paid' || price === 'unknown') {
+    const label = {conditional: 'Conditional admission', paid: 'Paid', unknown: 'Price unknown'}[price];
+    card.append(element('span', 'venue', event.price_terms ? label + ' · ' + event.price_terms : label));
+  }
+  if (event.rsvp) card.append(element('span', 'venue', 'RSVP required'));
+  if (event.availability) card.append(element('span', 'venue', event.availability));
+  const ticket = safeLink(event.ticket_url);
+  if (ticket && (ticket !== href || event.rsvp)) {
+    const link = element('a', 'ticket-link', event.rsvp ? 'RSVP ↗' : 'Tickets ↗');
+    link.href = ticket;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    card.append(link);
+  }
+  if (dates.length > 1) {
+    const label = element('label', 'occurrence-control', 'More dates');
+    const picker = element('select', '');
+    picker.setAttribute('aria-label', 'Dates for ' + event.title);
+    for (const date of dates) {
+      const display = dateLabel(dateOf(date.date), {weekday: 'short', month: 'short', day: 'numeric'});
+      picker.append(sourceOption(date.id, [display, date.time, date.availability].filter(Boolean).join(' · ')));
+    }
+    picker.value = event.id;
+    picker.onchange = () => {
+      const occurrence = dates.find(date => date.id === picker.value);
+      const replacement = eventCard(occurrence, highlight, dates);
+      card.replaceWith(replacement);
+      replacement.querySelector('select').focus();
+    };
+    label.append(picker);
+    card.append(label);
+  }
   if (highlight) {
     card.append(element('span', 'category', category));
 
@@ -161,29 +209,54 @@ function score(event) {
 }
 
 function matches(event, query) {
-  const text = [event.title, event.venue, ...event.categories,
+  const text = [event.title, event.venue, event.neighborhood, event.organizer, ...event.categories,
     ...sources.filter((source) => event.sourceIds?.includes(source.id)).map((source) => source.name),
   ].join(' ').toLowerCase();
-  const option = filterOptions.find(([, value]) => value === filter);
-  const inCategory = filter === 'all' || (filter === 'free' ? event.free : event.categories.includes(option[0]));
+  const inCategory = !selectedTypes.size || event.categories.some(type => selectedTypes.has(type));
   const source = byId('source-filter').value;
-  return inCategory && (!source || event.sourceIds?.includes(source)) && text.includes(query);
+  return inCategory && (!byId('free-only').checked || event.price_state === 'free')
+    && (!source || event.sourceIds?.includes(source)) && text.includes(query);
+}
+
+function groupListings(visible) {
+  const first = new Map();
+  for (const event of visible) {
+    if (!event.series) continue;
+    const held = first.get(event.series);
+    if (!held || (held.date < today && event.date >= today)) first.set(event.series, event);
+  }
+  return visible.filter(event => !event.series || first.get(event.series) === event);
 }
 
 function render() {
   const end = move(week, 6);
-  const month = dateLabel(week, {month: 'long', day: 'numeric'});
+  const first = weekendOnly ? move(week, 5) : week;
+  const month = dateLabel(first, {month: 'long', day: 'numeric'});
   const endLabel = dateLabel(end, week.getUTCMonth() === end.getUTCMonth() ? {day: 'numeric'} : {month: 'short', day: 'numeric'});
   const startLabel = week.getUTCFullYear() === end.getUTCFullYear() ? month : month + ', ' + week.getUTCFullYear();
   byId('range').textContent = startLabel + '–' + endLabel + ', ' + end.getUTCFullYear();
-  const weekly = events.filter((event) => event.date >= dayKey(week) && event.date <= dayKey(end));
-  const visible = weekly.filter((event) => matches(event, byId('search').value.trim().toLowerCase()));
+  const query = byId('search').value.trim().toLowerCase();
+  const matching = events.filter(event => matches(event, query));
+  const inRange = matching.filter(event => event.date <= dayKey(end) &&
+    (event.kind === 'exhibition' ? (event.end_date || event.date) >= dayKey(first) : event.date >= dayKey(first)));
+  const exhibits = inRange.filter(event => event.kind === 'exhibition');
+  const visible = groupListings(inRange.filter(event => event.kind !== 'exhibition'));
+  const dates = new Map();
+  for (const event of matching) {
+    if (!event.series || event.date < dayKey(first)) continue;
+    if (!dates.has(event.series)) dates.set(event.series, []);
+    dates.get(event.series).push(event);
+  }
+  byId('on-view').hidden = !exhibits.length;
+  byId('exhibitions').replaceChildren(...exhibits.map(event => eventCard(event)));
+  byId('weekend').setAttribute('aria-pressed', String(weekendOnly));
   byId('grid').setAttribute('aria-pressed', String(view === 'grid'));
   byId('list').setAttribute('aria-pressed', String(view === 'list'));
   const calendar = byId('calendar-days');
   calendar.classList.toggle('list-view', view === 'list');
-  const columns = Array.from({length: 7}, (_, i) => {
-    const date = move(week, i);
+  calendar.classList.toggle('weekend-view', weekendOnly);
+  const columns = Array.from({length: weekendOnly ? 2 : 7}, (_, i) => {
+    const date = move(first, i);
     const key = dayKey(date);
     const column = element('section', 'day' + (key === today ? ' current' : ''));
     const heading = element('h4', 'day-heading', dateLabel(date, {weekday: 'short'}));
@@ -191,22 +264,24 @@ function render() {
     if (key === today) heading.setAttribute('aria-current', 'date');
     column.append(heading);
     const listings = visible.filter((event) => event.date === key);
-    const cards = listings.length ? listings.map((event) => eventCard(event)) : [element('p', 'no-events', '—')];
+    const cards = listings.length ? listings.map((event) => eventCard(event, Boolean(event.series), dates.get(event.series))) : [element('p', 'no-events', '—')];
     column.append(element('div', 'day-events'));
     column.lastChild.append(...cards);
     return column;
   });
   calendar.replaceChildren(...columns);
-  renderHighlights(weekly);
+  renderHighlights(visible);
   const messages = {
     loading: 'Loading neighborhood events…',
     error: 'Could not load listings. Try reloading or open an event source above.',
   };
-  const count = visible.length === 1 ? '1 event' : visible.length + ' events';
-  byId('status').textContent = messages[feedStatus] || (visible.length ? count + ' this week' : 'No matching listings this week')
+  const total = visible.length + exhibits.length;
+  const count = total === 1 ? '1 listing' : total + ' listings';
+  const range = weekendOnly ? 'this weekend' : 'this week';
+  byId('status').textContent = messages[feedStatus] || (total ? count + ' ' + range : 'No matching listings ' + range)
     + (feedStatus === 'cached' ? ' · Showing saved listings' : '');
   for (const button of byId('filters').children) {
-    button.setAttribute('aria-pressed', String(filter === button.value));
+    button.setAttribute('aria-pressed', String(selectedTypes.has(button.value)));
   }
 }
 
@@ -216,7 +291,9 @@ function changeWeek(date) {
 }
 byId('previous').onclick = () => changeWeek(move(week, -7));
 byId('next').onclick = () => changeWeek(move(week, 7));
-byId('today').onclick = () => changeWeek(monday);
+byId('today').onclick = () => { weekendOnly = false; changeWeek(monday); };
+byId('weekend').onclick = () => { weekendOnly = !weekendOnly; render(); };
+byId('free-only').onchange = render;
 byId('search').oninput = render;
 for (const mode of ['grid', 'list']) {
   byId(mode).onclick = () => {
@@ -228,7 +305,8 @@ for (const [label, value] of filterOptions) {
   const button = element('button', 'chip', label);
   button.value = value;
   button.onclick = () => {
-    filter = value;
+    if (selectedTypes.has(value)) selectedTypes.delete(value);
+    else selectedTypes.add(value);
     render();
   };
   byId('filters').append(button);
@@ -255,6 +333,7 @@ function renderSources() {
     if (source.status === 'link' && source.id.startsWith('venue-')) {
       link.append(element('small', '', 'Website only'));
     }
+    if (source.status === 'empty') link.append(element('small', '', 'No upcoming listings'));
     if (source.status === 'cached' || source.status === 'offline') {
       link.append(element('small', '', source.status === 'cached' ? 'Saved listings' : 'Feed unavailable'));
     }
@@ -263,6 +342,8 @@ function renderSources() {
     if (source.status === 'link' || source.searchable) cultural.append(sourceOption(source.url, source.name));
   }
   byId('source-links').replaceChildren(...links);
+  const feed = document.documentElement.dataset.staticFeed;
+  byId('source-inventory').href = feed ? feed + 'source-index.json' : '/api/source-index';
   byId('site-search').hidden = scope !== 'nyc' || !cultural.options.length;
 }
 
@@ -401,9 +482,7 @@ async function openScope(next) {
   byId('page-title').replaceChildren(...portal[scope].title.split('|').flatMap((part, i) => i ? [document.createElement('br'), part] : [part]));
   byId('hero-description').textContent = portal[scope].description;
   byId('sources-panel').open = scope === 'nyc';
-  week = monday;
-  byId('search').value = '';
-  filter = 'all';
+
   const loaded = payloads.get(scope);
   events = loaded?.events || [];
   sources = loaded?.sources || [];

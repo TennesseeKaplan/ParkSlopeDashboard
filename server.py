@@ -1,5 +1,6 @@
 """Serve the dashboard and cache public neighborhood listings."""
 import json
+import os
 import re
 import subprocess
 import sys
@@ -13,14 +14,20 @@ from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
 from added_sources import read_added_sources
-from feeds import PARSERS, cathedral_sundays, dated_paragraphs, ical, jsonld, parish_bulletin, parse_clock, squarespace, tribe
+from direct_events import load_direct
+from event_review import LEGACY_RELIGIOUS, LOCAL, compare_calendars, public_event, review_board
+from feeds import PARSERS, cathedral_sundays, dated_paragraphs, ical, jsonld, parish_bulletin, squarespace, today, tribe
 
 ROOT = Path(__file__).parent
 SOURCE = "https://parksloper.com"
 CACHE_SECONDS = 1800
 cache = {}
 locks = {"local": Lock(), "nyc": Lock()}
-SOURCES = [*json.loads((ROOT / "sources.json").read_text()), *read_added_sources(ROOT)]
+SOURCE_INDEX = json.loads((ROOT / "source_index.json").read_text())
+SOURCES = [*json.loads((ROOT / "sources.json").read_text()), *read_added_sources(ROOT),
+           *(source for source in SOURCE_INDEX if source["format"] not in {"link", "existing"})]
+DIRECT_FORMATS = {"meetup", "exhibition_440", "museum_schema", "museum_cards", "theater_59", "theater_irish", "theater_mitu",
+                  "whitney_schema", "galleryplayers_tickets", "lamama", "bronx_museum", "gallery_ortega", "bpl", "petes_writing"}
 
 
 def plain(markup):
@@ -116,6 +123,8 @@ def load_sports_schedules(source):
 
 
 def load_source(source):
+    if source["format"] in DIRECT_FORMATS:
+        return load_direct(source, fetch_source, plain)
     if source["format"] == "espn_schedule":
         return load_sports_schedules(source)
     url = source.get("feed", source["url"])
@@ -137,37 +146,7 @@ def load_source(source):
     return [event for event in PARSERS[source["format"]](source, page, plain) if event]
 
 
-def deduplicate(listings):
-    events = {}
-    for event in listings:
-        title = re.sub(r"[^a-z0-9]", "", event["title"].lower())
-        start = event.get("start", "")[11:16] or parse_clock(re.split(r"[–—-]", event["time"], 1)[0])
-        venue = re.sub(r"[^a-z0-9]", "", event["venue"].lower())
-        key = (event["date"], title, start, venue if not start else "")
-        if key not in events:
-            events[key] = event
-            event["sourceIds"] = [event["source"]]
-        elif event["source"] not in events[key]["sourceIds"]:
-            previous = events[key]
-            previous["sourceIds"].append(event["source"])
-            previous["free"] = previous["free"] or event["free"]
-            previous["categories"] = list(dict.fromkeys(previous["categories"] + event["categories"]))
-            for field in ("venue", "start", "end"):
-                if event.get(field) and not previous.get(field):
-                    previous[field] = event[field]
-    return [event for (date, _, start, _), event in sorted(events.items(), key=lambda item: (item[0][0], item[0][2]))]
-
-
-def dashboard_listings(listings):
-    excluded_urls = {
-        event["url"] for event in listings
-        if re.sub(r"[^a-z0-9]", "", event["venue"].lower()) == "sugardaddysgentlemensclub"
-        or re.search(r"sugardaddy[’']s nyc", event["title"], re.I)
-    }
-    return [event for event in listings if event["url"] not in excluded_urls]
-
-
-def get_events(scope):
+def collect_events(scope):
     with locks[scope]:
         prior, expires_at = cache.get(scope, ({}, 0))
         if time.monotonic() < expires_at:
@@ -185,7 +164,9 @@ def get_events(scope):
                     continue
                 try:
                     by_source[key] = pending[key].result()
-                    statuses[key] = "live"
+                    current = today().isoformat()
+                    upcoming = any(max(row["date"], row.get("end_date", "")) >= current for row in by_source[key])
+                    statuses[key] = "live" if upcoming else "empty"
                 except Exception as error:
                     print(f"{key}: {error}", file=sys.stderr)
                     if key in prior.get("by_source", {}):
@@ -201,18 +182,45 @@ def get_events(scope):
                     event for rows in by_source.values() for event in rows
                 ]))
                 statuses[source["id"]] = "live"
-        # Copy rows because merging enriches the display record and must preserve each source's originals.
-        listings = [event.copy() for rows in by_source.values() for event in rows]
         result = {
-            "status": "live" if "live" in statuses.values() else "cached" if listings else "error",
-            "events": deduplicate(dashboard_listings(listings)),
+            "status": "live" if any(status in ("live", "empty") for status in statuses.values()) else "cached" if any(by_source.values()) else "error",
             "sources": [{"id": source["id"], "name": source["name"], "url": source["url"],
-                         "status": statuses[source["id"]], "searchable": source.get("searchable", False)} for source in sources],
+                         "status": statuses[source["id"]], "searchable": source.get("searchable", False),
+                         "fetched": len(by_source.get(source["id"], []))} for source in sources],
             "by_source": by_source,
         }
         retry = 60 if any(value in ("cached", "offline") for value in statuses.values()) else CACHE_SECONDS
         cache[scope] = (result, time.monotonic() + retry)
         return result
+
+
+def build_boards():
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        local, nyc = pool.map(collect_events, ("local", "nyc"))
+    raw = [row for feed in (local, nyc) for rows in feed["by_source"].values() for row in rows]
+    board, reviewed = review_board(raw, SOURCES)
+    source_status = {entry["id"]: entry for feed in (local, nyc) for entry in feed["sources"]}
+    source_scope = {entry["id"]: entry["scope"] for entry in SOURCES}
+    inventory = [
+        {**source, "latest_import": source_status.get(source["id"], {"status": "not-enabled"})}
+        for source in SOURCE_INDEX
+    ]
+    output = {}
+    for scope, feed in (("local", local), ("nyc", nyc)):
+        entries = [row for row in board if
+                   (row["neighborhood"] in LOCAL if scope == "local" else row["in_city"])
+                   or row["source"] in LEGACY_RELIGIOUS and source_scope[row["source"]] == scope]
+        used = {source_id for row in entries for source_id in row["sourceIds"]}
+        output[scope] = {
+            "status": feed["status"],
+            "events": [public_event(entry) for entry in entries],
+            "sources": [entry for key, entry in source_status.items() if key in used or source_scope[key] == scope],
+        }
+    return output, inventory, compare_calendars(reviewed), reviewed
+
+
+def get_events(scope):
+    return build_boards()[0][scope]
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -221,13 +229,18 @@ class Handler(SimpleHTTPRequestHandler):
 
     def do_GET(self):
         url = urlsplit(self.path)
+        if url.path == "/api/source-index":
+            return self.send_json({"sources": build_boards()[1]})
         if url.path != "/api/events":
             return super().do_GET()
         scope = parse_qs(url.query).get("scope", ["local"])[0]
         if scope not in locks:
             return self.send_error(400, "Unknown calendar")
         result = get_events(scope)
-        body = json.dumps({key: value for key, value in result.items() if key != "by_source"}).encode()
+        return self.send_json(result)
+
+    def send_json(self, payload):
+        body = json.dumps(payload).encode()
         self.send_response(200)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
@@ -239,5 +252,13 @@ if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "snapshot":
         events = load_source(next(source for source in SOURCES if source["id"] == "sloper"))
         (ROOT / "events.json").write_text(json.dumps(events, indent=2) + "\n")
+    elif len(sys.argv) == 3 and sys.argv[1] == "audit":
+        _, inventory, comparison, reviewed = build_boards()
+        destination = Path(sys.argv[2]).resolve()
+        if destination.is_relative_to(ROOT.resolve()):
+            raise SystemExit("Write the review outside the repository.")
+        fd = os.open(destination, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        with os.fdopen(fd, "w", encoding="utf-8") as output:
+            json.dump({"inventory": inventory, "comparison": comparison, "reviewed": reviewed}, output)
     else:
         ThreadingHTTPServer(("0.0.0.0", int(sys.argv[1]) if len(sys.argv) > 1 else 3000), Handler).serve_forever()

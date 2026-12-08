@@ -15,8 +15,8 @@
   <header class="masthead"><div class="wrap mast-inner">
     <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">✳</span> Park Slope Local</a>
     <nav aria-label="Main navigation">
-      <a href="#park-slope" data-scope="local" aria-current="page">Park Slope</a>
-      <a href="#nyc" data-scope="nyc">NYC</a>
+      <a href="#park-slope" data-scope="local" aria-current="page">Park Slope + nearby</a>
+      <a href="#nyc" data-scope="nyc">All NYC</a>
       <a href="#my-calendar" id="personal-link">Shared calendar</a>
     </nav>
     <span class="location">Brooklyn, NY</span>
@@ -34,6 +34,7 @@
     <details id="sources-panel" class="sources-panel">
       <summary>Event sources</summary>
       <div id="source-links"></div>
+      <a id="source-inventory" class="source-link" target="_blank" rel="noopener noreferrer">Source inventory ↗</a>
       <form id="site-search" hidden>
         <label for="site-query">Search a cultural site</label>
         <div class="site-controls"><input id="site-query" type="search" placeholder="e.g. dance or opening reception" required><select id="site-target" aria-label="Cultural site"></select><button type="submit">Search site ↗</button></div>
@@ -46,11 +47,18 @@
     <section id="calendar" aria-labelledby="calendar-title">
       <div class="section-title"><div><span class="eyebrow">MONDAY TO SUNDAY</span><h2 id="calendar-title">The weekly calendar</h2></div><div class="views" aria-label="Calendar layout"><button id="grid" type="button" aria-pressed="true">Week</button><button id="list" type="button" aria-pressed="false">List</button></div></div>
       <div class="toolbar">
-        <div class="week-controls"><button id="previous" aria-label="Previous week">←</button><h3 id="range"></h3><button id="next" aria-label="Next week">→</button><button id="today">This week</button></div>
+        <div class="week-controls"><button id="previous" aria-label="Previous week">←</button><h3 id="range"></h3><button id="next" aria-label="Next week">→</button><button id="today">This week</button><button id="weekend" type="button" aria-pressed="false">Weekend</button></div>
         <div class="search-tools"><select id="source-filter" aria-label="Filter by listing source"><option value="">All sources</option></select><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search events or venues" aria-label="Search events or venues"></label></div>
       </div>
-      <div class="filters" id="filters" aria-label="Event filters"></div>
+      <div class="filter-bar">
+        <div class="filters" id="filters" aria-label="Event types"></div>
+        <label class="free-filter"><input id="free-only" type="checkbox"> Free only</label>
+      </div>
       <p id="status" role="status">Loading neighborhood events…</p>
+      <section id="on-view" aria-labelledby="on-view-title" hidden>
+        <h3 id="on-view-title">On view</h3>
+        <div id="exhibitions" class="picks"></div>
+      </section>
       <div id="calendar-days" class="days"></div>
     </section>
     <section id="my-calendar" aria-labelledby="personal-title" hidden>

@@ -84,12 +84,20 @@ def tribe(source, body, plain):
         venue = event.get("venue")
         names = " ".join(entry["name"] for entry in event.get("categories", []))
         title = plain(event["title"])
-        yield timed_listing(
+        cost = plain(event.get("cost") or "")
+        row = timed_listing(
             source, title, first, last, plain(venue.get("venue", "")) if isinstance(venue, dict) else "",
             category(names + " " + title, source["category"]),
-            event.get("cost", "").strip().lower() in ("free", "$0", "0", "$0.00"),
+            cost.strip().lower() in ("free", "$0", "0", "$0.00"),
             event.get("url", ""), event.get("all_day", False),
         )
+        if row:
+            description = plain(event.get("description") or "")
+            address = ", ".join(str(venue.get(key) or "") for key in ("address", "city", "province", "zip")) if isinstance(venue, dict) else ""
+            row.update(address=address, description=description, price_terms=cost,
+                       price_state="free" if row["free"] else "unknown",
+                       rsvp=bool(re.search(r"rsvp required|registration (?:is )?required", description, re.I)))
+            yield row
 
 
 def bkcm(source, body, plain):
@@ -107,7 +115,7 @@ def bkcm(source, body, plain):
 
 
 def neighborhood(source, body, plain):
-    for row in re.findall(r"<li\b[^>]*>(.*?)(?=<li\b|</li>)", body, re.S):
+    for row in re.split(r'<li><div class="group flex items-start', body)[1:]:
         link = re.search(r'href="(/e/\d+)"[^>]*>(.*?)</a>', row, re.S)
         dates = re.search(r'<div>([A-Z][a-z]{2} \d{1,2})</div><div class="text-ink-faint">(.*?)</div>', row, re.S)
         if not link or not dates:
@@ -125,8 +133,13 @@ def neighborhood(source, body, plain):
         venue = re.search(r'<span class="font-sans text-ui text-ink-soft">(.*?)</span>', row, re.S)
         title = plain(link[2])
         place = plain(venue[1]) if venue else ""
-        yield listing(source, title, day.isoformat(), plain(dates[2]), place,
+        row_markup = row
+        row = listing(source, title, day.isoformat(), plain(dates[2]), place,
                       category(title + " " + place), url=link[1])
+        outgoing = re.search(r'<a href="([^"]+)"[^>]+data-track-event="outbound_click"', row_markup)
+        if row:
+            row["outbound_url"] = plain(outgoing[1]) if outgoing else ""
+            yield row
 
 
 def month(source, body, plain):
@@ -150,9 +163,17 @@ def parks(source, body, plain):
         end_time = parse_clock(field("event:endtime"))
         start = local_timestamp(f"{day}T{start_time}").isoformat() if day and start_time else ""
         end = local_timestamp(f"{end_day}T{end_time}").isoformat() if end_day and end_time else ""
-        yield listing(source, title, day, time, venue, category(field("event:categories"), "Outdoors & nature"),
+        row = listing(source, title, day, time, venue, category(field("event:categories"), "Outdoors & nature"),
                       free="free" in field("event:categories").lower().split(" | "),
                       url=field("link").replace("http://", "https://", 1), start=start, end=end if end > start else "")
+        if row:
+            row["description"] = plain(field("description"))
+            row["address"] = "New York, NY" if venue else ""
+            row["rsvp"] = bool(field("registration_url"))
+            row["ticket_url"] = field("registration_url")
+            if row["free"]:
+                row["price_state"] = "free"
+            yield row
 
 
 def jsonld(source, body, plain):
@@ -188,9 +209,29 @@ def jsonld(source, body, plain):
             except ValueError:
                 continue
             url = node.get("url")
-            yield timed_listing(source, plain(title), first, last, plain(venue) if isinstance(venue, str) else "",
-                                category(title), node.get("isAccessibleForFree") is True,
+            row = timed_listing(source, plain(title), first, last, plain(venue) if isinstance(venue, str) else "",
+                                category(title, source.get("category", "")), node.get("isAccessibleForFree") is True,
                                 url if isinstance(url, str) else "", all_day=len(start) == 10)
+            if row:
+                address = place.get("address", "") if isinstance(place, dict) else ""
+                if isinstance(address, dict):
+                    address = ", ".join(str(address.get(key) or "") for key in ("streetAddress", "addressLocality", "addressRegion", "postalCode"))
+                offers = node.get("offers") or []
+                offers = [offers] if isinstance(offers, dict) else offers
+                prices = [str(offer["price"]) for offer in offers if isinstance(offer, dict) and offer.get("price") is not None]
+                paid = any(re.fullmatch(r"[1-9]\d*(?:\.\d+)?", price) for price in prices)
+                free = bool(prices) and all(re.fullmatch(r"0(?:\.0+)?", price) for price in prices)
+                desc = plain(node.get("description", "")) if isinstance(node.get("description"), str) else ""
+                row.update(description=desc, address=address if isinstance(address, str) else "",
+                           online=str(node.get("eventAttendanceMode", "")).endswith("OnlineEventAttendanceMode")
+                           or isinstance(place, dict) and place.get("@type") == "VirtualLocation",
+                           price_state="paid" if paid else "free" if free or node.get("isAccessibleForFree") is True else "unknown",
+                           price_terms=("$" + prices[0]) if prices else "",
+                           rsvp=bool(re.search(r"registration (?:is )?required|rsvp required", desc, re.I)),
+                           ticket_url=next((offer.get("url", "") for offer in offers if isinstance(offer, dict) and offer.get("url")), ""),
+                           availability="Sold out" if offers and all(isinstance(offer, dict) and
+                               str(offer.get("availability", "")).endswith("SoldOut") for offer in offers) else "")
+                yield row
 
 
 PARSERS = {"tribe": tribe, "bkcm": bkcm, "neighborhood": neighborhood, "month": month, "parks": parks, "jsonld": jsonld}
@@ -210,10 +251,17 @@ def met(source, body, plain):
                 last = local_timestamp(event["endDate"]) if event.get("endDate") else None
             except (KeyError, ValueError):
                 continue
-            yield timed_listing(source, plain(event["title"]), first, last,
+            row = timed_listing(source, plain(event["title"]), first, last,
                                 event.get("buildingName", "The Met"),
                                 category(" ".join(event.get("searchCategories") or []), "Arts & culture"),
                                 event.get("paid") == "free", event.get("url") or "")
+            if row:
+                raw_price = " ".join(str(event.get(k) or "") for k in ("ticketPricing", "admission", "price", "ticketPrice", "fee"))
+                row.update(description=plain(event.get("description") or event.get("teaser") or event.get("shortDescription") or event.get("teaserText") or ""),
+                           address="Manhattan, New York" if "met" in row["venue"].lower() else "",
+                           price_terms=raw_price.strip(), rsvp=event.get("ticketRequired") is True,
+                           price_state="free" if event.get("paid") == "free" else "paid" if event.get("isPaid") else "unknown")
+                yield row
 
 
 def lincoln(source, body, plain):
@@ -253,8 +301,15 @@ def squarespace(source, body, plain):
         title = plain(event.get("title", ""))
         venue = (event.get("location") or {}).get("addressTitle") or source["name"]
         tags = " ".join((event.get("tags") or []) + (event.get("categories") or []))
-        yield timed_listing(source, title, first, last, plain(venue), category(tags + " " + title),
+        row = timed_listing(source, title, first, last, plain(venue), category(tags + " " + title),
                             False, event["fullUrl"])
+        if row:
+            location = event.get("location") or {}
+            row.update(description=plain(event.get("body") or event.get("excerpt") or ""),
+                       address=", ".join(value for key in ("addressLine1", "addressLine2")
+                                         if (value := location.get(key))),
+                       online=bool(re.search(r"\b(?:zoom talk|virtual event|online only)\b", title, re.I)))
+            yield row
 
 
 PARSERS["squarespace"] = squarespace
@@ -528,7 +583,8 @@ def espn_schedule(source, body, plain):
         if not current - timedelta(days=7) <= start.date() <= current + timedelta(days=366):
             continue
         title = plain(game.get("name") or game.get("shortName", ""))
-        venue = plain((competition.get("venue") or {}).get("fullName", ""))
+        place = competition.get("venue") or {}
+        venue = plain(place.get("fullName", ""))
         url = next((link["href"] for link in game.get("links", []) if "href" in link), "")
         if game.get("timeValid") is False:
             event = listing(source, title, start.date().isoformat(), "Time TBD", venue, "Sports", url=url)
@@ -536,6 +592,8 @@ def espn_schedule(source, body, plain):
             event = timed_listing(source, title, start, None, venue, "Sports", False, url)
         if event and game.get("id"):
             event["id"] = f'{source["id"]}-{game["id"]}'
+            address = place.get("address") or {}
+            event["address"] = ", ".join(str(address.get(key) or "") for key in ("city", "state", "zipCode"))
             yield event
 
 

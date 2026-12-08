@@ -162,3 +162,20 @@ select, .site-controls input, .manual-event input, .plan-fields input {
 .shared-actions .group-filter { margin-bottom: 0; }
 .shared-actions button:not(#export) { border: 1px solid var(--line); background: #fffdf8; border-radius: 6px; padding: 6px 9px; font-size: 13px; }
 .archive-toggle { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; }
+
+.filter-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 18px; }
+.free-filter { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; font-weight: 700; }
+.free-filter input { accent-color: #304b36; }
+.toolbar button[aria-pressed="true"] { background: #304b36; color: white; }
+.days.weekend-view:not(.list-view) { grid-template-columns: repeat(2, minmax(130px, 1fr)); }
+.days.weekend-view:not(.list-view) .day-events { grid-template-columns: repeat(auto-fit, minmax(min(100%, 195px), 1fr)); }
+#on-view { margin-bottom: 16px; }
+#on-view h3 { margin-bottom: 7px; }
+.neighborhood { color: #365640; font-weight: 700; font-size: 11px; }
+.free-badge { justify-self: start; border-radius: 4px; padding: 1px 5px; background: #def0d7; color: #23492b; font-size: 10px; font-weight: 700; }
+.occurrence-control { display: grid; gap: 3px; margin-top: 4px; font-size: 11px; font-weight: 700; }
+.occurrence-control select { width: 100%; }
+.ticket-link { font-size: 11px; text-decoration: underline; }
+.theater { --card: #f1e3e0; --accent: #8f615a; }
+.writers { --card: #eee5f3; --accent: #775a82; }
+#source-inventory { display: inline-block; margin: 0 13px 10px; }
