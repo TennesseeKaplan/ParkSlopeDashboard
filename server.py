@@ -134,6 +134,15 @@ def deduplicate(listings):
     return [event for (date, _, start, _), event in sorted(events.items(), key=lambda item: (item[0][0], item[0][2]))]
 
 
+def dashboard_listings(listings):
+    excluded_urls = {
+        event["url"] for event in listings
+        if re.sub(r"[^a-z0-9]", "", event["venue"].lower()) == "sugardaddysgentlemensclub"
+        or re.search(r"sugardaddy[’']s nyc", event["title"], re.I)
+    }
+    return [event for event in listings if event["url"] not in excluded_urls]
+
+
 def get_events(scope):
     with locks[scope]:
         prior, expires_at = cache.get(scope, ({}, 0))
@@ -172,7 +181,7 @@ def get_events(scope):
         listings = [event.copy() for rows in by_source.values() for event in rows]
         result = {
             "status": "live" if "live" in statuses.values() else "cached" if listings else "error",
-            "events": deduplicate(listings),
+            "events": deduplicate(dashboard_listings(listings)),
             "sources": [{"id": source["id"], "name": source["name"], "url": source["url"],
                          "status": statuses[source["id"]], "searchable": source.get("searchable", False)} for source in sources],
             "by_source": by_source,

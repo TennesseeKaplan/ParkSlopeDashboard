@@ -10,6 +10,7 @@
   {"id":"st-joseph-gv","scope":"nyc","name":"St. Joseph’s Church in Greenwich Village","url":"https://www.stjosephgv.nyc/announcements","format":"parish_bulletin","category":"Community"},
   {"id":"archny-young-catholics","scope":"nyc","name":"Archdiocese of New York · Young Catholics","url":"https://www.archny.org/young-catholics/","format":"archdiocese","category":"Community"},
   {"id":"st-patricks-young-adults","scope":"nyc","name":"St. Patrick’s Cathedral Young Adults","url":"https://saintpatrickscathedral.org/youngadult","format":"cathedral_sundays","category":"Community"},
+  {"id":"nyc-for-free","scope":"nyc","name":"NYC for Free","url":"https://www.nycforfree.co/events","format":"nyc_for_free","category":"Community"},
   {"id":"the-skint","scope":"nyc","name":"the skint","url":"https://www.theskint.com/","feed":"https://www.theskint.com/feed/","format":"skint","category":"Arts & culture"},
   {"id":"nyc-picks","scope":"nyc","name":"allcalendars.nyc picks","url":"https://allcalendars.nyc/month","format":"month","category":"Arts & culture"},
   {"id":"nyc-parks","scope":"nyc","name":"NYC Parks","url":"https://www.nycgovparks.org/events","feed":"https://www.nycgovparks.org/xml/events_300_rss.xml","format":"parks"},

@@ -471,3 +471,44 @@ def cathedral_sundays(source, listings):
 
 
 PARSERS["archdiocese"] = archdiocese
+
+
+def nyc_for_free(source, body, plain):
+    for row in re.split(r'(?=<div[^>]+role="listitem")', body)[1:]:
+        link = re.search(r'<a href="(/events/[^"]+)" class="events_list-card\b', row)
+        if not link:
+            continue
+        attributes = dict(re.findall(r'([\w-]+)="([^"]*)"', row.split(">", 1)[0]))
+        title = plain(attributes.get("title", ""))
+        venue = plain(attributes.get("address", ""))
+        topic = category(attributes.get("category", "") + " " + title)
+        free = not re.search(r"\$\s*[1-9]\d*", title)
+        occurrences = re.search(r'event-data="occurrences"[^>]*>([^<]*)</div>', row)
+        sessions = []
+        if occurrences and occurrences[1].strip():
+            sessions = re.findall(r"(\d{4}-\d{2}-\d{2})\|([\d:]+)\|([\d:]*)", occurrences[1])
+        else:
+            start = attributes.get("start-date", "")
+            end = attributes.get("end-date", "")
+            if end and end != start:
+                continue
+            try:
+                day = datetime.strptime(start, "%B %d, %Y").date().isoformat()
+            except ValueError:
+                continue
+            sessions.append((day, parse_clock(attributes.get("start-time", "")),
+                             parse_clock(attributes.get("end-time", ""))))
+        for day, start, end in sessions:
+            try:
+                first = local_timestamp(f"{day}T{start}") if start else None
+                last = local_timestamp(f"{day}T{end}") if end else None
+            except ValueError:
+                continue
+            if first:
+                yield timed_listing(source, title, first, last if last and last >= first else None,
+                                    venue, topic, free, link[1])
+            else:
+                yield listing(source, title, day, venue=venue, topic=topic, free=free, url=link[1])
+
+
+PARSERS["nyc_for_free"] = nyc_for_free
